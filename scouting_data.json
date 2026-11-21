@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-21T09:11:21.244Z",
+  "updatedAt": "2026-11-21T11:45:30.128Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -64,6 +64,22 @@
       "type": "public",
       "createdAt": "2026-11-19T17:15:16.027Z",
       "createdBy": "Neslihan"
+    },
+    "prv:qubit-robotics-ftc": {
+      "id": "prv:qubit-robotics-ftc",
+      "name": "Qubit Robotics FTC",
+      "type": "private",
+      "createdAt": "2026-11-21T11:45:28.224Z",
+      "createdBy": "Ömer Serli",
+      "kdf": {
+        "alg": "PBKDF2-SHA256",
+        "iterations": 210000,
+        "salt": "bhLZoJzaNhz91edH3BTAcg=="
+      },
+      "verifier": {
+        "iv": "a/b8XajQU1nnQUfS",
+        "ct": "vfxG5pvU/ofPMLcT++iUlnOhZiuwHPEoNW59IaxDhuSL"
+      }
     }
   },
   "records": {
@@ -256,6 +272,7 @@
         }
       }
     ],
-    "pub:preview": []
+    "pub:preview": [],
+    "prv:qubit-robotics-ftc": []
   }
 }
