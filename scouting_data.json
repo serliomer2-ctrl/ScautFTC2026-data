@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-21T09:00:56.348Z",
+  "updatedAt": "2026-11-21T09:06:27.486Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -132,6 +132,58 @@
         "roomId": "pub:123456",
         "deleted": true,
         "updatedAt": "2026-11-21T09:00:54.501Z"
+      },
+      {
+        "id": "b858b00a-ff8e-4bdd-994b-018333e24602",
+        "schemaVersion": 1,
+        "createdAt": "2026-11-21T09:06:26.922Z",
+        "updatedAt": "2026-11-21T09:06:26.922Z",
+        "scouter": "Toprak",
+        "match": {
+          "teamNumber": "54546",
+          "teamName": "Beebots",
+          "matchNumber": "Q23",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": "mecanum",
+          "drivetrainOther": "",
+          "intake": "internal",
+          "abilities": {
+            "hive": true,
+            "flower": true,
+            "nectar": true,
+            "pollen": true,
+            "stealFlower": false
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": true,
+          "vision": true,
+          "startPosition": "middle",
+          "routeCount": 20,
+          "pickupSource": "both",
+          "tipCount": 99,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": true,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 5,
+          "carryCapacity": 4,
+          "tipCount": 99,
+          "accuracy": 100
+        },
+        "endgame": {
+          "flowerPlanned": true,
+          "flowerResult": "done"
+        },
+        "roomId": "pub:123456"
       }
     ],
     "prv:12356": [
