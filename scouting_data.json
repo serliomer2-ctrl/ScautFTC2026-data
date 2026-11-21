@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-19T20:09:06.516Z",
+  "updatedAt": "2026-11-21T09:00:56.348Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -129,55 +129,9 @@
     "pub:123456": [
       {
         "id": "3919f370-f9a4-4ff7-86a7-8f10d099ec85",
-        "schemaVersion": 1,
-        "createdAt": "2026-11-19T20:09:05.943Z",
-        "updatedAt": "2026-11-19T20:09:05.943Z",
-        "scouter": "Toprak",
-        "match": {
-          "teamNumber": "665955",
-          "teamName": "Mfmfmf",
-          "matchNumber": "KGMF",
-          "alliance": "red",
-          "notes": ""
-        },
-        "robot": {
-          "drivetrain": "mecanum",
-          "drivetrainOther": "",
-          "intake": "internal",
-          "abilities": {
-            "hive": true,
-            "flower": true,
-            "nectar": true,
-            "pollen": true,
-            "stealFlower": false
-          }
-        },
-        "auto": {
-          "hasAuto": false,
-          "performance": "",
-          "success": null,
-          "odometry": null,
-          "vision": null,
-          "startPosition": null,
-          "routeCount": 0,
-          "pickupSource": null,
-          "tipCount": 0,
-          "soloTip": null
-        },
-        "teleop": {
-          "autoAim": true,
-          "driverAssist": false,
-          "assistDescription": "",
-          "driverRating": 4,
-          "carryCapacity": 4,
-          "tipCount": 2,
-          "accuracy": 40
-        },
-        "endgame": {
-          "flowerPlanned": true,
-          "flowerResult": "done"
-        },
-        "roomId": "pub:123456"
+        "roomId": "pub:123456",
+        "deleted": true,
+        "updatedAt": "2026-11-21T09:00:54.501Z"
       }
     ],
     "prv:12356": [
