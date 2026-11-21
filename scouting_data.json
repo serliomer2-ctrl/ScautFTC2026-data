@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-21T09:06:27.486Z",
+  "updatedAt": "2026-11-21T09:11:21.244Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -165,6 +165,58 @@
           "odometry": true,
           "vision": true,
           "startPosition": "middle",
+          "routeCount": 20,
+          "pickupSource": "both",
+          "tipCount": 99,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": true,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 5,
+          "carryCapacity": 4,
+          "tipCount": 99,
+          "accuracy": 100
+        },
+        "endgame": {
+          "flowerPlanned": true,
+          "flowerResult": "done"
+        },
+        "roomId": "pub:123456"
+      },
+      {
+        "id": "f3eb3c35-23d8-4ea9-a2fb-f730ab2ce72d",
+        "schemaVersion": 1,
+        "createdAt": "2026-11-21T09:08:27.609Z",
+        "updatedAt": "2026-11-21T09:08:27.609Z",
+        "scouter": "Talha",
+        "match": {
+          "teamNumber": "123456",
+          "teamName": "Talhabot",
+          "matchNumber": "QWERTY",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": "mecanum",
+          "drivetrainOther": "",
+          "intake": "internal",
+          "abilities": {
+            "hive": true,
+            "flower": true,
+            "nectar": true,
+            "pollen": true,
+            "stealFlower": true
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": true,
+          "vision": true,
+          "startPosition": "hive",
           "routeCount": 20,
           "pickupSource": "both",
           "tipCount": 99,
