@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-26T21:34:06.357Z",
+  "updatedAt": "2026-11-26T21:35:01.887Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -421,6 +421,58 @@
           "teamNumber": "5",
           "teamName": "",
           "matchNumber": "ECS",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": null,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": null,
+          "flowerResult": null
+        },
+        "roomId": "pub:preview"
+      },
+      {
+        "id": "8879f8af-d0d1-4f1e-94ee-a719e0d55201",
+        "schemaVersion": 1,
+        "createdAt": "2026-11-26T21:34:50.986Z",
+        "updatedAt": "2026-11-26T21:34:50.986Z",
+        "scouter": "Y6gy",
+        "match": {
+          "teamNumber": "6255",
+          "teamName": "",
+          "matchNumber": "FWFW",
           "alliance": "blue",
           "notes": ""
         },
