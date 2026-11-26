@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-26T21:27:18.574Z",
+  "updatedAt": "2026-11-26T21:34:06.357Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -298,7 +298,172 @@
         }
       }
     ],
-    "pub:preview": [],
+    "pub:preview": [
+      {
+        "id": "67433fbf-d8b8-4dc9-9cc1-95af33d3271f",
+        "schemaVersion": 1,
+        "createdAt": "2026-11-26T21:32:59.827Z",
+        "updatedAt": "2026-11-26T21:32:59.827Z",
+        "scouter": "Y6gy",
+        "match": {
+          "teamNumber": "2854",
+          "teamName": "",
+          "matchNumber": "FEFWF",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": null,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": null,
+          "flowerResult": null
+        },
+        "roomId": "pub:preview",
+        "fieldMap": {
+          "start": {
+            "x": 0.868,
+            "y": 0.785,
+            "z": null
+          },
+          "shots": []
+        }
+      },
+      {
+        "id": "afb461e5-f01a-4792-b4d6-c7cd73bbc263",
+        "schemaVersion": 1,
+        "createdAt": "2026-11-26T21:33:06.460Z",
+        "updatedAt": "2026-11-26T21:33:06.460Z",
+        "scouter": "Y6gy",
+        "match": {
+          "teamNumber": "8587",
+          "teamName": "",
+          "matchNumber": "CSFW",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": null,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": null,
+          "flowerResult": null
+        },
+        "roomId": "pub:preview"
+      },
+      {
+        "id": "e91dafae-b122-43b1-8783-7db89b80655f",
+        "schemaVersion": 1,
+        "createdAt": "2026-11-26T21:33:12.664Z",
+        "updatedAt": "2026-11-26T21:33:12.664Z",
+        "scouter": "Y6gy",
+        "match": {
+          "teamNumber": "5",
+          "teamName": "",
+          "matchNumber": "ECS",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": null,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": null,
+          "flowerResult": null
+        },
+        "roomId": "pub:preview"
+      }
+    ],
     "prv:qubit-robotics-ftc": []
   }
 }
