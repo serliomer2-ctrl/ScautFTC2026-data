@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-26T21:42:02.861Z",
+  "updatedAt": "2026-11-27T09:43:48.295Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -80,6 +80,13 @@
         "iv": "a/b8XajQU1nnQUfS",
         "ct": "vfxG5pvU/ofPMLcT++iUlnOhZiuwHPEoNW59IaxDhuSL"
       }
+    },
+    "pub:istanbul-rwginoql": {
+      "id": "pub:istanbul-rwginoql",
+      "name": "İstanbul Rwginoql",
+      "type": "public",
+      "createdAt": "2026-11-21T15:17:20.803Z",
+      "createdBy": "Ece"
     }
   },
   "records": {
@@ -743,6 +750,7 @@
         ]
       }
     ],
-    "prv:qubit-robotics-ftc": []
+    "prv:qubit-robotics-ftc": [],
+    "pub:istanbul-rwginoql": []
   }
 }
