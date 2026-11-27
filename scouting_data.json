@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-27T10:36:46.525Z",
+  "updatedAt": "2026-11-27T11:42:16.019Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -800,6 +800,58 @@
           0.7,
           0.7
         ]
+      },
+      {
+        "id": "30ad8bc2-00a8-4ed4-a262-c726bcbde62c",
+        "schemaVersion": 1,
+        "createdAt": "2026-11-27T11:42:15.180Z",
+        "updatedAt": "2026-11-27T11:42:15.180Z",
+        "scouter": "123456",
+        "match": {
+          "teamNumber": "444",
+          "teamName": "",
+          "matchNumber": "R",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 2,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": null,
+          "flowerResult": null
+        },
+        "roomId": "pub:preview"
       }
     ],
     "prv:qubit-robotics-ftc": [],
