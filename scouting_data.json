@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-27T09:43:48.295Z",
+  "updatedAt": "2026-11-27T10:36:46.525Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -285,6 +285,58 @@
         "scouter": "Y6gy",
         "createdAt": "2026-11-26T21:27:18.693Z",
         "updatedAt": "2026-11-26T21:27:18.693Z"
+      },
+      {
+        "id": "ad8aeb5f-c479-4f68-8ded-bac1c1eaa6e6",
+        "schemaVersion": 1,
+        "createdAt": "2026-11-27T09:44:08.566Z",
+        "updatedAt": "2026-11-27T09:44:08.566Z",
+        "scouter": "Y6gy",
+        "match": {
+          "teamNumber": "866686",
+          "teamName": "",
+          "matchNumber": "DIS7T",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": null,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": null,
+          "flowerResult": null
+        },
+        "roomId": "pub:123456"
       }
     ],
     "prv:12356": [
