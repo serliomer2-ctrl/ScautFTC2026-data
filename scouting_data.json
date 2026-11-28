@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-28T11:27:29.509Z",
+  "updatedAt": "2026-11-28T11:27:46.954Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -941,6 +941,25 @@
         },
         "createdAt": "2026-11-28T11:26:53.674Z",
         "updatedAt": "2026-11-28T11:27:29.712Z"
+      },
+      {
+        "id": "user-7d6e82ce01d6e51a1ac63b19",
+        "kind": "user",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "lZmqKBGQH67u069IRxKs9w=="
+        },
+        "verifier": {
+          "iv": "T30rwn2+cfFZtZx5",
+          "ct": "yLt1Zn6pJBC4IfLakXKddnvC5C4QF0htJqewfAw1ks0q"
+        },
+        "enc": {
+          "iv": "r95l0OKOlCMkHLzx",
+          "ct": "Jscgvj2WIRnem69D1xem1XfIaxTfGLea8SMFSFxoyhBOoras1s3ePLj6TXbrBCDdhlbrOKuHrHIyzz+gL3cQ5buBnuyJpeRK1WK4p4LhzoI98qNOObNXK0wRHZkUaPkEed7v+0xt"
+        },
+        "createdAt": "2026-11-28T11:27:47.229Z",
+        "updatedAt": "2026-11-28T11:27:47.229Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
