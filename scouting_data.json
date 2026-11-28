@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-28T10:52:53.800Z",
+  "updatedAt": "2026-11-28T11:26:53.371Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -93,6 +93,13 @@
       "name": "Takım Hesapları (sistem)",
       "type": "public",
       "createdAt": "2026-11-28T10:50:14.912Z",
+      "createdBy": "sistem"
+    },
+    "pub:sys-users": {
+      "id": "pub:sys-users",
+      "name": "Hesaplar (sistem)",
+      "type": "public",
+      "createdAt": "2026-11-28T11:26:53.674Z",
       "createdBy": "sistem"
     }
   },
@@ -897,6 +904,27 @@
         "createdAt": "2026-11-28T10:50:57.596Z",
         "updatedAt": "2026-11-28T10:50:57.596Z",
         "scouter": "Mentör 1"
+      }
+    ],
+    "pub:sys-users": [
+      {
+        "id": "user-52c9ef84a33e683c654f6b84",
+        "kind": "user",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "xHhJkavDrJU7JGNmZMotFA=="
+        },
+        "verifier": {
+          "iv": "WnAUsNdBc7y3vnZl",
+          "ct": "pdtvo0RaxedxSL/GzTMMPHmmVzRSsB5Gx9/tein63pOi"
+        },
+        "enc": {
+          "iv": "EffUevknR3MmG50Z",
+          "ct": "g5SBUmQ0VYadvEcU0G2SWIYGQDzed1JjvX4plpKKfvo9qtS0ozqgsBZaJb95kEIYYjVsLY8afgDkyU74prFgsOpZ39l+klu0nTOjINSGDS9L6qcYza7zg+Ja0mWkTtxsIyQ="
+        },
+        "createdAt": "2026-11-28T11:26:53.674Z",
+        "updatedAt": "2026-11-28T11:26:53.674Z"
       }
     ]
   }
