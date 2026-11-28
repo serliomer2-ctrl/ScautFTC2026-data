@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-27T11:42:16.019Z",
+  "updatedAt": "2026-11-28T10:50:14.861Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -87,6 +87,13 @@
       "type": "public",
       "createdAt": "2026-11-21T15:17:20.803Z",
       "createdBy": "Ece"
+    },
+    "pub:team-accounts": {
+      "id": "pub:team-accounts",
+      "name": "Takım Hesapları (sistem)",
+      "type": "public",
+      "createdAt": "2026-11-28T10:50:14.912Z",
+      "createdBy": "sistem"
     }
   },
   "records": {
@@ -855,6 +862,22 @@
       }
     ],
     "prv:qubit-robotics-ftc": [],
-    "pub:istanbul-rwginoql": []
+    "pub:istanbul-rwginoql": [],
+    "pub:team-accounts": [
+      {
+        "id": "acct:uye-1",
+        "kind": "account",
+        "memberId": "uye-1",
+        "pin": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 150000,
+          "salt": "CQ9IpWprzFvzJXK3liHtlw==",
+          "hash": "XH0dQzj+Z0ejZfjSso4RWTjV1RJ7yOgS5xTNhASsv2s="
+        },
+        "createdAt": "2026-11-28T10:50:14.912Z",
+        "updatedAt": "2026-11-28T10:50:14.912Z",
+        "scouter": "Üye 1"
+      }
+    ]
   }
 }
