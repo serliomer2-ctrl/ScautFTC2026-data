@@ -1,8 +1,5 @@
 {
-  "deletedRooms": {
-  "pub:istanbul-rwginoql": { "by": "elle" }
-}
-  "schemaVersion": 2
+  "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
   "updatedAt": "2026-11-28T11:34:57.760Z",
   "rooms": {
