@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-28T10:52:32.690Z",
+  "updatedAt": "2026-11-28T10:52:37.712Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -864,7 +864,7 @@
         "id": "task:1f1c9e90-0c8e-4359-9f40-101daf82f571",
         "schemaVersion": 1,
         "createdAt": "2026-11-28T10:52:28.496Z",
-        "updatedAt": "2026-11-28T10:52:32.919Z",
+        "updatedAt": "2026-11-28T10:52:37.906Z",
         "scouter": "Üye 1",
         "match": {
           "teamNumber": "",
@@ -917,8 +917,8 @@
         "roomId": "pub:preview",
         "type": "match",
         "title": "Maç #1234–#1235 arası Kırmızı 1 robotunu izle",
-        "assignee": "uye-1",
-        "assigneeName": "Üye 1",
+        "assignee": "*",
+        "assigneeName": "Ortak havuz",
         "priority": "high",
         "due": "2026-10-30T13:52:00.000Z",
         "createdBy": "Mentör 1",
@@ -935,6 +935,13 @@
             "at": "2026-11-28T10:52:32.919Z",
             "by": "Üye 1",
             "action": "start"
+          },
+          {
+            "at": "2026-11-28T10:52:37.906Z",
+            "by": "Üye 1",
+            "action": "handoff",
+            "from": "uye-1",
+            "to": "*"
           }
         ],
         "_pending": false
