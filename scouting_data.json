@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-28T10:52:43.079Z",
+  "updatedAt": "2026-11-28T10:52:53.800Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -862,96 +862,9 @@
       },
       {
         "id": "task:1f1c9e90-0c8e-4359-9f40-101daf82f571",
-        "schemaVersion": 1,
-        "createdAt": "2026-11-28T10:52:28.496Z",
-        "updatedAt": "2026-11-28T10:52:43.361Z",
-        "scouter": "Üye 1",
-        "match": {
-          "teamNumber": "",
-          "teamName": "",
-          "matchNumber": "",
-          "alliance": null,
-          "notes": "",
-          "from": 1234,
-          "to": 1235,
-          "station": "red1"
-        },
-        "robot": {
-          "drivetrain": null,
-          "drivetrainOther": "",
-          "intake": null,
-          "abilities": {
-            "hive": null,
-            "flower": null,
-            "nectar": null,
-            "pollen": null,
-            "stealFlower": null
-          }
-        },
-        "auto": {
-          "hasAuto": null,
-          "performance": "",
-          "success": null,
-          "odometry": null,
-          "vision": null,
-          "startPosition": null,
-          "routeCount": 0,
-          "pickupSource": null,
-          "tipCount": 0,
-          "soloTip": null
-        },
-        "teleop": {
-          "autoAim": null,
-          "driverAssist": null,
-          "assistDescription": "",
-          "driverRating": 0,
-          "carryCapacity": 0,
-          "tipCount": 0,
-          "accuracy": 50
-        },
-        "endgame": {
-          "flowerPlanned": null,
-          "flowerResult": null
-        },
-        "kind": "task",
         "roomId": "pub:preview",
-        "type": "match",
-        "title": "Maç #1234–#1235 arası Kırmızı 1 robotunu izle",
-        "assignee": "uye-1",
-        "assigneeName": "Üye 1",
-        "priority": "high",
-        "due": "2026-10-30T13:52:00.000Z",
-        "createdBy": "Mentör 1",
-        "pit": null,
-        "custom": null,
-        "manual": "in_progress",
-        "history": [
-          {
-            "at": "2026-11-28T10:52:28.496Z",
-            "by": "Mentör 1",
-            "action": "create"
-          },
-          {
-            "at": "2026-11-28T10:52:32.919Z",
-            "by": "Üye 1",
-            "action": "start"
-          },
-          {
-            "at": "2026-11-28T10:52:37.906Z",
-            "by": "Üye 1",
-            "action": "handoff",
-            "from": "uye-1",
-            "to": "*"
-          },
-          {
-            "at": "2026-11-28T10:52:43.361Z",
-            "by": "Üye 1",
-            "action": "claim",
-            "from": "*",
-            "to": "uye-1"
-          }
-        ],
-        "_pending": false
+        "deleted": true,
+        "updatedAt": "2026-11-28T10:52:54.032Z"
       }
     ],
     "prv:qubit-robotics-ftc": [],
