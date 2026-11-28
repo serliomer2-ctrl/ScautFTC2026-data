@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-28T10:50:57.392Z",
+  "updatedAt": "2026-11-28T10:52:28.358Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -859,6 +859,36 @@
           "flowerResult": null
         },
         "roomId": "pub:preview"
+      },
+      {
+        "id": "task:1f1c9e90-0c8e-4359-9f40-101daf82f571",
+        "kind": "task",
+        "roomId": "pub:preview",
+        "type": "match",
+        "title": "Maç #1234–#1235 arası Kırmızı 1 robotunu izle",
+        "assignee": "uye-1",
+        "assigneeName": "Üye 1",
+        "priority": "high",
+        "due": "2026-10-30T13:52:00.000Z",
+        "createdBy": "Mentör 1",
+        "createdAt": "2026-11-28T10:52:28.496Z",
+        "updatedAt": "2026-11-28T10:52:28.496Z",
+        "match": {
+          "from": 1234,
+          "to": 1235,
+          "station": "red1"
+        },
+        "pit": null,
+        "custom": null,
+        "manual": null,
+        "history": [
+          {
+            "at": "2026-11-28T10:52:28.496Z",
+            "by": "Mentör 1",
+            "action": "create"
+          }
+        ],
+        "scouter": "Mentör 1"
       }
     ],
     "prv:qubit-robotics-ftc": [],
