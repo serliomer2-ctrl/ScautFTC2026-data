@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-02T16:45:34.132Z",
+  "updatedAt": "2026-12-02T16:45:41.837Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -103,6 +103,22 @@
       "type": "public",
       "createdAt": "2026-12-02T16:42:12.511Z",
       "createdBy": "Mentör 1"
+    },
+    "prv:team-b7f68560adf0d3ae": {
+      "id": "prv:team-b7f68560adf0d3ae",
+      "name": "#999 Jjjj",
+      "type": "private",
+      "createdAt": "2026-12-02T16:45:41.827Z",
+      "createdBy": "Keke",
+      "kdf": {
+        "alg": "PBKDF2-SHA256",
+        "iterations": 210000,
+        "salt": "0q6ClnXmk9txrnBmDl5Fhw=="
+      },
+      "verifier": {
+        "iv": "1B4pIOgnLqSowVg0",
+        "ct": "IyltyItF1zAzswFWTlECVBk72WL5nhUGagKBckFAKjg+"
+      }
     }
   },
   "records": {
@@ -266,11 +282,11 @@
           "ct": "e+lhzB0SII/qfINbqHmmmyvDLZK39AaF9MnBC13srlPP"
         },
         "enc": {
-          "iv": "0rTSK9u+tuWfQxyM",
-          "ct": "gaOARbHxL0Tz42/SxGI5I51haUajkxvPK6PAxveQKPPsa88SiZD9Eng0ziTSRh4xXDovj+Qlt3H0b33pX1rTe1HhuDo6Ol9ViTYzvYYaNGr7zAp0Y8prbDrYPAOw41sOId4JXw=="
+          "iv": "fHZgyTP0Dz984EUT",
+          "ct": "JAMPwPRy5jYb/wcydFIQHmYkNpMoqwYetuDlvdOjrAPf2hFhBcdTKzStb0Gy/GkMQVwQmIndbFSU3GTscUcKCkD1Fe31x8EwK5s3Wq4VLVf8hguvxo3t3JAIKNxBQbA5uCE8wChtoMgw7OmDs6xEwiG/K2+coOUt4BXeWsnWcAujyi5PfCRafPuS1nKLB1BuswcdHDBBB1g6L7yBLRwYwTq473K5Lgi6144jyu/Ld6nWwgcoA3Vfi4FwQxpBtzXULze36oMaXWbhSgm9XqnLaggZU3IyT4cXFaky8SyZlqoJmk2ialv3aYLzs6KeIhWSijL3v6wQWuiqTe597UYTBVN3sK+MczHa+LwVbrk7GaxZjSoLUggXWaK056FKZBYZ/ldJnN2HIRgLpeo3"
         },
         "createdAt": "2026-12-02T16:45:33.900Z",
-        "updatedAt": "2026-12-02T16:45:33.900Z"
+        "updatedAt": "2026-12-02T16:45:41.836Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
@@ -299,7 +315,17 @@
         }
       }
     ],
-    "pub:hesaplar-sistem": []
+    "pub:hesaplar-sistem": [],
+    "prv:team-b7f68560adf0d3ae": [
+      {
+        "id": "member:user-2e37e1ca98ba6373f93b2245",
+        "updatedAt": "2026-12-02T16:45:41.827Z",
+        "enc": {
+          "iv": "lsw2OatqxsSb/UnE",
+          "ct": "rM2rLIqd0Gz4ZQVNoXf4WGc18A/vfx7MPaAAVJgdV6nIFqxatHdbsS6cGDrbp8Js3vny6MXHILCGNjcVwDCcjFc1UVfRznFPU+NLw98+E7iNXIJhHm8u+vtfR7PgN5Jjt0vgwv7QfkHJ6xhkrR0w0Nobr6fDcipCSoOz5y6Ky6NZSknllbFem0ge6UKUE/wjpnbdHlb3BL72YSOMzi1EYUVvVQrAdbGs8hLfS3VxdLX4L8gmAUcgMjkD443sSElzQgw+ExXIh2QvIFcurEsf81AyUs3KheOio+ox+e8G0jgN7Mha"
+        }
+      }
+    ]
   },
   "deletedRooms": {
     "pub:123456": {
