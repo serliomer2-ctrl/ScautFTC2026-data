@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-11-28T12:34:43.000Z",
+  "updatedAt": "2026-12-02T16:42:12.739Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -96,6 +96,13 @@
         "iv": "GNNMrx7Wg1yB9q3/",
         "ct": "+ajOP6+nzJFKTjdPjT0zzazFckJzaXthwSVbRU9ho3q8"
       }
+    },
+    "pub:hesaplar-sistem": {
+      "id": "pub:hesaplar-sistem",
+      "name": "Hesaplar (sistem)",
+      "type": "public",
+      "createdAt": "2026-12-02T16:42:12.511Z",
+      "createdBy": "Mentör 1"
     }
   },
   "records": {
@@ -272,7 +279,8 @@
           "ct": "Isl3pu2SXiYfM70wZ3yXoz/m0w1+aTVNxC3Sk2mO/XD5kKP7dKap4cUwx44XUgvpdf8WgpTjaObk7/XqmaRnF8sLgaZFNdgVlRy4El4M+vnZZuZBKY/IFjo8EpI3R5GN6EWFDEPyqcKyZyJN/+YKoICTFl4YGtPgTPdzj52IJpqF5imkmSoyAW9U15e93ZtorNFztaK3OPiu7HP2TQ=="
         }
       }
-    ]
+    ],
+    "pub:hesaplar-sistem": []
   },
   "deletedRooms": {
     "pub:123456": {
