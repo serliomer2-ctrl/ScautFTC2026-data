@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-03T19:32:56.901Z",
+  "updatedAt": "2026-12-03T19:33:33.899Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -118,6 +118,22 @@
       "verifier": {
         "iv": "1B4pIOgnLqSowVg0",
         "ct": "IyltyItF1zAzswFWTlECVBk72WL5nhUGagKBckFAKjg+"
+      }
+    },
+    "prv:team-47e10eb63dd05bfb": {
+      "id": "prv:team-47e10eb63dd05bfb",
+      "name": "#30749 Siyabot Robotics",
+      "type": "private",
+      "createdAt": "2026-12-03T19:33:33.598Z",
+      "createdBy": "Buğra Şahin",
+      "kdf": {
+        "alg": "PBKDF2-SHA256",
+        "iterations": 210000,
+        "salt": "372L5JrI0dCJekTODxheEw=="
+      },
+      "verifier": {
+        "iv": "Vjd0g87zFx0EDjgU",
+        "ct": "jdnf9Qbt3rtzSemZokTNLHMYFuVCj8Ljj1y+RtnxItgL"
       }
     }
   },
@@ -320,11 +336,11 @@
           "ct": "zA3OgyRXFyBO94IEriHcAATicFmKW0c2Vl/ebAVhoA0J"
         },
         "enc": {
-          "iv": "W8zm8YQwve0X0XtN",
-          "ct": "ReWtEjc/LbkLqjNflGVo7qY1ITnvr04pKjO6tHgqlTAjyiwZP+rqMckxnP0jqVMU9Jrc1gYowEDFFCldtwc5L0z6lyeEAgGL4MkjV/x+ZM4mW4M4ufst+eOAWh+myqCR7Dc7pt/BlW8lJrHGZRZDLWO6QBnZ0pOms7hs/J5SCrQ="
+          "iv": "rXT/te594BFMVu8P",
+          "ct": "ENVotoina0Nnqp0V/VTo/BQvuh2bQzcmYH647EjTeWsDAuEh4sBLt04CJGuHgGqmqTwAVaYboWnt9YkqQ33lZqG2mU2WkrpleYuf4VXLPBNHAExOqVI8sCwY9gemZPtH7gpbHSHU3PUhreqHbzO7lXQ0EVHK/ePG0yXheBcZn1J5rfgqlgbGwLalTPMcWfG5icwIAETGHx5mgH6jjohFiVZVfzmHc0uuRU9AePY/jBpNX5Z20o1OfyUGt9fakAdqmyZoeRNyYuBCqpWT7tqpUkohkHEqZkt+PR/evSVcHfYrfEQVcC1DUSRfbqB+l0jM0FwpNV7avLAec5Ekqbb0noeKXjXPU1W9j6IVlKVSi466svTXnM1aDetPFrqPvS++z0iaVLMx/RxQwFMFGSXFJxsUf4PFSFlsOL9Pr8QtVUpGTW+fgEj22PjPOTTLUn5uPSlH1OjnrBfYRRSJfqW+gG39tZXCjg=="
         },
         "createdAt": "2026-12-03T19:32:56.536Z",
-        "updatedAt": "2026-12-03T19:32:56.536Z"
+        "updatedAt": "2026-12-03T19:33:33.599Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
@@ -369,6 +385,16 @@
         "enc": {
           "iv": "MpV7HKDOdIqzJhUr",
           "ct": "Z/4Pw6IBDacNrxSQP6ydCoPKEUqB9ygD3yeoLGTsNdn6ESWi+3jlcxYqjBY3HQ4u5QI6jWdtau0yLABeGndEMKclF6QVh8R3jYfsG/Eo7z7FBq+krFNAzxJQl/696IOLm+pA/z7xoH0WXdVR8B8tEppiHDitzCOCmTHj39vPvkXUdSW5iFgNa/2nmQj9SSfnncrqtqGa8/tKDBjN9hiMj639OZPZ1XIHMx9xfK7pJqtMnSW5WynivN+7YZkNFQuZaGPC20ml/7MpLKJER2sYgZ/51G5GB+K35msGL0ZAvz4T7c61DnhXZv7FBOs2k5ANsun77LZgUQCsT21U6BcuhWxpGorf/1LCnMDXuEJ0qMJsnfMlih+Vo/eo8mqA8hdXt/kwc3p+cBkIEMp2PvJh78EOAwFas2qdLrx/tmEAqoc6qXtrWRkM0Vk9vvR+2WWiLVLJhNGnhGYcKwxwpCedEr2NB9JGIFJDmhBltOkNFtxfl9ZpSxLz/yXzv0vjRt7Cyxa0QeqHuqRIWuddXQ07xznAkpsnJWVN+6+iuEquyQunYpQrBxe4VSVc64zJXLyo4V1q/skVzu9ev8TILeMrMPipaxNuVy9ZJOzXp3mZ4Q9mapyQ4SB5yZY0jWzS1VkQIqGcPNMDbhfkcl8ewAgc/zRasfiJgWw4BKQiwAx+tOgq4EIMxoJZ3Izqo3POCu1123Z/"
+        }
+      }
+    ],
+    "prv:team-47e10eb63dd05bfb": [
+      {
+        "id": "member:user-6f0deeaddf82d741de18e280",
+        "updatedAt": "2026-12-03T19:33:33.598Z",
+        "enc": {
+          "iv": "C7xfJgh135eHy0ZO",
+          "ct": "gnSIl8s3rtnl0Xbx0FLyzEnA0EfSirqdn3xylu8JN+K30pJ0aD0YDi7Lw8a46ze5V31kYHuDfTg7sdrCmbcAwAhaGZ2ZHyaOr+T7IF+oJe4qRrB9sPWxAqurbPmmt2GV9XTmLAbWht+FofFUYSBIxAgaYu/wWm1m0+BoCIc6nYSIgaBk7CzyKuvW5pOtfcf3leZ4iXiSqfznSs66IM2RA/dS1sGFNULD/EAXRqqMGebbe307ZlqEdjXjqbstIiu7uazVZn6HAw0HXfMMjFahGXsYrwbFaEeoGQwBJoSc4OAJ4+0VvpwDTXz7k0oT"
         }
       }
     ]
