@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-04T19:22:12.546Z",
+  "updatedAt": "2026-12-04T19:22:38.320Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -134,6 +134,22 @@
       "verifier": {
         "iv": "Vjd0g87zFx0EDjgU",
         "ct": "jdnf9Qbt3rtzSemZokTNLHMYFuVCj8Ljj1y+RtnxItgL"
+      }
+    },
+    "prv:team-de3d2d34a5e0e4b9": {
+      "id": "prv:team-de3d2d34a5e0e4b9",
+      "name": "#25168 Şişli bilsem robotiks",
+      "type": "private",
+      "createdAt": "2026-12-04T19:22:38.034Z",
+      "createdBy": "Sibel türker altan",
+      "kdf": {
+        "alg": "PBKDF2-SHA256",
+        "iterations": 210000,
+        "salt": "tp/BklfJZJlOhJLLG8GA1Q=="
+      },
+      "verifier": {
+        "iv": "5M3uRS0l1CBWJDbf",
+        "ct": "56XBzMWRxV4KEL7+0rJzHo3aFXEvdBBjnYKLXXeR45MQ"
       }
     }
   },
@@ -564,11 +580,11 @@
           "ct": "a+tu5pj3I9Me0axFBLiT8Nh9cUCaN5GJuqr7Zf1QUwDo"
         },
         "enc": {
-          "iv": "u0YKZS9llYMVrwiI",
-          "ct": "O0mr0SAUgL9g+Nf4xC6bzYfYDJFhwe3CmCyB0q59ysQi59XWwW4iKn26RVZYlN0ZEBPEBRrLDxeHK2TwAGsWZeya5Ql/A8eKMUB5hDaouAQJEqtyJlLrK5j14uxSmX2ncu6EISdjL7TKf01/TtemY2j2oP+wFF9LLkQAw2Y7uAiJGmg="
+          "iv": "9hLxrERSQQPFsko2",
+          "ct": "3T0etXkRvljfjy6Y/R27CJJKedMgpxqBGVAbXYg9UMVhkmZFoPApT0zOZ5Eb40vWupwtZY3TO/2qxT8jW2UiOzIk2hZ4XvD9gLgebpEHVvMcjpF8oCYS7LukBxrR+OCxlroy0adEMQL8Vq1ndx9kzcHJy2a/N9PWxF4wBBqXRP/AwSnEORSiRnwns5rnEgYh6OQRf7TMTkwzRHoI1FiwndD5Vnsjh7OonQvari5hlzsUgOCuIoNhAN78EnjX5h6YZNt/RXvLNzNDjdFk17kIe6Q4bRVzLGA6/Do5LLPsGUnaEFB13DTBUMiwl86V8Uc4L2RgQtwVIAArKjte/7s+ozKmay7Rac4lOMHSNSPu6NTWY8geymLTLAja9yLW1p+fh85wfESGWwV+kCFPLoskv0Xsel5bEFrNpldBKuU9P092+P8m1in9b6Aay8J1/tKSXzTfDbIU3Afu4KO2eUmLopMhr6r0lK+NFwnDQCpKwF1GfIX9FNZS"
         },
         "createdAt": "2026-12-04T19:22:12.241Z",
-        "updatedAt": "2026-12-04T19:22:12.241Z"
+        "updatedAt": "2026-12-04T19:22:38.035Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
@@ -623,6 +639,16 @@
         "enc": {
           "iv": "C7xfJgh135eHy0ZO",
           "ct": "gnSIl8s3rtnl0Xbx0FLyzEnA0EfSirqdn3xylu8JN+K30pJ0aD0YDi7Lw8a46ze5V31kYHuDfTg7sdrCmbcAwAhaGZ2ZHyaOr+T7IF+oJe4qRrB9sPWxAqurbPmmt2GV9XTmLAbWht+FofFUYSBIxAgaYu/wWm1m0+BoCIc6nYSIgaBk7CzyKuvW5pOtfcf3leZ4iXiSqfznSs66IM2RA/dS1sGFNULD/EAXRqqMGebbe307ZlqEdjXjqbstIiu7uazVZn6HAw0HXfMMjFahGXsYrwbFaEeoGQwBJoSc4OAJ4+0VvpwDTXz7k0oT"
+        }
+      }
+    ],
+    "prv:team-de3d2d34a5e0e4b9": [
+      {
+        "id": "member:user-23c42bf60061a3ced878a51a",
+        "updatedAt": "2026-12-04T19:22:38.034Z",
+        "enc": {
+          "iv": "/hDPh/iKQ6AFP8g9",
+          "ct": "gMWh1dt5S6fXBdcQwUQFka6IhdWs0KqIVUv/DNHuef4qDSU0fuXMzr/iBEIzbcTES3MC0fZLb7Hvj0lCsPXQW2gYPEsl0j6HCd7PEtnkbcJ+kofFk4BHgiU7JL3hReo6kSOFUhw8tmqTvv8Hly/mAVWaA4T2J0rZy+8WxnsWG3DnaJ9xrSB9GjfrgNrkvmCZcQkoVGZc6Yx4To0FbrVvlyQeg8CL9VmXtXxeb9FosVR9HXcVgzJKcGfotC2lchWO7OL0rFKMcmkM2WR8EqZrnW8r5jgcKZO+JXlouCHkJ+wCEcIwldteH595yV8SKElOLuG+"
         }
       }
     ]
