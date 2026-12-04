@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-04T19:32:43.015Z",
+  "updatedAt": "2026-12-04T19:33:01.320Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -150,6 +150,22 @@
       "verifier": {
         "iv": "5M3uRS0l1CBWJDbf",
         "ct": "56XBzMWRxV4KEL7+0rJzHo3aFXEvdBBjnYKLXXeR45MQ"
+      }
+    },
+    "prv:team-20f1ea33444d727e": {
+      "id": "prv:team-20f1ea33444d727e",
+      "name": "#32012 okeanos robotik",
+      "type": "private",
+      "createdAt": "2026-12-04T19:33:00.904Z",
+      "createdBy": "Sibel altan",
+      "kdf": {
+        "alg": "PBKDF2-SHA256",
+        "iterations": 210000,
+        "salt": "42rtpTm7JwxXKl2og/COJg=="
+      },
+      "verifier": {
+        "iv": "y5oIB7dWHm2YZjwt",
+        "ct": "8Otjhh57cUoSAPYMuJl6GMz0yS9Yr/SVx0+bmZM9WATU"
       }
     }
   },
@@ -599,11 +615,11 @@
           "ct": "F1SxZ2vtvO9Em96CBspTTYvlb4AEeMENdMsDQ5MTUoLl"
         },
         "enc": {
-          "iv": "ffkgiSI5VOcvo5xc",
-          "ct": "n6J5ThqkqvADllKpCL8Z2JJe6XktQGkUGQpyol598MTKW6ucfFOTgSDqikGBq7D4SmgzinYEv2PSDYdtmVe+eclE2upxNquh5SZ+a47/pTwcTm7asbAshET9jno+vWmssBDcw5PSh5ov2pKVfPU="
+          "iv": "IqZLUqjeUCSDH56a",
+          "ct": "T7m2eexbj1Icy7DAuHebprHT/raq0ZtN0y8V06Z971i7NNa21F/zydLVDl3RECg8o6fZmus3HSigtjGTf8PQsw6JaLz3XP0namyyjc3UhnN1zB/sX8fuYR34yDEMzz8spMwCdQxEKPT6klXTRqJiXofQ3T9HcSA8R9K5Srsi9cB5JOK1kTe8Gnrh222+P6juj+9vISSa+zDFx6ws/1KetQdDmunaNfsIfcwYX/1BGDgm3TRXN7JjBcCA3QRlWcZ7sxy64SdGKnt0Q0EOW7BlfGrkKLNPncV5SJtqK/cUbITT5J9aw8pcraYjydIrp+dLCxkxE93Xzs4ot3Ie/ar8/4rKRjtiddOQNzaG9DYrUEWkpsUriTpg/HN9hdqfJw9ulesuYdFiwLOL6y7QpVkgjyFoT9S/JCYQ0GEgDblvDTubdWFJ395jMtQm0e6OdTAVlrI="
         },
         "createdAt": "2026-12-04T19:32:42.672Z",
-        "updatedAt": "2026-12-04T19:32:42.672Z"
+        "updatedAt": "2026-12-04T19:33:00.905Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
@@ -676,6 +692,16 @@
         "enc": {
           "iv": "U42p2r9UfNh44c7y",
           "ct": "nxYN7VlTMn9LuXs7Dw2bIzT5rhOzG4e1mCQh2uWVxB8XszawulWis1Q+tQrEJ/M7rt5Y/YEjx+1eXgDVJYF7DJ3IdJDlv3wpurrN5hie52tA3RMtmkKBUggNCdCOCSXhdyJdfUOLSvsnHyFdJ/+Wm7ZtcvNV+7paWQ5gGrpRZ1dupfqcHcNYcz5uKRYmznaiLz+YueUSA0AWQPm8y3HdNiB1pELYSTqlDVtV180Rh6Lne9K7CK8SLvNeWiWy8fFeTUdcnjCxKzGxhq21vJ/fxtuIBkh/3vmKN0CqK/PK5Nircapf3vlc34wvL1vXZLFPGA=="
+        }
+      }
+    ],
+    "prv:team-20f1ea33444d727e": [
+      {
+        "id": "member:user-985b6673a15d83024ef70024",
+        "updatedAt": "2026-12-04T19:33:00.904Z",
+        "enc": {
+          "iv": "wgL3JtKMYxSsOD0s",
+          "ct": "/AucoJ8MvRXJ+2YUDKpOq+UBNfjetSTE97sufb6Q6yliezVlkaARpqfvwI10z3wTJILpyaEV9IEvymiMK5/WZ8uybIdyabf70zQ563i7Mzk2LGH0NqRiBa7hBp3OuObQnWQefW4KD8utiMgUMSEJTGYDx2DPutWXRDAW0H6pjoOcy3q23ofIltVX5xqxYWaajxhzCLzkDY8IYSE0c9Yips85gbH41sJV/9gMyxWxSqkWM3BuNkChdSl5oDXmClVs7t5QU5QjSSY2CcXTQSzAtoJLfsmsh65zntkhrot3vqB2Ohsoll/kIaO5DA=="
         }
       }
     ]
