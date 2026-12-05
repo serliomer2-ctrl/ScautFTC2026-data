@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T10:40:16.139Z",
+  "updatedAt": "2026-12-05T10:40:51.108Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1109,10 +1109,16 @@
       },
       {
         "id": "039740bc-c688-4365-9502-d033833a89f5",
+        "roomId": "pub:hesaplar-sistem",
+        "deleted": true,
+        "updatedAt": "2026-12-05T10:40:48.675Z"
+      },
+      {
+        "id": "ff7b02bc-31ef-400c-9505-6e4a808555f6",
         "schemaVersion": 1,
-        "createdAt": "2026-12-05T10:40:16.542Z",
-        "updatedAt": "2026-12-05T10:40:16.542Z",
-        "scouter": "Azra Özer",
+        "createdAt": "2026-12-05T10:40:48.675Z",
+        "updatedAt": "2026-12-05T10:40:48.675Z",
+        "scouter": "Yusuf Patur",
         "match": {
           "teamNumber": "25163",
           "teamName": "",
@@ -1133,9 +1139,9 @@
           }
         },
         "auto": {
-          "hasAuto": true,
+          "hasAuto": null,
           "performance": "",
-          "success": "partial",
+          "success": null,
           "odometry": null,
           "vision": null,
           "startPosition": null,
@@ -1145,7 +1151,7 @@
           "soloTip": null
         },
         "teleop": {
-          "autoAim": true,
+          "autoAim": null,
           "driverAssist": null,
           "assistDescription": "",
           "driverRating": 4,
@@ -1159,23 +1165,24 @@
         },
         "roomId": "pub:hesaplar-sistem",
         "cycles": [
-          18.4,
-          57.9
+          20.8
         ],
         "timeline": [
           {
-            "t": 48.4,
+            "t": 50.8,
             "a": "teleop_score"
           },
           {
-            "t": 150,
+            "t": 160.2,
             "a": "tag:carried"
+          },
+          {
+            "t": 170.4,
+            "a": "tag:defense"
           }
         ],
-        "tags": [
-          "carried"
-        ],
-        "scouterId": "user-6deced8652877331e8703b15",
+        "tags": [],
+        "scouterId": "user-0e67f0d9a170fdb929e426b5",
         "scouterRole": "member"
       }
     ],
