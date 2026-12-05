@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:13:50.431Z",
+  "updatedAt": "2026-12-05T11:13:59.338Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -3524,105 +3524,9 @@
       },
       {
         "id": "885d41e8-a5be-48d9-9cb2-b9615c52b225",
-        "schemaVersion": 1,
-        "createdAt": "2026-12-05T11:13:35.652Z",
-        "updatedAt": "2026-12-05T11:13:35.652Z",
-        "scouter": "Doğukan Doğan",
-        "match": {
-          "teamNumber": "30754",
-          "teamName": "",
-          "matchNumber": "Q7",
-          "alliance": "red",
-          "notes": ""
-        },
-        "robot": {
-          "drivetrain": null,
-          "drivetrainOther": "",
-          "intake": null,
-          "abilities": {
-            "hive": null,
-            "flower": null,
-            "nectar": null,
-            "pollen": null,
-            "stealFlower": null
-          }
-        },
-        "auto": {
-          "hasAuto": true,
-          "performance": "",
-          "success": null,
-          "odometry": null,
-          "vision": null,
-          "startPosition": null,
-          "routeCount": 0,
-          "pickupSource": null,
-          "tipCount": 0,
-          "soloTip": null
-        },
-        "teleop": {
-          "autoAim": null,
-          "driverAssist": null,
-          "assistDescription": "",
-          "driverRating": 0,
-          "carryCapacity": 0,
-          "tipCount": 1,
-          "accuracy": 60
-        },
-        "endgame": {
-          "flowerPlanned": true,
-          "flowerResult": "done"
-        },
         "roomId": "pub:hesaplar-sistem",
-        "cycles": [
-          57.6
-        ],
-        "timeline": [
-          {
-            "t": 87.6,
-            "a": "teleop_score"
-          },
-          {
-            "t": 136,
-            "a": "flower_done"
-          },
-          {
-            "t": 140.5,
-            "a": "tag:defense"
-          },
-          {
-            "t": 143.5,
-            "a": "tag:brownout"
-          },
-          {
-            "t": 144.7,
-            "a": "tag:tipped"
-          },
-          {
-            "t": 145.4,
-            "a": "tag:climbFail"
-          },
-          {
-            "t": 146.7,
-            "a": "tag:carried"
-          },
-          {
-            "t": 148.1,
-            "a": "tag:noShow"
-          },
-          {
-            "t": 148.6,
-            "a": "tag:fast"
-          },
-          {
-            "t": 150.5,
-            "a": "tag:fast"
-          }
-        ],
-        "tags": [
-          "defense"
-        ],
-        "scouterId": "user-091d5caf0675e71bbf643589",
-        "scouterRole": "member"
+        "deleted": true,
+        "updatedAt": "2026-12-05T11:13:53.996Z"
       },
       {
         "id": "f06a1316-5973-4acc-b598-32fd6e89b707",
@@ -3757,6 +3661,80 @@
           }
         ],
         "scouterId": "user-7559d288ba3ad7ba6c3dc73f",
+        "scouterRole": "member"
+      },
+      {
+        "id": "ef882822-449c-49b8-981f-877152b3205b",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:13:53.996Z",
+        "updatedAt": "2026-12-05T11:13:53.996Z",
+        "scouter": "Omer Menekse",
+        "match": {
+          "teamNumber": "30754",
+          "teamName": "",
+          "matchNumber": "Q7",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "partial",
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 2,
+          "carryCapacity": 0,
+          "tipCount": 1,
+          "accuracy": 60
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "cycles": [
+          41.7
+        ],
+        "timeline": [
+          {
+            "t": 71.8,
+            "a": "teleop_score"
+          },
+          {
+            "t": 151.6,
+            "a": "tag:brownout"
+          },
+          {
+            "t": 156.5,
+            "a": "tag:carried"
+          }
+        ],
+        "tags": [
+          "carried"
+        ],
+        "scouterId": "user-106b4928322c2df49700deca",
         "scouterRole": "member"
       }
     ],
