@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:19:21.078Z",
+  "updatedAt": "2026-12-05T11:19:25.768Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -4349,6 +4349,92 @@
           "fast"
         ],
         "scouterId": "user-0e67f0d9a170fdb929e426b5",
+        "scouterRole": "member"
+      },
+      {
+        "id": "6a364f13-1255-44b1-8536-8bd4df067c12",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:19:25.836Z",
+        "updatedAt": "2026-12-05T11:19:25.836Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "30749",
+          "teamName": "",
+          "matchNumber": "Q8",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": null,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 3,
+          "carryCapacity": 0,
+          "tipCount": 1,
+          "accuracy": 30
+        },
+        "endgame": {
+          "flowerPlanned": true,
+          "flowerResult": "done"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "cycles": [
+          40.2
+        ],
+        "timeline": [
+          {
+            "t": 70.2,
+            "a": "teleop_score"
+          },
+          {
+            "t": 83.8,
+            "a": "tag:brownout"
+          },
+          {
+            "t": 147.5,
+            "a": "tag:defense"
+          },
+          {
+            "t": 150.3,
+            "a": "tag:carried"
+          },
+          {
+            "t": 153.5,
+            "a": "flower_done"
+          },
+          {
+            "t": 162.6,
+            "a": "tag:defense"
+          }
+        ],
+        "tags": [
+          "defense"
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
         "scouterRole": "member"
       }
     ],
