@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:27:03.476Z",
+  "updatedAt": "2026-12-05T11:27:06.269Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -4847,6 +4847,90 @@
           "fast"
         ],
         "scouterId": "user-091d5caf0675e71bbf643589",
+        "scouterRole": "member"
+      },
+      {
+        "id": "9329299e-79c2-4b13-b59b-715706c12b96",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:26:59.926Z",
+        "updatedAt": "2026-12-05T11:26:59.926Z",
+        "scouter": "Ömer Serli",
+        "match": {
+          "teamNumber": "25039",
+          "teamName": "",
+          "matchNumber": "Q9",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "hive",
+          "routeCount": 0,
+          "pickupSource": "both",
+          "tipCount": 1,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 5,
+          "carryCapacity": 4,
+          "tipCount": 3,
+          "accuracy": 90
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 5,
+            "a": "auto_score"
+          },
+          {
+            "t": 49.6,
+            "a": "teleop_score"
+          },
+          {
+            "t": 98.2,
+            "a": "teleop_score"
+          },
+          {
+            "t": 127,
+            "a": "teleop_score"
+          },
+          {
+            "t": 143.6,
+            "a": "tag:carried"
+          }
+        ],
+        "cycles": [
+          19.6,
+          48.5,
+          28.8
+        ],
+        "tags": [
+          "carried"
+        ],
+        "scouterId": "user-7559d288ba3ad7ba6c3dc73f",
         "scouterRole": "member"
       }
     ],
