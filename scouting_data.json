@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T18:11:08.123Z",
+  "updatedAt": "2026-12-05T18:14:14.727Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1596,6 +1596,27 @@
           "ct": "ioCQoBIl6NxXJZKEC4NUXio7IRFEnhVjirvLU2MZ6ZIBitbg4dNM+uc2oKeQjk+aHlCJATB2GPK6olWZd3r69GyGFVQ1UyTxOMB3LG3MOqIk5Z7qxpHXZJAcADDfr6UdjGJgPxFj6TaabJ0SH250BpLMM3SwQipnAEIgon1wM/0Tx4xPIFJfxMOB7xarz4iA60imgmK9uV4L9UKMOS5B9Kw4nT5xF3QernQwu0YZg3DYPLxuot1JOP4WDndvA0gWtr7Pl+OUQb2vS2sgdg=="
         },
         "updatedAt": "2026-12-05T18:07:52.452Z"
+      },
+      {
+        "id": "user-dea48a878b83c855bd350aeb",
+        "kind": "user",
+        "adSoyad": "Zeynep Duru Bavlı",
+        "login": "durubavli12@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "dhMel+TVP91dY++/Z26G6A=="
+        },
+        "verifier": {
+          "iv": "CuZrNv9NbUt7Ee5C",
+          "ct": "bLBFvydHS34RlsthPvQY7qoj+uoLm6Vh1Hb8401VxXZC"
+        },
+        "enc": {
+          "iv": "Su0LZNiBqJm+qOq4",
+          "ct": "s2RxGeqNBK5CDZXc2WEP+Z/Cr6Zp2lsdi/sosRlbFT7+dbEd7vEOlAd13m+Sy/gCwk0DVP33hphFwgZrO4cvIkUAGvLFVWbi3pA/BbgkqGZ0nuDIlx8Q/8p5fPeoM9e093iVybfZCP7cIKQP1a4mEhENCgm9EKGFCr/jfKv7Lkaps8IqMWWN9JudVuQlG9moSTV71JIL"
+        },
+        "createdAt": "2026-12-05T18:14:14.344Z",
+        "updatedAt": "2026-12-05T18:14:14.344Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
