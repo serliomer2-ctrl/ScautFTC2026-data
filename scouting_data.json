@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T20:13:59.209Z",
+  "updatedAt": "2026-12-05T20:33:40.407Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1671,6 +1671,27 @@
           "ct": "PP/nil5tJ/Mp7J8vFhvivGz4FaoLovVXH+w+FwvgcNYWRyPT4r1tpDnMR83l7Mhp7ekt/hwJJKFtRyhRFUTa7L+bq0E6vn6Mm+CJ0TwPZ1+/u0rKkZucLsbrfUkm/6FoiFEFj1lVw9BwAAO/ctKUbF11Vc6wVVPhQdwCXr1dU99f0P1zySKn0hdps6gjvemDZbhJQEIJgsKZvKfYsjo0mHujoqJChnlMo5WRA/VnM+IK92oZHpOnAqHzyCbIaHytlIwsdcrbB98lASQ3vxA/29HjXL5A+4Xysr5L/cRGS8W47iKFSR0Ap9QURV0="
         },
         "updatedAt": "2026-12-05T20:13:29.015Z"
+      },
+      {
+        "id": "user-62dc3319f4999613d81e170c",
+        "kind": "user",
+        "adSoyad": "Enes Gönüllü",
+        "login": "enes",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "EQsry5t5equuIdRxKZKfsQ=="
+        },
+        "verifier": {
+          "iv": "18cPqA/pWsqX9fJ6",
+          "ct": "5RsB0bKGek4pJkO5hyDQVy2fQ9vMW296EJ3+R+/Ey8Si"
+        },
+        "enc": {
+          "iv": "uULID9NMJx2FX2ym",
+          "ct": "tScM0IxosnDcbLAO2Gi2y0eea/lQHFhF3PsSmLSBOEEkyWEaeuSTPVlphaEO6jDq8RGtxcUnw1qsXNpgRwzhO5/XpEsjQwgeyZz2PE91mRx6CNfaJC4fjk3/jBQPRp2qj8MkRjRhIWSQh5LYMaUIayYUsI+ZS1Fay6vX8m2lADWieA=="
+        },
+        "createdAt": "2026-12-05T20:33:40.492Z",
+        "updatedAt": "2026-12-05T20:33:40.492Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
