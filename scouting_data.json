@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T10:43:21.456Z",
+  "updatedAt": "2026-12-05T10:43:40.808Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1050,62 +1050,9 @@
     "pub:hesaplar-sistem": [
       {
         "id": "c6f7a772-4c24-4386-9445-ad39c220232e",
-        "schemaVersion": 1,
-        "createdAt": "2026-12-05T10:40:13.206Z",
-        "updatedAt": "2026-12-05T10:40:13.206Z",
-        "scouter": "Doğukan Doğan",
-        "match": {
-          "teamNumber": "25039",
-          "teamName": "",
-          "matchNumber": "Q2",
-          "alliance": "red",
-          "notes": ""
-        },
-        "robot": {
-          "drivetrain": null,
-          "drivetrainOther": "",
-          "intake": null,
-          "abilities": {
-            "hive": null,
-            "flower": null,
-            "nectar": null,
-            "pollen": null,
-            "stealFlower": null
-          }
-        },
-        "auto": {
-          "hasAuto": true,
-          "performance": "",
-          "success": null,
-          "odometry": null,
-          "vision": null,
-          "startPosition": null,
-          "routeCount": 0,
-          "pickupSource": null,
-          "tipCount": 0,
-          "soloTip": null
-        },
-        "teleop": {
-          "autoAim": true,
-          "driverAssist": true,
-          "assistDescription": "",
-          "driverRating": 4,
-          "carryCapacity": 0,
-          "tipCount": 0,
-          "accuracy": 50
-        },
-        "endgame": {
-          "flowerPlanned": true,
-          "flowerResult": "done"
-        },
         "roomId": "pub:hesaplar-sistem",
-        "tags": [
-          "defense",
-          "fast",
-          "carried"
-        ],
-        "scouterId": "user-091d5caf0675e71bbf643589",
-        "scouterRole": "member"
+        "deleted": true,
+        "updatedAt": "2026-12-05T10:43:40.833Z"
       },
       {
         "id": "039740bc-c688-4365-9502-d033833a89f5",
@@ -1322,6 +1269,75 @@
           }
         ],
         "scouterId": "user-d01c3751105082b7331703f9",
+        "scouterRole": "member"
+      },
+      {
+        "id": "7ac72668-71b1-4539-8b1f-d929363cb11c",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T10:43:40.833Z",
+        "updatedAt": "2026-12-05T10:43:40.833Z",
+        "scouter": "Ömer Serli",
+        "match": {
+          "teamNumber": "25039",
+          "teamName": "",
+          "matchNumber": "Q2",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "fail",
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": "none",
+          "tipCount": 0,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": true,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 1,
+          "carryCapacity": 4,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "tags": [],
+        "timeline": [
+          {
+            "t": 228.3,
+            "a": "tag:brownout"
+          },
+          {
+            "t": 232.5,
+            "a": "tag:carried"
+          },
+          {
+            "t": 232.9,
+            "a": "tag:tipped"
+          }
+        ],
+        "scouterId": "user-7559d288ba3ad7ba6c3dc73f",
         "scouterRole": "member"
       }
     ],
