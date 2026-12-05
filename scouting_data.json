@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T20:42:29.388Z",
+  "updatedAt": "2026-12-05T20:43:41.390Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1751,6 +1751,27 @@
           "ct": "dP/wBJTkO21boa4fCH9bU4emaI+YI4zc+jKoaJSbuWQRl2nLP8TjPz4GTexrv+I5iokWqrshwHOMac0ftOzEwYhL5WTuF4lEs5RIQDzicN4TmdZkA0cYAvsCSNe4okJR/4oiJC01ybObOoU7ZNqMnXMtRLCwVuBsGaurgradRTwJekswnosj9E3vcAuo59QEYaiMO8d1CvueYv/aVpjzfabsFZrM0jMG7CEsZ99xLueDhOtT8GSKrBFRirwKMY8PCbIe4c23W/RdRtDAbWCT7fmQzJg="
         },
         "updatedAt": "2026-12-05T20:42:44.060Z"
+      },
+      {
+        "id": "user-422c342717f37dd72d857a53",
+        "kind": "user",
+        "adSoyad": "Poyraz Öztok",
+        "login": "poyrazoztok",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "j95RhagnL/UFq3XZW5uOKw=="
+        },
+        "verifier": {
+          "iv": "3MHXv7psWPcJD9Ai",
+          "ct": "WwSXR0R/hOGQcY1+sb8GRmlqbenfxkYu7vBSGdtiLTA2"
+        },
+        "enc": {
+          "iv": "HoVR5MJI3xRjjAcw",
+          "ct": "6Ht0oB+zFhcx+ygtlUeFeO3Kvp6VOqw3f5JwMU67+Vn8MyLk5vJ7YKifdstLjfssh9nmiAUPWNtiEQ3n+LAE64CGOCpaBNNSc3cybyr27lEKvccM9tmsMJmkQ+npp4mTlvJTJnV+CYvlTXGI9eDl2/tR1B8GESl5Gt8DI1k3DN6Nsf3n936U"
+        },
+        "createdAt": "2026-12-05T20:43:40.730Z",
+        "updatedAt": "2026-12-05T20:43:40.730Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
