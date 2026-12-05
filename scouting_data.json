@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T12:30:07.077Z",
+  "updatedAt": "2026-12-05T12:30:34.852Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -166,6 +166,22 @@
       "verifier": {
         "iv": "y5oIB7dWHm2YZjwt",
         "ct": "8Otjhh57cUoSAPYMuJl6GMz0yS9Yr/SVx0+bmZM9WATU"
+      }
+    },
+    "prv:team-d4d76c4e015a3da3": {
+      "id": "prv:team-d4d76c4e015a3da3",
+      "name": "#37677 Qubit Robotics",
+      "type": "private",
+      "createdAt": "2026-12-05T12:30:34.467Z",
+      "createdBy": "Adil Şahin",
+      "kdf": {
+        "alg": "PBKDF2-SHA256",
+        "iterations": 210000,
+        "salt": "uQcNaonjcAcGWnHH5a00hQ=="
+      },
+      "verifier": {
+        "iv": "qmRLWOQePd7CvuLT",
+        "ct": "0WxoEcUpW4aRGwSUiyzY62bJMblAcbZPGLvME0XTPCOf"
       }
     }
   },
@@ -1109,11 +1125,11 @@
           "ct": "7Lbc5A4ja56LoTu9ZIemraiS9l+KqJbsTZLnLfOFFg9/"
         },
         "enc": {
-          "iv": "8wzzXx4wrlmpmsNW",
-          "ct": "EvMs8lexiRPyO5N2PsxWXcAGp73qbql46SPextT9ni1RqF0xLHNSdNWTLbCXhJi1a0KhsgOy9zBiJLygB6tUMfoOdrTH2SM1J1e1WRfUKY15Ajc72en5vXZJrjFv/qNn5C+PcBn9z0vH5jTRY9kw"
+          "iv": "mHZ+xJ6wEPoHxxHq",
+          "ct": "3DqtxA8Ns/rNgg3dI0f/CwDqXhUUc7vcjqR6rpa0m+F6NGzx4uG8s1zxyTBabKliLDlkrsqpmMP2p3kkejTPJ1BDxMJOHE8zdWdFQGMVmmOSUnBMpv9dHN/gJU9pttcT26I0YxkGCR9gSrq4C/ctiEyPIV/Su0MSdqQgJIl6IGVuwFg0tNVEMo2Mgf4aOc1LtcSzcF64BDjMsJEseAqRa8BVS4U/4/i0yrInOH3yNWa7FaMwFDw5jD+rs8kB7fnv7d2tHncNuxdj7sp2iKHUyXglFXU04yrxk8cyBe4S7ddIWGShmjLUGmE7yxQzaSioxOVmaSElm2unRowT8wez9XyjXpl4zazdqgHB+PM7czBc8uQAbhfFCtCZ4uqRzRl/tiNMqPrbxH4lsLsl91vYrV6J2ngOgL5pxycvFvDN4QapB8PBqV1G9gn9uO4F2XuB5g=="
         },
         "createdAt": "2026-12-05T12:30:06.604Z",
-        "updatedAt": "2026-12-05T12:30:06.604Z"
+        "updatedAt": "2026-12-05T12:30:34.468Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
@@ -5587,6 +5603,16 @@
         "enc": {
           "iv": "SoXg/2RCshumQ84M",
           "ct": "IoAKda8/DNwxknN+s0lyA69tY2XXGxt2eeqyiWu088s2BkzWa1es846Pw3cN3WNN7Y4MZs0FUCAbACT53TFKNOkX706IuFzl0eCrthNUvFoe8fgICrzWpfVAeepXP0cFdmOL6c+fShm3K+XqhSd0SG5ggMrUM+E6Cmli5dFxabpMNBupW+urWglxiR9loSVjMmY6qfmnJLmlWFWdqxHZ98qJqpaW6KPv9XnDLDCGksazkSkrT3IK+mdoUsGDFJdVXETZinMJ/H7MrZdLHmUrduUGcNEZVcmLFTZwEr5b2kRko7wqsFbIRB+zmy8AaXiQLA=="
+        }
+      }
+    ],
+    "prv:team-d4d76c4e015a3da3": [
+      {
+        "id": "member:user-7b6cecf4d4884dec8047e2bf",
+        "updatedAt": "2026-12-05T12:30:34.467Z",
+        "enc": {
+          "iv": "xBKQbjXPcbQeUPaZ",
+          "ct": "UCYklWIWy7i7v1j1dBy72p++dwha1njOGWa77Nhj6wEci9Pc69O2KH/vwDFqNtfEE0ze/3HlKeMVSYZXR0RiaXTPqawcaUgYTb06LxvNlqvJU0UySsLHRZrhy+1JL9doYJ9k4XAaqMZTy6fFXZFjv5AQswHkgr1FpxKbmj7QzasUCvNDzpYtP8buw6YQUUY/jryKD5stI3mVRJ74HJgl+U+K3G4UbCIKWDp4Qb+qxA8x8n+ydnlJSD4USU54n7tXHVIde4kiB55KHHDlr+zuLot6zh83tlROUlUwXa9zFMuErqTGm9S7IdlEfQ=="
         }
       }
     ]
