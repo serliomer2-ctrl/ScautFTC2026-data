@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T16:47:52.084Z",
+  "updatedAt": "2026-12-05T17:56:50.437Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1476,11 +1476,8 @@
       {
         "id": "msg:B272UC6HZC",
         "kind": "msg",
-        "to": "user-a0b9734dcb7c7fe942860efe",
-        "text": "Eğer bu mesajı görüyorsan bana haber et",
-        "by": "Yönetici",
-        "at": "2026-12-05T16:42:28.131Z",
-        "updatedAt": "2026-12-05T16:42:28.131Z"
+        "deleted": true,
+        "updatedAt": "2026-12-05T17:56:50.236Z"
       },
       {
         "id": "esc:user-944b0a850da308b1f9bd1994",
