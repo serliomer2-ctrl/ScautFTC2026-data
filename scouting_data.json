@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T22:09:52.600Z",
+  "updatedAt": "2026-12-05T22:15:20.688Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1794,6 +1794,27 @@
           "ct": "YF5wK07TXmCU4TsXzKyV8+m4CtTEMcVXdLr3Ynna12B1BDa1K8qjrGQVT8JcSUWJ8njMiTrfHtiB+WqGQ6ZjKJoNcNSBlyoB9KD4Z+D/2QLYCvi4VpwLIdf15GQe712QFcfIfh6pcO4sBD1/Fi2q2URjpdh0/kSb7nbKmR0za2M1WBv2/WyeN7eSLKMAk8+AbVdZOlTUYFw3/IqZInJRXx0MyPB5oo5tSjjKKj7PI5XZkVIh1WwyJsAEhUzN4hLN8mD6RbRB+TxH"
         },
         "updatedAt": "2026-12-05T18:56:32.102Z"
+      },
+      {
+        "id": "user-5371dd7cf687dac920958195",
+        "kind": "user",
+        "adSoyad": "Emin Volkan YOLCU",
+        "login": "evy.aci@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "xwROrABDlgh4pG2iQtVFAA=="
+        },
+        "verifier": {
+          "iv": "uBoQ/xek4Ch0eg8+",
+          "ct": "EkgcVfDE/66wnaOJumYZFFw3qATADPsnGZlSsSdXyqei"
+        },
+        "enc": {
+          "iv": "gipVI0n7lx/v80TE",
+          "ct": "SEQaoG31ksvHpLd3HicZ58QekeQopMYFGze4vFLC5KH29kh33ib9LJD/bXzhYIl+ellW2hsr3U/FjoNsQnEpiK+DUyNYaip4AZHQdar0qTVAz57ArZ4S1CaSGgi/hcpw3V2eh/hm5VFllNpVeRHEVqTpyr1y2/ck7eYR2ZY4qtTAnE66/pyh5II/o+opzH7dpA=="
+        },
+        "createdAt": "2026-12-05T22:15:20.133Z",
+        "updatedAt": "2026-12-05T22:15:20.133Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
