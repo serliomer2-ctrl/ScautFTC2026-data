@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T15:07:20.438Z",
+  "updatedAt": "2026-12-05T15:25:37.362Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1408,6 +1408,27 @@
           "ct": "jP1P2UzDhvZhZYR6s4iQGFbQRT0XkM0hClfpZeKaZlZE4+BtqtHoEOSn0acS0OyUVmjW3psMFJ0Ks40O7XWnfmnodn9b9zRIDtoV9Rer+vEiPwuwas06guZJJDWg+mMwUJyB0FQAUX3llISXRWGNhmev8zhSd5Qg3/hDUN1hJiig7h4K3ISqBs9l/dWaNdbHOzDH1cEZAIhuJy1b+qAvj4Esi4IMAt3VfotNRVdPDGWxOq1HCmh0qgpZxH0CwQ3B0F6+iSpCgOKCXg=="
         },
         "updatedAt": "2026-12-05T15:07:00.317Z"
+      },
+      {
+        "id": "user-9c5a08e47a4be427ccf89bf9",
+        "kind": "user",
+        "adSoyad": "Aras Deniz Mirza",
+        "login": "arasdenizmirza@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "woO099M8rRSWp3SXlrzhxw=="
+        },
+        "verifier": {
+          "iv": "tRAaeQCsQV8EiSx2",
+          "ct": "krkOcdetVnsimfuC8FtICRfXOmr4UiOt+mcP8jbyatBZ"
+        },
+        "enc": {
+          "iv": "xc7j4cVXkSIB16nr",
+          "ct": "n0RNxajsRmOXmZtDlppmxE56Hyq57Ie5KsAeN5qtqrueTnTGm2y4Big6VHXR8rVKQJcPXevQSPHiFqZUpvBx44JrKnPCdc189XBLluNco6CA9NsFXz0NohiRSyWWAmg705nU3iFzL77Uui56i1z/mAj46LXKWvFmhC/Qut7YHT8Njm3LlhbSBiN/gymPV5WBNVWiNRjQfQ=="
+        },
+        "createdAt": "2026-12-05T15:25:36.869Z",
+        "updatedAt": "2026-12-05T15:25:36.869Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
