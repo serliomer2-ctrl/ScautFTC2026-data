@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T20:39:36.519Z",
+  "updatedAt": "2026-12-05T20:42:26.506Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1719,6 +1719,27 @@
           "ct": "vgMCoHZWy7dMqdxrbn+RLfYfFWj/WgOuMIx1OTc/01DoyjMF72LKL/Tx0arwsaQANkFU79B8M4mlz0yde+UajKFhgdrk8fEXWqsBaKxAsHDdGUKftaNAhLWHIWK3fiSd4f9jcxLKcrrBpN1RO4M4wjl9hTMBQbOQ6S1e25nx3pxXxNzpz/HhYn+CV2q4lESwstVjocu+mGcrAx7MGTAcG1gJ4Epd2MnWLls1jISO2DiiTX31OZCUpocPSYxu8i24RX7ljaIdmcnHaIcGqlPJ8Q=="
         },
         "updatedAt": "2026-12-05T20:33:43.537Z"
+      },
+      {
+        "id": "user-074f76fef71fec56e46943ba",
+        "kind": "user",
+        "adSoyad": "Aslı ÇAKMAK",
+        "login": "aslicakmak",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "OrM/YedFDL3UVSYxTcoOhw=="
+        },
+        "verifier": {
+          "iv": "K2cZoPwcZf/O6fsj",
+          "ct": "K+Sdi6OqJXrTLIIhKckeRrYzJSdBjSImDG+aiQTROueP"
+        },
+        "enc": {
+          "iv": "Jd3dRUch8xRbKg2u",
+          "ct": "rvw7CyuZlfK3bmUAFrP3FPs9XD66PM65Ae/bDMUWgt9QFhsOllfhSOFse9nEibsiPJ7QTn0wCeq+K/+3mSBD1tU3+9XLOUOtoOr2uX+SvPmk8YTlZGIsFJtjw+/VKvPwy4ils+uAdXGjbfzJhoYGw+h0Eid/Kd8hYiOc0lC1c7/Gz5WI6yg="
+        },
+        "createdAt": "2026-12-05T20:42:41.246Z",
+        "updatedAt": "2026-12-05T20:42:41.246Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
