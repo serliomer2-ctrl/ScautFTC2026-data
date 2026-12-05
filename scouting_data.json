@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T14:16:09.816Z",
+  "updatedAt": "2026-12-05T14:50:15.759Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1333,6 +1333,27 @@
           "ct": "GCyQ5jcy5IcIuKgNhbvJ02q09bVapz3FW1pYrvLHt45KEpBQ6im35jQc+3SCgf2Ri00fQkb7SSDD5qPpwHCLxJGAkhAn2aNT9gJDU6BJpmh480K2C7YRb9V2+s1n8G9aa26mpHudjr5stMb/dHJsIzG606IzoHImwdQg9j2TiCsijcIUjORSCOgJoG+dN3qbJ3H+U099kgUcHct33P1orHBm4pVzeCIcBtT6y3yIzq7rYWbdw/QWjqd/E2w15l/itdBcJpoYlj2+Jl0aSGukD5nEyvfwEyfS+g=="
         },
         "updatedAt": "2026-12-05T14:16:10.356Z"
+      },
+      {
+        "id": "user-d22a88df48fe4b429e56c415",
+        "kind": "user",
+        "adSoyad": "Neslihan Şahin",
+        "login": "akalin.nhan@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "YYRIt1dOlpNnNRDD2nYm6Q=="
+        },
+        "verifier": {
+          "iv": "JuGDlDa3eFxkXmLe",
+          "ct": "PHr43F0vjM35Qt9skdcWah9jzr+yseyei2u/IRzGkoXp"
+        },
+        "enc": {
+          "iv": "cPiWLKfb/aBubLiu",
+          "ct": "NGOqChXlXsWKWSk/koORPzGUGDCZGObDSycPKm4CvoryzizT+ke3zvW4Ol8N+xel1C0zaprHKk4vDjNoOo+5J45gmOTFC3lZhesa+7sKWlAU5vx9DIY85cuKFb3Yze3ymH7ZDr+4qltdbGS0mnMBp+yMVilKrzhFi8I1KsOENDQewuGZMbcGqQoREwkIh4Qt2Cl3"
+        },
+        "createdAt": "2026-12-05T14:50:15.236Z",
+        "updatedAt": "2026-12-05T14:50:15.236Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
