@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T13:15:52.094Z",
+  "updatedAt": "2026-12-05T13:16:56.892Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1205,6 +1205,27 @@
           "ct": "Z7soJvDPaMD0AXSzg8lyME2mQR25J+6HGBBaO5bKL5cgNW4cju2dOkOvvriMJRx8R4vUu4Kq7iK6BdR8qFfdkAW1gboSg0zhunKJCPhut0yemVnsSAeQT9RRllH/LosHDyOG+O3qcaO8bCsvVbGxb5IgpXAlHkf7iFf3YeMKOtFzvAK15GX5WO8SXu+9fhccg+RJJT4e/+97GFJO3xnbrs4jXNbksE0QGmJ7Sm0bOVVuwKRjl/dJvZXmSu4mqxliQ17XEDX63Qh6DaOyoWz6uroE1RezUqc6oYPnCtvVy8ji9vAlzSu1nw=="
         },
         "updatedAt": "2026-12-05T13:13:33.161Z"
+      },
+      {
+        "id": "user-a0b9734dcb7c7fe942860efe",
+        "kind": "user",
+        "adSoyad": "Ece Başiplikçi",
+        "login": "nurecebasiplikci@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "Q6xP9r54Ota0ZFrwKprvRA=="
+        },
+        "verifier": {
+          "iv": "Jfd6lM/WSg4NeyRJ",
+          "ct": "ODksyRxh3tfQ3PbxX8fq090UKpftBVzv6CBXr00W22tq"
+        },
+        "enc": {
+          "iv": "YWQs1PSGEd+dPvmM",
+          "ct": "X+Avjs1kNIIcu7x6rdzcCrA1VIhArUkrkwhtbcL5a44DXZ/R/xCvcC4KJBMzt+RZs1L/Fcep4GWxqQqWv5k1pYg/qVIpQKqoSfUPVxBdNplzxhU2P8JzBrLhXqqDMQyvGHNWOuRdPHteZd3m4pcKjbdZTYIt4dPQooHK6AI+5T3+nPWhUQcSz5QYjpqRtfTl5FsFsYL+BJT2"
+        },
+        "createdAt": "2026-12-05T13:16:56.493Z",
+        "updatedAt": "2026-12-05T13:16:56.493Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
