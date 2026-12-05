@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T17:56:55.647Z",
+  "updatedAt": "2026-12-05T18:01:33.432Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1489,6 +1489,27 @@
           "ct": "f+5zUyLmHA5q0Zl3YmL/S3WHCuQ1q/yJZMzSdCUEVbg87KzbOokWGpLHbVA3/YR0hlcRXp6N8j+YEODLXXdI90yo18kyq/Np6tGd9/mt4Q93FfaMIn4NREoJsqax1clu6V5FlRkYd07mjOvool6mq5AzPAsa3CmryfiE7WRPLnTyTLcDxXzh7WVghR0S7WoP5xq28mAGnG8QyvIAxE0g0uSUPITumYQhLhY1hZ0q3hiaB7Iw/LLPhGh41GLMj1frgMgQghvHMADjSRMdYgUjmdg="
         },
         "updatedAt": "2026-12-05T16:47:51.155Z"
+      },
+      {
+        "id": "user-81115534a698a31b7afa7041",
+        "kind": "user",
+        "adSoyad": "Gökhan Kara",
+        "login": "gokhankaragk19@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "UOH5nZeTc+dos14cpyocjA=="
+        },
+        "verifier": {
+          "iv": "Io/rBQro2BFNtLSy",
+          "ct": "Bxe/m0U0qZ74ZxV1QLKt0y5R9jlUgsL+fKsCbA3u1YC7"
+        },
+        "enc": {
+          "iv": "yo2m8vlcKBPhOeEy",
+          "ct": "RWVjPLX72QAIpvMxUG53XACA+QkQxp9MQQdvt05rjiKsxoDArvgNl8Wj3NjABBgmzj2FbShzmYRcJ62z+VbJn+Cx6g3g2wD9MB9dU9lmWT/hJdLLdvcbJvAjusbIlLp/3keqbrQrYD0qLZtHV78rVUYH/sYLv9T9FP+7qRbGkZL7iRnG/WtdssYTxx0cYRcou+NS"
+        },
+        "createdAt": "2026-12-05T18:01:33.115Z",
+        "updatedAt": "2026-12-05T18:01:33.115Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
