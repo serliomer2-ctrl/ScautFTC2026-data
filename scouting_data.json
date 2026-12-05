@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T18:05:40.663Z",
+  "updatedAt": "2026-12-05T18:06:36.541Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1553,6 +1553,27 @@
           "ct": "2sSj3bmrvO0S9e297ka0FrQJnfb+cICbciiT1K2YVaHA9vty2VhHmVTjrUNpKyw3uVJ58wDdRoFLjypwnhyebvlWUFTXyC0x04Ozs9DPEFom74Je1GusEb2Mq0c+8F5cn8rwS4HNEd7ESlaFm6lxFGAGvEY4+5/8KQsV92rqBf7IbCgvpe0CAFk+DIlV5Kk8JxROxJ4YeqGIc7E5uLohoA4P8Iu8u4srj9YLN08lAaWTdDk5AWYCFiy2EvOW9I5uc0Gj1lHQJdf21Pi4DV92qXA5k30MAmLy+w=="
         },
         "updatedAt": "2026-12-05T18:04:57.327Z"
+      },
+      {
+        "id": "user-03ec49a9ae2b02a2d5da7110",
+        "kind": "user",
+        "adSoyad": "Mehmet Emin Lim",
+        "login": "mehmeteminlim@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "otVjnUkWHiIjh8Th6B6/GQ=="
+        },
+        "verifier": {
+          "iv": "Mt8G9I4y5ynjcchm",
+          "ct": "TNrMbJ5VJW8mHGDP9TAQRKT8wziXhADjTS1s7nUtZ8+g"
+        },
+        "enc": {
+          "iv": "OUpa3iS/V2AYkqPW",
+          "ct": "1tU6cJYzgM5vTRH84jvxrCjiiU0e56v3rYqfBlB4FfXul/8mDo8nJ0zaB0iVHZfPo03yM7bhOAHDSSufNKk6Y8RO+1VhIhJ9s396a3WcDeysN92HUzDlerxMqUZ8rMGgO92JZMB5YHmGxW07edMuvllQSUciEULmjRQeqaKTtOaiYbmQLhfaAL/f2wncp26aCEzZgso="
+        },
+        "createdAt": "2026-12-05T18:06:35.986Z",
+        "updatedAt": "2026-12-05T18:06:35.986Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
