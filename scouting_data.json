@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T13:40:51.962Z",
+  "updatedAt": "2026-12-05T13:40:58.596Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -488,6 +488,8 @@
       {
         "id": "user-c1087e6bc58256ca3005a0d4",
         "kind": "user",
+        "adSoyad": "Demir Haki",
+        "login": "demir haki",
         "kdf": {
           "alg": "PBKDF2-SHA256",
           "iterations": 210000,
@@ -498,11 +500,11 @@
           "ct": "2pokHHUiZQL+Wct1kp29kecdfr88oxVye9qJeqQAvgHB"
         },
         "enc": {
-          "iv": "KH7T23YZfSCB41Ky",
-          "ct": "JhAQYCYHMnRHvUsRASaFEHM4C/F/GusHDXdfks+N3H2v0fGqmfr6kwDyU2cShWAX/8knGPvXlqWbqiJx/gW/HLN4Om0dvruIpuyPMkFcpww/rYLqEV5ADkiGcB9ZG0EId04skHI7y5KJyhN5wrckow=="
+          "iv": "iOrWQvD/ikCIM3+z",
+          "ct": "/SJZMJlUcSDoItES5i6RUPFU7sa7mqN84OSHzAVylxfw3N3nuMM6f73SeLC09iipORgkrx3GVGWZfei4Im3crskEeMgrjAjFTE52zparrXkkgT2/OkRWmFZ684wPZWLScrXXeaHudxa09rl20ijWtHf0CvqNw61n8xk+tFJttvwq88ako1v+GEgJciGnxCwvq1JEvzEoaeOaa5t2e8/mktIluxN4mA9fi0/n/mfGwKZUmgr/w7nOt680grlUzhbU//uMwaEdxyB83YLSEwsOITJZf3cA0WPp9Q2W7bt3U3b4rkubn1PpRiJuYy3HaV//LWw9gRF3O7VfOT1Ymi4niO0CiYUKsho/rvkyc7MVOF5MC79vUd8dWBPejmDqe1uEQTN1OCIu/9vm1kRheCDyLv/J/mZSDVRKozKeDQgAoDRdFc331n22g0utYjY="
         },
         "createdAt": "2026-12-04T15:30:05.194Z",
-        "updatedAt": "2026-12-04T15:30:05.194Z"
+        "updatedAt": "2026-12-05T13:40:58.181Z"
       },
       {
         "id": "user-860a3d83cb44450ac2f0f1e0",
@@ -5685,6 +5687,14 @@
         "enc": {
           "iv": "Ep3Z9ZmwV4vd0YCq",
           "ct": "LoTcUsA8eJ5DnqKMHwjw3eAK4FnMauZBIEW5CfXGXXNzzfSXOtM9mSewZahdqjVpUKcDnMaICmJnNj/zdhOEU3IUnE54vu90MvS6/SY0ZCvxFC4aUGg89wrDZ6lqqcFk0+tz0KJDAvAE0uNB9XFMYImM/XBsRgu9DDy55MtEll4K1VK2w4fficiLFES4aAGFmJ+pnlYpnYsI4AEYEsSBxlV8diFlmPfC/IT/E81pPZPZDx6Oule2ISyM3NjY92ouPFng6cGzCz3E5D14dYmoQ+LsYTBhRCcraNfKHmkm6U6ueKmKupCBWyewya2z1wk="
+        }
+      },
+      {
+        "id": "member:user-c1087e6bc58256ca3005a0d4",
+        "updatedAt": "2026-12-05T13:40:58.179Z",
+        "enc": {
+          "iv": "QGxWdONoBH/hEn+E",
+          "ct": "4nfffMuHVNwFUEU7QyyTFp1675Ar3dzy6xlJit4HnV1xN6sBlkSFldFgzpoxMLIt4laOObhIJbTJasCKQSLg8lgBuZSXtcPoblq2g9KzEXERfwNQtwF96O5B73KpmLqwFiXbdnYtgYKAL6UhavgO1y4RJM5hdDbAnxKhiF6lervzHwrdKaPyiqE/KubmteIU4DMo665Xlh1KQ18qKGPHWmVKQgXz3wmwQXraz0wWzqsRLDIvft+1Wj3Fa1UZSN3qZT7cOoBhCYEWaP9PGwcEl4foZNhfOY7Uww5DGUhATeHIgRrjnvYtXxO1"
         }
       }
     ]
