@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T12:40:33.321Z",
+  "updatedAt": "2026-12-05T12:40:56.581Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1325,11 +1325,11 @@
         "id": "842b5f11-5ee5-46d4-ba68-941254a4968f",
         "schemaVersion": 1,
         "createdAt": "2026-12-05T10:44:52.072Z",
-        "updatedAt": "2026-12-05T10:44:52.072Z",
+        "updatedAt": "2026-12-05T12:42:27.093Z",
         "scouter": "Göktuğ",
         "match": {
           "teamNumber": "25153",
-          "teamName": "",
+          "teamName": "Cartesian Robotics",
           "matchNumber": "Q2",
           "alliance": "red",
           "notes": ""
