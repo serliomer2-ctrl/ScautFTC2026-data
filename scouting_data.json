@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:07:07.872Z",
+  "updatedAt": "2026-12-05T11:07:21.766Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2894,6 +2894,114 @@
           "brownout"
         ],
         "scouterId": "user-091d5caf0675e71bbf643589",
+        "scouterRole": "member"
+      },
+      {
+        "id": "85b08c70-fb98-4211-bda2-32f0427884a1",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:07:45.594Z",
+        "updatedAt": "2026-12-05T11:07:45.594Z",
+        "scouter": "Aras Savranoğlu",
+        "match": {
+          "teamNumber": "29613",
+          "teamName": "",
+          "matchNumber": "Q6",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "hive",
+          "routeCount": 0,
+          "pickupSource": "both",
+          "tipCount": 1,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": true,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 5,
+          "carryCapacity": 4,
+          "tipCount": 6,
+          "accuracy": 90
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 23.6,
+            "a": "auto_score"
+          },
+          {
+            "t": 51.5,
+            "a": "teleop_score"
+          },
+          {
+            "t": 86,
+            "a": "teleop_score"
+          },
+          {
+            "t": 86.4,
+            "a": "teleop_score"
+          },
+          {
+            "t": 102.1,
+            "a": "teleop_score"
+          },
+          {
+            "t": 104.1,
+            "a": "tag:carried"
+          },
+          {
+            "t": 108.7,
+            "a": "tag:fast"
+          },
+          {
+            "t": 109.7,
+            "a": "tag:defense"
+          },
+          {
+            "t": 125.6,
+            "a": "teleop_score"
+          },
+          {
+            "t": 156.1,
+            "a": "teleop_score"
+          }
+        ],
+        "cycles": [
+          21.5,
+          34.5,
+          0.4,
+          15.6,
+          23.6,
+          30.5
+        ],
+        "tags": [
+          "carried",
+          "fast"
+        ],
+        "scouterId": "user-ad961cfbd0817f444f14ec81",
         "scouterRole": "member"
       }
     ],
