@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:07:40.167Z",
+  "updatedAt": "2026-12-05T11:07:45.209Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2820,7 +2820,7 @@
         "id": "afa84368-d6cc-4692-ab1f-ad506cde4210",
         "roomId": "pub:hesaplar-sistem",
         "deleted": true,
-        "updatedAt": "2026-12-05T11:07:25.334Z"
+        "updatedAt": "2026-12-05T11:07:34.404Z"
       },
       {
         "id": "85b08c70-fb98-4211-bda2-32f0427884a1",
@@ -3417,6 +3417,109 @@
           "fast"
         ],
         "scouterId": "user-0e67f0d9a170fdb929e426b5",
+        "scouterRole": "member"
+      },
+      {
+        "id": "29a5c6f5-b43c-4338-a454-8747adf2ac60",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:07:34.404Z",
+        "updatedAt": "2026-12-05T11:07:34.404Z",
+        "scouter": "Omer Menekse",
+        "match": {
+          "teamNumber": "25168",
+          "teamName": "",
+          "matchNumber": "Q6",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "fail",
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": "none",
+          "tipCount": 1,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 4,
+          "carryCapacity": 4,
+          "tipCount": 4,
+          "accuracy": 80
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 54,
+            "a": "teleop_score"
+          },
+          {
+            "t": 59.7,
+            "a": "auto_score"
+          },
+          {
+            "t": 66.1,
+            "a": "teleop_score"
+          },
+          {
+            "t": 92.8,
+            "a": "teleop_score"
+          },
+          {
+            "t": 122.6,
+            "a": "teleop_score"
+          },
+          {
+            "t": 144.9,
+            "a": "tag:carried"
+          },
+          {
+            "t": 146.4,
+            "a": "flower_fail"
+          },
+          {
+            "t": 148.7,
+            "a": "flower_fail"
+          },
+          {
+            "t": 154.3,
+            "a": "tag:fast"
+          }
+        ],
+        "cycles": [
+          23.9,
+          2.8,
+          9.2,
+          26.7,
+          29.9
+        ],
+        "tags": [
+          "carried",
+          "fast"
+        ],
+        "scouterId": "user-106b4928322c2df49700deca",
         "scouterRole": "member"
       }
     ],
