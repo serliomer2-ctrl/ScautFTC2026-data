@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T13:01:04.891Z",
+  "updatedAt": "2026-12-05T13:02:28.424Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1137,18 +1137,29 @@
         "kdf": {
           "alg": "PBKDF2-SHA256",
           "iterations": 210000,
-          "salt": "5P0USN/BiVIECs0mSGq5AA=="
+          "salt": "S/3QZCzBWUD/x+vAovbKqA=="
         },
         "verifier": {
-          "iv": "qCZGXr0rAE//9kwD",
-          "ct": "f7o9z/XJJe5ud/q3uKHLYywxjQp1V4jj4C5LR4HzeKI6"
+          "iv": "IULEVsjKAGFjWjGT",
+          "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "/Y3hafqSp7bXWbh9",
-          "ct": "6X9wZ2lgFJdhNKLemrAoV1q66xkfumxDIjXqytmpYJ9cvs8uVsq5RzkpulfLXYrgd2/6TblYc8G2LHKFduCyTvlcO0VpQ4mVxtlYTp4j8IB+yLpJmTlKFARJFxLRsan/t0LIXWAZSSPOz9AezJQnGhaPDNjW1EqHkTvAaA=="
+          "iv": "It04cytoMjS4f/dr",
+          "ct": "sx2APjkk8oUuqTd2XpG3NskeQNLa85RA3bcOM0JIWpb0DfwC8fGJ3Jxjy7rFWZdxHNIrqkdmMLMDRrIWFZbtIslFlkTGmF0V0j1ZzpHEoeYemvWa9BGXq64RFMcPnXOe124Hq27ltVNAoy/AiSBQGkP+eJ3bbwRIe8hGJl0="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-05T13:01:04.447Z"
+        "updatedAt": "2026-12-05T13:02:27.721Z"
+      },
+      {
+        "id": "admin-key",
+        "kind": "adminKey",
+        "pub": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyum9omJIJ4kF2Ox1hq9lsqJN66KRT8UTJxDeSXd/DdM3YDUIyZT83/uFvT6BJtJLxS9TXkfuvjQNIpudm2mqgN2QrgQlNQkVw9M/oqCU1QlDMl31Uj0Kn/dcUNoDhWJZBh/jgzFgqWYpwXt+5UoeSk7FVaAuA6nrm3fB8ngzUcU3cPqWvjEmXESOH6c/2Szqw+oFHAikkfzt6UIYZwhkO/Fc3pmHpokR8uKRwFrqqB8nN87tdLmuYyzN8Umkwqs//I94YtvCBZo1LxxuKIzoFUfFtFRXpT6tG7gtvjXH17RyeaQEV1gqTTQdgp4+9SWzU+YqLnQspH9CvDWFArnpDQIDAQAB",
+        "encPriv": {
+          "iv": "DLTQmO4rfrOnIFJY",
+          "ct": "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"
+        },
+        "createdAt": "2026-12-05T13:02:27.717Z",
+        "updatedAt": "2026-12-05T13:02:27.717Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
