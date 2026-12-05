@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T10:57:48.589Z",
+  "updatedAt": "2026-12-05T11:01:06.920Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2349,6 +2349,74 @@
         },
         "roomId": "pub:hesaplar-sistem",
         "scouterId": "user-297da4f2b72b28416452dfc1",
+        "scouterRole": "member"
+      },
+      {
+        "id": "08e62d0f-6545-49d7-89b9-a89aa4030365",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:01:06.845Z",
+        "updatedAt": "2026-12-05T11:01:06.845Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "39249",
+          "teamName": "",
+          "matchNumber": "Q5",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": false,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "tags": [
+          "brownout",
+          "noShow"
+        ],
+        "timeline": [
+          {
+            "t": 86,
+            "a": "tag:brownout"
+          },
+          {
+            "t": 89.6,
+            "a": "tag:noShow"
+          }
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
         "scouterRole": "member"
       }
     ],
