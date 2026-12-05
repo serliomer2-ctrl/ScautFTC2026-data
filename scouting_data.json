@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T12:40:00.160Z",
+  "updatedAt": "2026-12-05T12:40:33.321Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1884,11 +1884,11 @@
         "id": "be1acaee-dc7f-4c4c-bbd8-dffdd3488c49",
         "schemaVersion": 1,
         "createdAt": "2026-12-05T10:53:52.422Z",
-        "updatedAt": "2026-12-05T10:53:52.422Z",
+        "updatedAt": "2026-12-05T12:42:03.772Z",
         "scouter": "Göktuğ",
         "match": {
           "teamNumber": "27624",
-          "teamName": "",
+          "teamName": "Tech4Peace Jr.",
           "matchNumber": "Q3",
           "alliance": "red",
           "notes": ""
