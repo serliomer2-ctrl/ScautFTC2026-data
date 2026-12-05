@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T15:26:01.261Z",
+  "updatedAt": "2026-12-05T16:25:04.628Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1440,6 +1440,27 @@
           "ct": "IcgzWxonQVSsVpLThn4T1xY8vu+wKu4BI38u9OipOQQWyuceCjSpSFDBD8H/wFGSA9bG+nCry/OxsoDSvEqhOaUtC8MioaJUcjjcQAVFTbmJPXwQXeqzSGJit5FVb9HWu7Z3iN9zrfE6WKYTEVq95unD/oW4NiIzZe4x0Vle/oXKOqtQ8Dw3EY8AtD8kco3d/lMU1DLXh8BRxPy/3fd8BrQnQkb9gHQfngjXLTr6hbzAQSfIFarQPAqZqmUJ8aGurYZrdNaspbbsPaRkZ/qYP+PjUZd+bO3XLkC5fptdMglvCoKmi2x6"
         },
         "updatedAt": "2026-12-05T15:25:39.884Z"
+      },
+      {
+        "id": "user-d395a9f4209aaf1d58f0c483",
+        "kind": "user",
+        "adSoyad": "Kerem izci",
+        "login": "fundakethuda@hotmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "u3kD/+VoDBYvWBs0OayQ+g=="
+        },
+        "verifier": {
+          "iv": "BF46vUgNXXn2k1hi",
+          "ct": "FEBjAfPr7hYgkU5dh17G3asCJAWKpvtx9xKlzcOiNKJP"
+        },
+        "enc": {
+          "iv": "3Bk3gKlIpoPDhYiA",
+          "ct": "qe4sQqIG4ai5E0JKIFzKg1aFVC5WlSia2yveWKn8LzTiXLv++NeNNAeNP33w5RlDImNSEfKlSJ/+8NY1ZllDzKHE3axO30+YvzOyGiu0Bdy1XiyRqUn+j4IOhRldmcKbNdd6FauovYcwA5s2qq/uSa38ruNSgSvqR4aUcbS0SkiVI61zNHatmhE1i22TjBKZHw=="
+        },
+        "createdAt": "2026-12-05T16:25:03.637Z",
+        "updatedAt": "2026-12-05T16:25:03.637Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
