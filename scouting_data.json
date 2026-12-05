@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T15:07:18.126Z",
+  "updatedAt": "2026-12-05T15:07:20.438Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -5862,10 +5862,10 @@
       },
       {
         "id": "member:user-d22a88df48fe4b429e56c415",
-        "updatedAt": "2026-12-05T14:59:00.839Z",
+        "updatedAt": "2026-12-05T15:07:19.400Z",
         "enc": {
-          "iv": "2YVajt1CzelQa5AA",
-          "ct": "OD09/23tXQBBS1a3fNL1/QlHfz+Ev6L/CTLwIYkGYTpVemqF115dlw2LC4EZKlujiv+eEoHfiyRZ9iN5yyFb7AOOC4cIyZRQkSSVS5DAqmjMJpq70IT6nH197TFAl7X810kB+Hhka1Ma44Pw4XwIYOa5mn4+ggioe/KmfKWToaHmCppClCS0WzNekBGGOTfV6zIOigsAAnuejvw4yMYKzCxJUu14YDqv/VBV7oHp2Cp4jpvw8bIv54o1XvSWpBOffoSJxqC7uok8thMvwmUeuGK2Eiw3g7+zlUUj8j+6ewvp4spKD4yvBLA9fHciy3k="
+          "iv": "s3wkZ6TnTLgsFa61",
+          "ct": "GRrWKGy1R3rePxC6BprBEss+2F8tjaxb/kgt2xlK8Azv1GEuwO+c03c8lfQZDq7o+SXXyLLrJvO07Oe3Ctmb8xTKi6vD1Mh2QOfqxzBK4jtirRT6p/URmNcMNB0UMiGggN1bD3GqE26+fYtHhpidudEzBlzizhp4odXOFJgno69tOmkyOZNooYzTg4cl6W93nTjbs9SRxC7oArMp5cKgOJOxso7aWlomswOU6JGIPscCDkNTTOZKWCocn4YvAw1dBQ9hYq0K4XjvNsujgLASU4CkyB4oC+R8oh4ltDG/NQAezmxI/a23HqkTBsbE6oIxGkhIICaYGot4H8q2+NaHD/dojOmwrH+suj0tl/OaZRyKSKU8DAJXlXAVgggP3bT1ThyznjI4Gf2+JB8M2jg7tIE1Vct4fPO61ddm0C213CPKWMkHScUnvl5hdZjJW8nJeik1x0tnCq4RCrC3on99YJHsk3Q8v3mDYUdXSNpjV89J7d9LYpGtCv6dDCxH4tokzAHh50Ll7ByDPsx8zfVfooTL75RnxvmYE63g7tCNOc4XRu7QPvU/5gNw0ZP2PbDaudprW4VeubGvVKsfvy20GU9CAkuAwkvycLAyZtBPXbGS8ifWGJ1yC+/WtNbK2tydGgGnxgGoywp5PO0NPgo4r1TOUwMrbwCqEkd2l6ov1/Jos3skE/Pihl0zStKSVoeD646abCPSo80HZprAdgld2h1oiL4yWkdI0izKQVdcFmYr94dcH93Z0++/ig9USnXVXcCWqrvxtEo9UCwjTv+pShDNSRvRWbp+G3e2rK43YG1mydpCwsOwBgFCWNeaEwdI4hhdhA8EXFYDPwQNCm+9mWItrDc+PzvGQUuYd97pmPsnwnynpuWf26+Rdac5M/+na7JDQt77qBKvnP+7wFLXaWoPEe7vwsaPoHY6DuIuEjBa4bV7ACVXNmC1wv+1R3t8jIMjAl8FeEozUNUVZxkYbUjZW7fmDonr0EuxOWkaPyt0sW9YXnJ+auY2qIikZsjbVFG4G3MUbNxMn2E7nLV3QCgpzGG6r8KUXCKnJTOglr7zSEflLvJG2+A76qT+6sgEaRB2YFmlOtageGaTyG/sWp9Shx9nmFQ9oT9O+9v5J9REbTkznAGolIsJLG2KFL0XGUHmnmyezX2vzsc1vLP/bJXRrOkYTXFIy3AiEg=="
         }
       },
       {
