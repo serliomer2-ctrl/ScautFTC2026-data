@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T17:56:50.437Z",
+  "updatedAt": "2026-12-05T17:56:53.085Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1477,7 +1477,7 @@
         "id": "msg:B272UC6HZC",
         "kind": "msg",
         "deleted": true,
-        "updatedAt": "2026-12-05T17:56:50.236Z"
+        "updatedAt": "2026-12-05T17:56:52.161Z"
       },
       {
         "id": "esc:user-944b0a850da308b1f9bd1994",
