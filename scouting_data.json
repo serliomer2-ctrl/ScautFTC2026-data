@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:28:06.480Z",
+  "updatedAt": "2026-12-05T11:29:19.149Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -4749,105 +4749,9 @@
       },
       {
         "id": "4ca09ccb-3eab-4a3c-bde7-f86b0f6ed161",
-        "schemaVersion": 1,
-        "createdAt": "2026-12-05T11:27:03.387Z",
-        "updatedAt": "2026-12-05T11:27:03.387Z",
-        "scouter": "Doğukan Doğan",
-        "match": {
-          "teamNumber": "25039",
-          "teamName": "",
-          "matchNumber": "Q9",
-          "alliance": "red",
-          "notes": ""
-        },
-        "robot": {
-          "drivetrain": null,
-          "drivetrainOther": "",
-          "intake": null,
-          "abilities": {
-            "hive": null,
-            "flower": null,
-            "nectar": null,
-            "pollen": null,
-            "stealFlower": null
-          }
-        },
-        "auto": {
-          "hasAuto": true,
-          "performance": "",
-          "success": "success",
-          "odometry": null,
-          "vision": null,
-          "startPosition": "hive",
-          "routeCount": 0,
-          "pickupSource": "garden",
-          "tipCount": 2,
-          "soloTip": true
-        },
-        "teleop": {
-          "autoAim": true,
-          "driverAssist": true,
-          "assistDescription": "",
-          "driverRating": 5,
-          "carryCapacity": 2,
-          "tipCount": 3,
-          "accuracy": 100
-        },
-        "endgame": {
-          "flowerPlanned": true,
-          "flowerResult": "done"
-        },
         "roomId": "pub:hesaplar-sistem",
-        "timeline": [
-          {
-            "t": 13.3,
-            "a": "auto_score"
-          },
-          {
-            "t": 51.7,
-            "a": "auto_score"
-          },
-          {
-            "t": 100,
-            "a": "teleop_score"
-          },
-          {
-            "t": 100.2,
-            "a": "teleop_score"
-          },
-          {
-            "t": 100.5,
-            "a": "teleop_score"
-          },
-          {
-            "t": 132.9,
-            "a": "tag:carried"
-          },
-          {
-            "t": 140.1,
-            "a": "flower_done"
-          },
-          {
-            "t": 144.9,
-            "a": "tag:defense"
-          },
-          {
-            "t": 147.1,
-            "a": "tag:fast"
-          }
-        ],
-        "cycles": [
-          70,
-          0.2,
-          0.3
-        ],
-        "tags": [
-          "carried",
-          "defense",
-          "fast"
-        ],
-        "scouterId": "user-091d5caf0675e71bbf643589",
-        "scouterRole": "member"
+        "deleted": true,
+        "updatedAt": "2026-12-05T11:29:39.801Z"
       },
       {
         "id": "9329299e-79c2-4b13-b59b-715706c12b96",
@@ -5087,6 +4991,100 @@
         ],
         "timeline": [],
         "scouterId": "user-d01c3751105082b7331703f9",
+        "scouterRole": "member"
+      },
+      {
+        "id": "91167a76-a1e9-4fad-8e05-18f5c9cd4e9b",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:29:39.801Z",
+        "updatedAt": "2026-12-05T11:29:39.801Z",
+        "scouter": "Aras Savranoğlu",
+        "match": {
+          "teamNumber": "25039",
+          "teamName": "",
+          "matchNumber": "Q9",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "hive",
+          "routeCount": 0,
+          "pickupSource": "both",
+          "tipCount": 1,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": true,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 5,
+          "carryCapacity": 5,
+          "tipCount": 3,
+          "accuracy": 100
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 4.6,
+            "a": "auto_score"
+          },
+          {
+            "t": 22.1,
+            "a": "teleop_score"
+          },
+          {
+            "t": 22.4,
+            "a": "teleop_score"
+          },
+          {
+            "t": 22.6,
+            "a": "teleop_score"
+          },
+          {
+            "t": 35.3,
+            "a": "tag:defense"
+          },
+          {
+            "t": 35.9,
+            "a": "tag:fast"
+          },
+          {
+            "t": 36.6,
+            "a": "tag:carried"
+          }
+        ],
+        "cycles": [
+          8.7,
+          0.2,
+          0.2
+        ],
+        "tags": [
+          "defense",
+          "fast",
+          "carried"
+        ],
+        "scouterId": "user-ad961cfbd0817f444f14ec81",
         "scouterRole": "member"
       }
     ],
