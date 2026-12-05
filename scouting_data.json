@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:02:12.506Z",
+  "updatedAt": "2026-12-05T11:02:14.890Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2477,6 +2477,77 @@
           }
         ],
         "scouterId": "user-7559d288ba3ad7ba6c3dc73f",
+        "scouterRole": "member"
+      },
+      {
+        "id": "b73d8394-039f-4d5d-8a70-0ff3fa6e1685",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:02:37.138Z",
+        "updatedAt": "2026-12-05T11:02:37.138Z",
+        "scouter": "Aras Savranoğlu",
+        "match": {
+          "teamNumber": "25579",
+          "teamName": "",
+          "matchNumber": "Q5",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": false,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": false,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 0
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "tags": [
+          "noShow"
+        ],
+        "timeline": [
+          {
+            "t": 88.7,
+            "a": "tag:brownout"
+          },
+          {
+            "t": 92.2,
+            "a": "tag:noShow"
+          },
+          {
+            "t": 95.5,
+            "a": "flower_fail"
+          }
+        ],
+        "scouterId": "user-ad961cfbd0817f444f14ec81",
         "scouterRole": "member"
       }
     ],
