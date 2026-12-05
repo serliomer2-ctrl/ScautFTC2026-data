@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T08:49:47.293Z",
+  "updatedAt": "2026-12-05T08:50:21.903Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -843,11 +843,11 @@
           "ct": "2Ego9wem7WVil+nDu6CtNOE4HnnHy7Qx5nw78QkNems2"
         },
         "enc": {
-          "iv": "TI+ocxcno/ge7ycn",
-          "ct": "yKbduCEeVkX375IrN/Q9B5tQr1hcM8vygmp6GhMEsiYhsMEdQk1sysxbYiieDHrIwPj16femFGX/Q7f8i9pF0h+Iwn29QrL9rw3Lbu9vVApKONTuxabp+kUozH1vWAIdmE2TytSd+QJ/JA=="
+          "iv": "EKFmYyA4o21trxLK",
+          "ct": "DRHvwOtJHdAWN0eICnf8rBEQ2NmwM4kSZWJ5oux3Y5MmzaZvNf9kcvhee9wAe74EAJ/gnL0rkUZhdQxNht1XVG6H4nDyodtNZ0QoTNxbS2/HFVSWNs3rRRyQHas8/8+OM8KX2bzzExFA3L5LIc9MwI6a174fjvPGb9M0MGtZ9Cz3KDBJLWNpskR+3VpY1JjmWgMEMLTWIOsUwcHEZQfvh3Bixh63RQfrZOQTDgpR50L6urlOwJp4IRwpjH3ZwArXTZLXSAa4Ynv5pF3T35sodqkK9uDVC5C9Ymjhh9n3JZ2ZV5+Br5YvEXqansvpKQ7hJG/er0g5h5BxUSr1J1IEro4zQ4/nDR6r1O5OF8JauEXkOsLlGB+iDkNgYX8vX7qsJbXLubfvtE0bajbuddKafpXPTmjD"
         },
         "createdAt": "2026-12-05T08:49:46.969Z",
-        "updatedAt": "2026-12-05T08:49:46.969Z"
+        "updatedAt": "2026-12-05T08:50:21.571Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
@@ -1042,6 +1042,14 @@
         "enc": {
           "iv": "CYz6rNi6Wy4rIBtq",
           "ct": "bufknr2ZfGcT+OAU9axPs6IZCnlYfNN8Q/TE7TU0oPMcsaZm22qH6ZGO1XY5gPndRUDTM89AUIPhD42wMCfIfVnm501gjRiOE3m8AOUKOecHSOVdsd6i1byTBy3B5hyhR5u43WyC91izUTMoytpvFngSRDURJEawgyddyXNg5f0pFg0VVwu0+21FARtoUS/25dmO/xlJwmrWOxHsP9a0b3eYZnEYxPlmxjOS+KaJcwXDjCh0v4z+EOHpQcyVd/9w39yWXPxHK1AWghQX3pXdyvUNiYuGYXNZkDmZVdCFhg4E7NqnqV67t9w+YJ980A=="
+        }
+      },
+      {
+        "id": "member:user-8442954efdb383995e085305",
+        "updatedAt": "2026-12-05T08:50:21.569Z",
+        "enc": {
+          "iv": "m72+rL1rgICF6y+V",
+          "ct": "75crhh+zhbcTWn6bYsM2+UG90NvRkSIyIlHRDL8dYt5cH8aTMVnryzdj6n0l98FctRx13DoOJClWmarPpdusFfM9XHtSsinMRoskd3aVDks/h/0AE1tEedXNCOrRiKiybeCscgBinEGRUO60TEZ0pP3LtrDuEfmadXtPTlNu47Nevp/fvrH+tBwcToK1Eci87bENi8rJ4VwaAK4XmH0olhuE+YQKnXrPzff6FnxvhQPTp4zOSXXY+ErecbvVBhKn7faCnVg3XmGAxJbzslEbMeovowYe7pHLen82KllUNYaQMPLfGSLfm9ze"
         }
       }
     ]
