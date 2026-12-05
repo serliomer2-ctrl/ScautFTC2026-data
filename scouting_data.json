@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:04:59.589Z",
+  "updatedAt": "2026-12-05T11:06:38.389Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2814,6 +2814,86 @@
           "carried"
         ],
         "scouterId": "user-106b4928322c2df49700deca",
+        "scouterRole": "member"
+      },
+      {
+        "id": "afa84368-d6cc-4692-ab1f-ad506cde4210",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:06:38.276Z",
+        "updatedAt": "2026-12-05T11:06:38.276Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "25168",
+          "teamName": "",
+          "matchNumber": "Q6",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "hive",
+          "routeCount": 0,
+          "pickupSource": "garden",
+          "tipCount": 0,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": true,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 141.5,
+            "a": "flower_done"
+          },
+          {
+            "t": 142.7,
+            "a": "flower_fail"
+          },
+          {
+            "t": 143.5,
+            "a": "tag:penalty"
+          },
+          {
+            "t": 145.3,
+            "a": "tag:noShow"
+          },
+          {
+            "t": 146.3,
+            "a": "tag:brownout"
+          }
+        ],
+        "tags": [
+          "noShow",
+          "brownout"
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
         "scouterRole": "member"
       }
     ],
