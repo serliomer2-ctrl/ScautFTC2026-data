@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T18:07:21.988Z",
+  "updatedAt": "2026-12-05T18:07:24.494Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -5297,6 +5297,66 @@
           "carried"
         ],
         "scouterId": "user-ad961cfbd0817f444f14ec81",
+        "scouterRole": "member"
+      },
+      {
+        "id": "c9a64cd9-b937-4502-9162-d5b560ba88da",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T18:07:24.019Z",
+        "updatedAt": "2026-12-05T18:07:24.019Z",
+        "scouter": "Yusuf Kuzey Ekşi",
+        "match": {
+          "teamNumber": "12345",
+          "teamName": "",
+          "matchNumber": "QDENEME",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "hive",
+          "routeCount": 0,
+          "pickupSource": "both",
+          "tipCount": 1,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": null,
+          "flowerResult": null
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 5.1,
+            "a": "auto_score"
+          }
+        ],
+        "scouterId": "user-297da4f2b72b28416452dfc1",
         "scouterRole": "member"
       }
     ],
