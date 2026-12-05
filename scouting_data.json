@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T10:51:04.857Z",
+  "updatedAt": "2026-12-05T10:51:32.217Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1484,6 +1484,77 @@
           }
         ],
         "scouterId": "user-7559d288ba3ad7ba6c3dc73f",
+        "scouterRole": "member"
+      },
+      {
+        "id": "a463af89-e31f-4b3b-a7a0-dbab57d91e2b",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T10:51:32.501Z",
+        "updatedAt": "2026-12-05T10:51:32.501Z",
+        "scouter": "Azra Özer",
+        "match": {
+          "teamNumber": "30771",
+          "teamName": "",
+          "matchNumber": "Q3",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "fail",
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": "none",
+          "tipCount": 0,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": false,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 0
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "cycles": [
+          27.5,
+          42.8
+        ],
+        "timeline": [
+          {
+            "t": 184.5,
+            "a": "tag:noShow"
+          },
+          {
+            "t": 185.9,
+            "a": "tag:penalty"
+          }
+        ],
+        "tags": [
+          "noShow"
+        ],
+        "scouterId": "user-6deced8652877331e8703b15",
         "scouterRole": "member"
       }
     ],
