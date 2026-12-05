@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T18:14:14.727Z",
+  "updatedAt": "2026-12-05T18:14:17.681Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1617,6 +1617,17 @@
         },
         "createdAt": "2026-12-05T18:14:14.344Z",
         "updatedAt": "2026-12-05T18:14:14.344Z"
+      },
+      {
+        "id": "esc:user-dea48a878b83c855bd350aeb",
+        "kind": "escrow",
+        "pubId": "LnQspH9CvDWFArnpDQIDAQAB",
+        "wk": "GPh/Q+0dXgyH+QvqiZuw0qIUECQq//s9NBRR5XjaDlQgX+6aTeMho6dPC6GlFDU4bLY4ObYpq4bEINvKlTpxfjo0sbMtXY6ojttUs+UMFtNgyFoozZKbq65Z5LlaVCdDMXZC17JeAmsH6hwzAyk5yt0UGwPepJD913hH6mYveBDbzUVDk7ZN1U1rzmaVPaFWCEhKOnYGCvhq3RgFCpRNiBjmxe77fzEN8Ze2HRDFTZ+Ldv28E0GT6gN0+1zfXidzVbHdFegZ9AlYG+cnFOW668MYpcxm2WXCH1pi569vHOuZY5T/lQQbU5tswxAQhe/+1EyYc3Nir67vVBtxfN9irQ==",
+        "box": {
+          "iv": "E0NYthl7q2R2cWSI",
+          "ct": "YQqlVtTBk+vlicBtybI9cGiNpMcYnlqOTvhVlkRbTPa/2Z/0/P4OZAKgjCuI84cTvqJFAv64g/fLIfk12j1pdb9H9/0UBiOR6HVCzN3e0bMuvDOvrzUVJTQ/xUDOJj+ogJKwkQOfOCGnX9OO3QMKUoxUfonr+Vhh2f+rfm76e6u5WXkpOkjQNo5oOLw5x7U02fHVMRb3vwZSZWNwhDv+hqe/qX6AcvTFMHFlCT1SPLzxKgnNuiE56QrD8eb/qDe2iggcRftl4W6znveo/Ts7SiPOWkADWfkyscEoQNedi6HMR6BfCI8fBpodEVsTdKNr"
+        },
+        "updatedAt": "2026-12-05T18:14:17.275Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
