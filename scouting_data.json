@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:24:29.383Z",
+  "updatedAt": "2026-12-05T11:26:58.102Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -4521,6 +4521,164 @@
           "defense"
         ],
         "scouterId": "user-106b4928322c2df49700deca",
+        "scouterRole": "member"
+      },
+      {
+        "id": "75f29de1-1cd5-40f5-8b74-366460072e53",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:26:57.662Z",
+        "updatedAt": "2026-12-05T11:26:57.662Z",
+        "scouter": "Yusuf Patur",
+        "match": {
+          "teamNumber": "38629",
+          "teamName": "",
+          "matchNumber": "Q9",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 2,
+          "carryCapacity": 4,
+          "tipCount": 3,
+          "accuracy": 60
+        },
+        "endgame": {
+          "flowerPlanned": true,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "cycles": [
+          17.3,
+          14.2,
+          0.3,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.4,
+          0.4,
+          2.4,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.1,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.1,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          23.5,
+          0.3
+        ],
+        "timeline": [
+          {
+            "t": 79.7,
+            "a": "teleop_score"
+          },
+          {
+            "t": 125.9,
+            "a": "teleop_score"
+          },
+          {
+            "t": 126.1,
+            "a": "teleop_score"
+          },
+          {
+            "t": 129.8,
+            "a": "tag:carried"
+          },
+          {
+            "t": 130.9,
+            "a": "tag:fast"
+          },
+          {
+            "t": 132.3,
+            "a": "tag:defense"
+          },
+          {
+            "t": 133.5,
+            "a": "tag:defense"
+          },
+          {
+            "t": 142,
+            "a": "flower_done"
+          },
+          {
+            "t": 155.4,
+            "a": "flower_fail"
+          },
+          {
+            "t": 156.5,
+            "a": "flower_fail"
+          }
+        ],
+        "tags": [
+          "carried",
+          "defense"
+        ],
+        "scouterId": "user-0e67f0d9a170fdb929e426b5",
         "scouterRole": "member"
       }
     ],
