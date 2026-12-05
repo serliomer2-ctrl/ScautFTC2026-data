@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:15:29.635Z",
+  "updatedAt": "2026-12-05T11:18:42.390Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -3977,6 +3977,66 @@
           }
         ],
         "scouterId": "user-d01c3751105082b7331703f9",
+        "scouterRole": "member"
+      },
+      {
+        "id": "c1d47db5-29c4-4335-9467-81b922ac0165",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:18:42.786Z",
+        "updatedAt": "2026-12-05T11:18:42.786Z",
+        "scouter": "Ömer Serli",
+        "match": {
+          "teamNumber": "307749",
+          "teamName": "",
+          "matchNumber": "Q8",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": "hive",
+          "routeCount": 0,
+          "pickupSource": "both",
+          "tipCount": 1,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 3,
+          "carryCapacity": 4,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 6.2,
+            "a": "auto_score"
+          }
+        ],
+        "scouterId": "user-7559d288ba3ad7ba6c3dc73f",
         "scouterRole": "member"
       }
     ],
