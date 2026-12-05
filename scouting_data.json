@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T20:03:03.960Z",
+  "updatedAt": "2026-12-05T20:13:26.547Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1639,6 +1639,27 @@
           "ct": "566a9kjS1WwVatuDRe9GQpGz8DNiTngPJ/jIrNHsyEib71E9O7/JMrUZoO6dFV1WO2PusuENAnqbrRjeylH6MQxri1/XQxme3VLwHqIbO7H1Gz6/eqza+bJGdvbC+bLqFZcnWzhvONTqMel6YygSnWpdyyOauTwaDEQlWbHVnWZyXZ+vVEDq1Ewvlaxq7hQm9ytViZuzCeRWNXrtbBibB9jt85PXtdr58lBlkLeoNiSYHCPjhQvIbM3jMaXWWxGeF7c3IcuJCXpaAi5wGA=="
         },
         "updatedAt": "2026-12-05T19:42:22.223Z"
+      },
+      {
+        "id": "user-16deb12a7841ff939668fa72",
+        "kind": "user",
+        "adSoyad": "Gözde Alsancak",
+        "login": "gozdee.alsancak@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "8zlxk/aDscspr/AEoZHFYA=="
+        },
+        "verifier": {
+          "iv": "S6r3m+/4Lukd5ru9",
+          "ct": "n8o/k1ZOteEcjz+9DBjhzD96qcZI6QfpQzRxOokl+Ws0"
+        },
+        "enc": {
+          "iv": "YOPAY7Z8/cU2nYiC",
+          "ct": "45A+DvcKVQCooStOegKsYweCjjFHTyc1S7YG50S/ur19soVNfmlcSnDG4ceBrzWtScI+3IdslbRttq9rhc7hR9guvd4skzS0NqlxeCH4Jwl9SKJp7lyfIIi8ToCnfHndDA5GOE9EFpU75N0op10vM8rAV8+g8qq3yn/wfOH2ARiOqw0egEVd7v77T+uJv8Ey5iw2DhrBcA=="
+        },
+        "createdAt": "2026-12-05T20:13:26.188Z",
+        "updatedAt": "2026-12-05T20:13:26.188Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
