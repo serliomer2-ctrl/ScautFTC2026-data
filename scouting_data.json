@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T13:08:58.523Z",
+  "updatedAt": "2026-12-05T13:13:31.494Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1171,6 +1171,27 @@
           "ct": "9r65oQLE2yj+s41RV6OePNg5/qaLPN5j9J93l2x9V5UF7dwIhkQ36/BQ/BfX6P8gP0GVuO91gOwK1Ozrt35aOuWxF0oXjN7HSYHmwk3NRLfHKjjiOEdfVwUS27+rz/LuMZJ2yL0DfpmFRKngQYce+uFBDpBtS1Oa9nnxN4N5heXe+jRCt/0GQzzcqeV8xMsbjj/uBl3ZA3G2R61ssdFkOywnnDmZJxelSqq1tXBFGHyPR30tv7iKvtEaa4nVcWWBevhVMknZEHo9SCFV5eggskVTabdDEKbWfAe8Zw=="
         },
         "updatedAt": "2026-12-05T13:06:14.065Z"
+      },
+      {
+        "id": "user-337e74e77a1dca13ee5312ba",
+        "kind": "user",
+        "adSoyad": "Sema Altuntaş",
+        "login": "semaaltuntas4413@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "fLmsR08pt3El8WrjHjUJqQ=="
+        },
+        "verifier": {
+          "iv": "u24MQ1elzNGm5F3Z",
+          "ct": "RULOYdHNNJtouT2VgQ4eOoMxQMfQDbVWdkjyzkZIaysU"
+        },
+        "enc": {
+          "iv": "+qHz30S8i9Succ6Y",
+          "ct": "e75mzdAkN7FUKjBZbgd6t6NQplCbCxnrdXDzqdOpkpBvWe6iUHX0tTykAe98NoVs56NC89XDT0lEZmUzKAaptZaGdKQ2WMICNnFy606Cjj3/YgOE44S0c+EHqf3MOWMIeN782hOVzuaaHfw2g41rb0AfAGTk8WItW0KILiAiMw9lTeVImXPGlJJ2WtzeQTxn1/XufLSV0g=="
+        },
+        "createdAt": "2026-12-05T13:13:30.123Z",
+        "updatedAt": "2026-12-05T13:13:30.123Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
