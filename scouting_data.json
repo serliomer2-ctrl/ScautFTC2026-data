@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T14:59:01.596Z",
+  "updatedAt": "2026-12-05T15:01:14.873Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1365,6 +1365,27 @@
           "ct": "CjHe+GXG9xTNfFf5qFQGIAUR16/d7lx0ANvTuUwnK6QOScZOGt7nbB50MEXHge9oGsBvyb7g8sSDsSLkn2G+PDLlYRJg9VZwg37vHfGr6eGLJHdqAchxvgBWwL/i2JnZMLrp2+56i1jvYf9TZFjaUdbKuj8sCCBEh6tOZUpD+/GHYjsrOYubTBDNqIp02HVVICIhxncPQGin2KTch97Nz+O9esPb5SV7CjTMmlQESwPgx7UZzflXhKWtV7/9y6OPTbGNfyfMHSy4HNhnGYOlPBiczH/X8unnEIh3agg5ZlAU8IAk"
         },
         "updatedAt": "2026-12-05T14:50:18.361Z"
+      },
+      {
+        "id": "user-79b92e4d90bceb15a3ae7591",
+        "kind": "user",
+        "adSoyad": "Alin Türkaydin",
+        "login": "alin36987",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "dsCPUjVWZu3u2LnoJsDfIw=="
+        },
+        "verifier": {
+          "iv": "5GNCNB92PmmnYPV3",
+          "ct": "dxPGrlcaPtNfq/E/eKG34FeKPFOkMe7FX7ev7Ur51Tdy"
+        },
+        "enc": {
+          "iv": "4wtgzHYPXB6/KP4f",
+          "ct": "LTKjFgT5vLLAuBwbd9BLlaJ1sr8hoBhmrasdh8hTiTd02ComZALbx5D9f9uNimu+DvCUsItjks3efS7RjKMfabbb1rYwtDA+xbxzuE46hprV+5oOX286CHfQfUlZKqVWXM56jFwwUi70LZTiTqpiRcejedfMpuQD3UoO12hwp1wkOx4WXLzw"
+        },
+        "createdAt": "2026-12-05T15:01:14.265Z",
+        "updatedAt": "2026-12-05T15:01:14.265Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
