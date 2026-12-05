@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T22:15:39.891Z",
+  "updatedAt": "2026-12-05T23:30:30.023Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1826,6 +1826,27 @@
           "ct": "XMrtz6XF0g+lN7SwcS+BzHYwHnu0MTxRM3tTyyJNaWbkLzRKpCDGjJowcJ9NkMbtPcujbt/XGJj20CHHVpYsNcM6YMZrG6fvAUteaj/Lm4CZntOkkrpORiqlUfxrZOaRrv3YEJfiB68OxHJBYrcRW/NJFFLtcjbCcOA57UUQxRHbnoE4N+Y03lgvWM9AM46d5/uC3yuS5d6uqa0kZJ73th9Xw93eGZWlPDcr/exh5DNbPSOLCr/E49X3C0wVlJ/fz2BQ6071G1J5pUpXRCkBkYMMXDA305Ce01GV5Kon3g=="
         },
         "updatedAt": "2026-12-05T22:15:23.395Z"
+      },
+      {
+        "id": "user-30d236cc050a5c4ff2bc196a",
+        "kind": "user",
+        "adSoyad": "Ayberk Özel",
+        "login": "ayberkzel@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "SXL9LGTH6t4rySX5SzZPrQ=="
+        },
+        "verifier": {
+          "iv": "t7tAJkApfV0SgJAp",
+          "ct": "q4nzKQczwqUUKxsbKCw8bNWIfdHL4zFp0NfknvlYvd9b"
+        },
+        "enc": {
+          "iv": "ZXhaQjCshL/za0Cd",
+          "ct": "g7GrlFlykcAaK9wIUtQ9LRLK4H60+GnHADHR5M6uiAUmspOpMfzYN7gEIukG7MypQ4X5MLTjYLarn55NxwtgLQu4hPq1uzI3UFKD812QgmQeZi5TG/nFsTmLP6dAOI/c4YfGxZMhWGme/9bM7oCaK777UEehq0FuJMUBAtfsLcsyrZM8iTQGjDnZvW57eQ=="
+        },
+        "createdAt": "2026-12-05T23:30:29.466Z",
+        "updatedAt": "2026-12-05T23:30:29.466Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
