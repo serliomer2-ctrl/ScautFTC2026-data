@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:14:02.627Z",
+  "updatedAt": "2026-12-05T11:14:10.566Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -3811,6 +3811,69 @@
           "carried"
         ],
         "scouterId": "user-6deced8652877331e8703b15",
+        "scouterRole": "member"
+      },
+      {
+        "id": "3b7029fa-f32d-4e2e-b5dc-860a4181027b",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:14:09.747Z",
+        "updatedAt": "2026-12-05T11:14:09.747Z",
+        "scouter": "Yusuf Kuzey Ekşi",
+        "match": {
+          "teamNumber": "39201",
+          "teamName": "",
+          "matchNumber": "Q7",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "partial",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "flower",
+          "routeCount": 0,
+          "pickupSource": "none",
+          "tipCount": 0,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 3,
+          "carryCapacity": 4,
+          "tipCount": 1,
+          "accuracy": 80
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "cycles": [
+          44.3
+        ],
+        "timeline": [
+          {
+            "t": 74.5,
+            "a": "teleop_score"
+          }
+        ],
+        "scouterId": "user-297da4f2b72b28416452dfc1",
         "scouterRole": "member"
       }
     ],
