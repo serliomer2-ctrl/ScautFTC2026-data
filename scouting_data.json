@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T10:53:01.154Z",
+  "updatedAt": "2026-12-05T10:56:32.776Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1870,6 +1870,81 @@
         ],
         "tags": [],
         "scouterId": "user-d01c3751105082b7331703f9",
+        "scouterRole": "member"
+      },
+      {
+        "id": "1b8db42d-6ded-4ad7-9ed1-97bea709cd5a",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T10:56:56.738Z",
+        "updatedAt": "2026-12-05T10:56:56.738Z",
+        "scouter": "Aras Savranoğlu",
+        "match": {
+          "teamNumber": "30749",
+          "teamName": "",
+          "matchNumber": "Q4",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "partial",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "flower",
+          "routeCount": 0,
+          "pickupSource": "flower",
+          "tipCount": 0,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 3,
+          "carryCapacity": 4,
+          "tipCount": 1,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "cycles": [
+          40.2,
+          50.1
+        ],
+        "timeline": [
+          {
+            "t": 127.8,
+            "a": "teleop_score"
+          },
+          {
+            "t": 144,
+            "a": "flower_fail"
+          },
+          {
+            "t": 149,
+            "a": "tag:carried"
+          }
+        ],
+        "tags": [
+          "carried"
+        ],
+        "scouterId": "user-ad961cfbd0817f444f14ec81",
         "scouterRole": "member"
       }
     ],
