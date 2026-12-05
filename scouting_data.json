@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T10:38:02.269Z",
+  "updatedAt": "2026-12-05T10:39:30.854Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1000,6 +1000,25 @@
         },
         "createdAt": "2026-12-05T10:25:38.004Z",
         "updatedAt": "2026-12-05T10:25:38.004Z"
+      },
+      {
+        "id": "user-a0d1c58102a039fdb09610f8",
+        "kind": "user",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "+uidzIgDVaX/RawwnDakjw=="
+        },
+        "verifier": {
+          "iv": "b3NDW3O6BlBguVIe",
+          "ct": "ER3YnrKYGhmcXGlcXoU3jeZGZ3+aK+M8p6AliQH6EDNh"
+        },
+        "enc": {
+          "iv": "spMHMOI3YP1ODmZu",
+          "ct": "+qhlKy/y5ouWdWtFjp8mjq43NpMi2jz058WlZEzbFMg4NWSjgIs1Bycex3QoMFG5ybFAhRAa9BYjtR8TPiKv6IunAf5GZV2Cay9MVkPVUJfW2wBsFEH/37viNMvW/PZhvooB/Hqwqkx32gaA3Mj+QPmnyzr9kpkG3zWsYJhxHAKjmQ=="
+        },
+        "createdAt": "2026-12-05T10:39:30.572Z",
+        "updatedAt": "2026-12-05T10:39:30.572Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
