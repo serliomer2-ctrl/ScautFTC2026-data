@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T14:01:26.394Z",
+  "updatedAt": "2026-12-05T14:02:03.025Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1154,11 +1154,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "oaO6fp8AojE+M+qS",
-          "ct": "5At6sxAZGBcUgVL6KTAQtjrnovy3r4YKZHoF0/MqReIIRKcttCRN2ZSxajFhegmcJyogkC69eNamZrwaOfkBQZ8iAC4TFf/yTHtIjS1SxRseCrFbcqNk6T66W3TPcVgLu1jts4aj0+m9XvsTlTfyXMlm0b81Kq9kyAzYbs889HDtV1YOkAq8N6LIhMoTRGlEErHanoDUCZgO/ldh7iKJ3jFVkiSGFG1+B7j8BS5n064nSly+4ge5oeXqdn0+ENcRRr1OovRRjYqfnU0GQvOkNzOgBqa1tq7eKZopb/GDCDo1m2auvYxpwzRLWgWypjQ1DU72UUKQFcjek+XnPHycNf6/IGs5Vi+6ApMnJdmr6Mj1NIpKICCwN030GbsL+vilrzAbGBwQU2yoQ9M5QxYPkfUeYUoVU3g4kIWCI17+1/2npKjgI5ZZXbUPBNXWZgvvclK1oCvpPJ0Vp/5qEyaRUQTJnA8MX2d50EBFcDT09YFBsxoCYLI5whaUVg7SNCQ+5fnlEqPNZWBmcLizqMQ+AQxrsmyraEyZNj6rRQ2AvfplN0qtt553EY5q3GOtgO1UkdVjaqoGjIRfLhIglinKlEkP9bud9qoAVEQ/N/eN2b6aeBP6V5bdNPw8aXOwWnyZPDnJ42fXNnxOeS4+LZvMNueCFHEU7eNOrm3xGhr0g21+Ms3zF2lSDW/4zBYBPfwtugxCtoHbfpO45yMsKKZFsvte"
+          "iv": "NrXztlv8Wvi7eUrI",
+          "ct": "gp7c4+nNQkQdJcelff6S00LtDbZLBv2pM5awmF7UwNzYq7oSAJIC20eja3NUDF0gDq4vHnDRacyZUaHJrZYFZwac2imEUQttbTD9bTyPuEuxlcOgUyfAKfzwFmyH8e94xEkQCqzPJfYvrdv82aNGz+nBAKMHysUKc7Ix/ErqkJNyxP9/qDuRVYfrvzM2RPul98e7FHg71w9KnLMQ10XeosVm8mgmXanmDWChYcTF0R5cGkGzWmg79SJy9DZmeKxMZbW4Ud+AdlhMRxafLOwNgvH3ZmKg76f/kqX0rnyLmEjIrksOyKX2JAoiyMUNgf4YAOgjHrP9bm9qEl+2Wjyyf1WUr8UDVQxu2ArB04ednJKol3fie8hEwFh0/wlKxYzLhbKe0UOSptv+75k/Vk147XMXdxJ/5ISmswbwqlMO9MSofnPokkxPxI17DkX+uBe5GalLUN/9HPBXDXl/heK8NCTtrIRuAnxyYeasOjwKVnBWJVtaCwhn05cII5KmFu8YT+t66YayBdU35Uh6HB+2NLmzBI/x7wYT/vyV+t1x1G+icGAk/fcp/nOugMZuy4NNNVw8Yo4UuVdjgAgWsn1G0pVJmhBQxrUmVIIxC32zrfdlZxoOCfsdN6Q2BI/O/IFsED6JrE5b32eB9TWAuld8rZT1rpNiOY7aQjgzlmsPykxmYF9PivuJJcT3RCTdo1qUOjc1ZNA4mLoR7fasYiCTNWZ7NhNXIoSElgj/B/6tySnmvM765brIRN9NGG76mbzLfoMXmn12s23EsnkRmHK7sNYq/n0TFXh15oKTJcTR3Lau+A+FFHTao0U0XenCS2ku2pPo//cP5LwyGA1BpGBQluOo54XXDNCktm9Yyq9Egfsv3uPEs8syahGZlAB9j0ihFNubaiXxN0QGg09Z1aVUByXzqTlhuuuv3N7SAJtt0uZYjyzv25SYJyro2cIF7749/XXx9lFS8gKz9MyUmaNB6ht5gItkMaFbDPOmIfmv181EUE50c6vGvDnViXt8JAGZZbQIgdnoKrrWMaVIJnQ="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-05T14:01:26.087Z"
+        "updatedAt": "2026-12-05T14:02:02.645Z"
       },
       {
         "id": "admin-key",
