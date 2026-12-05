@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T15:07:00.740Z",
+  "updatedAt": "2026-12-05T15:07:18.126Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -5790,10 +5790,10 @@
       },
       {
         "id": "member:user-aa73da63e26b40a1bb701c2b",
-        "updatedAt": "2026-12-05T13:14:43.098Z",
+        "updatedAt": "2026-12-05T15:07:17.655Z",
         "enc": {
-          "iv": "/5luN4YIS5AGFcbQ",
-          "ct": "u9otklH1ZuG2MKtq6jxb2ms80SH3E9QMVF38MefoV1QIhmluD9GHVspov50Xv4m1bZOr3vyvWVzJhwyf0f0d2Glg5bLezcIV18otate7TThJk7sWX0I2MPbPxiU4u+ykukeIp/aXA9bXlJohyfvtNZcMdjJTn/f0/2KvxoN45gHBghqlZ+pr0iFqDuxsgB0Z7t9FbFq3iJ3W30d38YUkWkK9k7av0hnyUJXQmPQVdzwwjzy77iJkUcR1H7nUhRPRZXpeDIM6PrYHzUaXV0HC5KMpPd/WXyCrkFB3Qb0eNF7ea01C2nhNKmg="
+          "iv": "Szucu6MpdWgidjTY",
+          "ct": "GtgQa1z51DTsOozoV6IqcYsfkIxuA8IL6eloKytmw6fC+nYwBbx4Tb/sgoSmj2j2k87zBkTKba6jRn1JfuIlXbLNazcFa6QeQDIGDHa3OVODvt3N0kbyWXQhp+DaV6YFTWpYbIjgv5pjZ7uokLXd60kFPFM/QK9WwUkOU+aSkvmXt8+i/GdiYERaCDEaOiBAUJzoZR667Jh82ri7RYCsEtxP9mwIyfranvxk4F3TZ0XzY1tQoRKriEqdssqkzcZfqss38IQrgXYZZN6LSThWwK6DtOmhwHppiyYU76kzEH1wCzXcNbjsZE145Y5yFW43rVStJfOjv5K2gdAZehabNpJ88sQGXzYQsIIXeRbZkfVleUWjl5ldMT+GQcyMUm6ez0+jTSyA7URte5cEo42QXtcHgA7uwQyH36TeZ8deOEp988LJZ/tvsodrsn2ETop3ichT73PDmvVEFc/DGOhdjkPjcPLqhSbLRRL13oFfW3magZIQ1Ou7q48V1u4oOm89SXoeEFSqqcY9S0+FU1yiuOpPUa0qlMCOlQIc2bkVXnh982G6oWxY1bhgixuGOxJ1fjqI8s2EXoNHusWVAkmAVRhDnIIF1dVYh4jzP5orrH58kKy0nlpM/dxGGA0kAgoJ+4irkYJgiGdHRZON5b/AxYH6N9Vwxan2aE3R1YbKK/fCmX10a7bH4wIg+DZwM+CFBvYk8BDV5344pZZ9DrFqNwZ3rOu33mRTfNq75u9S+DV6ClFk2NaSqqbY89A5VIahN+vi4BBEQkx0pLcJqN9O1m2ZEUd+gq2i4FPr7/4P8i1ZnmssNxPW5M/Rj0NGaSgf5r2gTHNBdO2EKxBXflyDoNGW8H2VIjBuDEmGxZg5K44yKezVhlrEx5oBWE4rF9hOqzn2V5otJEV24VXbUTzUmwXEUOjLgLG6PJcgaP3rnFRalBmpIDC3LhcboCkKS8ae/oPRgp1WGlf5844OEFZ7IURLc2tXSc7G++vBhsw0Q2lxFS0gAhnh3xxmPghrMXjAM2ct0t9LVidxWfUcD98pCuQ8M0i8oBugzr3eATy2VPqIFq3mo4IZ5PkXpOmHn4njA9trTf9iEXkcUUd2X3unuegOYs+F6jsKiGqhWVw35vNMjmUlsmT0ll0aVFFnw2vIBiIZW6q6aBorm5b3xFiBa8QmaUPiyA=="
         }
       },
       {
