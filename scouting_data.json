@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:18:42.390Z",
+  "updatedAt": "2026-12-05T11:18:57.824Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -4037,6 +4037,67 @@
           }
         ],
         "scouterId": "user-7559d288ba3ad7ba6c3dc73f",
+        "scouterRole": "member"
+      },
+      {
+        "id": "595b54f9-27bb-4dba-9ff9-f4cfc98660db",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:18:58.162Z",
+        "updatedAt": "2026-12-05T11:18:58.162Z",
+        "scouter": "Azra Özer",
+        "match": {
+          "teamNumber": "25579",
+          "teamName": "",
+          "matchNumber": "Q8",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "fail",
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": "none",
+          "tipCount": 0,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 2,
+          "carryCapacity": 4,
+          "tipCount": 1,
+          "accuracy": 20
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "cycles": [],
+        "timeline": [
+          {
+            "t": 133.5,
+            "a": "teleop_score"
+          }
+        ],
+        "scouterId": "user-6deced8652877331e8703b15",
         "scouterRole": "member"
       }
     ],
