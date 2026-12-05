@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T10:56:40.877Z",
+  "updatedAt": "2026-12-05T10:56:42.985Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2151,6 +2151,90 @@
           }
         ],
         "scouterId": "user-0e67f0d9a170fdb929e426b5",
+        "scouterRole": "member"
+      },
+      {
+        "id": "966976d4-a229-4f55-8d70-d3ad770e2814",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T10:56:41.685Z",
+        "updatedAt": "2026-12-05T10:56:41.685Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "25580",
+          "teamName": "",
+          "matchNumber": "Q4",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": null,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 2,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 47.1,
+            "a": "flower_done"
+          },
+          {
+            "t": 95.2,
+            "a": "flower_fail"
+          },
+          {
+            "t": 120.5,
+            "a": "tag:carried"
+          },
+          {
+            "t": 128.1,
+            "a": "tag:noShow"
+          },
+          {
+            "t": 130,
+            "a": "tag:brownout"
+          },
+          {
+            "t": 146.4,
+            "a": "tag:carried"
+          }
+        ],
+        "tags": [
+          "noShow",
+          "brownout"
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
         "scouterRole": "member"
       }
     ],
