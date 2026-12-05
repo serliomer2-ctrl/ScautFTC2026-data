@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T13:43:05.672Z",
+  "updatedAt": "2026-12-05T13:43:17.001Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1007,21 +1007,23 @@
       {
         "id": "user-7559d288ba3ad7ba6c3dc73f",
         "kind": "user",
+        "adSoyad": "Ömer Serli",
+        "login": "omer",
         "kdf": {
           "alg": "PBKDF2-SHA256",
           "iterations": 210000,
-          "salt": "JueUMi8Dm8NxtXOzp8c5cA=="
+          "salt": "QXkbbPfXGgbYs3Pv3lmdew=="
         },
         "verifier": {
-          "iv": "T8Ta0BQZgaoBF+ik",
-          "ct": "/GyzdZKELppRGaz78jt4VUx6zcERoV4IaUoii/m9RbKP"
+          "iv": "TMAutxtZoTMlQxOD",
+          "ct": "h9Ylb2uoUTOuP1GBAi0tU1cl+Kv+Eu7EdUL70Q9p+uMl"
         },
         "enc": {
-          "iv": "3RGHj0LLb7+p7tz9",
-          "ct": "vRdNBKneHcMAIiQVkubNrSoXg25QNjlrQ2ghOI986kpKkyhy6C/5xaGcS/Oy3LLi91w2kCuvPPd44lCyYw/jta7TClPCBODEjxiyehDEYK8O8/hD8SvfiBBVHLF0Ps/hWTrbY7boCbHgOfUElR+uZPJbEjpuxZISupQY4mE="
+          "iv": "4XlLkLfm3FFL6CUv",
+          "ct": "wt9awJz5vTMz/UoMWEryRE5odWGyQbYdDYZCMVmwK8te4U4Ajp+iRj0pxF53MKsMl3nHPsbE6HJHJcBFexfXCoYyQ5flNqPfrsT0vnRUGPEw8EUeVKJ5HKKhTMcyATKusUR4vPB6OQPtJUPkTDv23y+BHvslyRAddAgdO2P6"
         },
         "createdAt": "2026-12-05T10:25:38.004Z",
-        "updatedAt": "2026-12-05T13:19:49.777Z"
+        "updatedAt": "2026-12-05T13:43:16.416Z"
       },
       {
         "id": "user-a0d1c58102a039fdb09610f8",
