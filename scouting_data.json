@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T13:13:43.994Z",
+  "updatedAt": "2026-12-05T13:14:43.502Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1134,6 +1134,8 @@
       {
         "id": "user-aa73da63e26b40a1bb701c2b",
         "kind": "user",
+        "adSoyad": "Yönetici",
+        "login": "admin",
         "kdf": {
           "alg": "PBKDF2-SHA256",
           "iterations": 210000,
@@ -1144,11 +1146,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "It04cytoMjS4f/dr",
-          "ct": "sx2APjkk8oUuqTd2XpG3NskeQNLa85RA3bcOM0JIWpb0DfwC8fGJ3Jxjy7rFWZdxHNIrqkdmMLMDRrIWFZbtIslFlkTGmF0V0j1ZzpHEoeYemvWa9BGXq64RFMcPnXOe124Hq27ltVNAoy/AiSBQGkP+eJ3bbwRIe8hGJl0="
+          "iv": "ZOcjQnw8ePXLrj4i",
+          "ct": "Y3M7aQAdoCiUsrsFCjQ/i+5mOxzx2msrGPad/cTYRiptWrcbQErPYsrYjZru1e7HxfiiW9q5aKH3geHT4abRuiWxfPF1Mfk+LxuXk1Yc4Mbyx0+n8fZJfOLB2RpJeQcuSzfSJYt+KugSbys+NGSAX8I5wt7Nk6Rdu3S1r5zLOOKaL2hb7RWYV7coXZWb/VU4Yu8g96nBN9jnHPGXW6ySc9wtehMo9MwkKRGAcnedk67oh+I8oeA8ARId1p4tp402yekbaSs+JH9CbBaUHXmid1kU7L/iVyG6OFcoHhO64bgMF8562Hb7DgzG4WIoZbXXNifmez2Sx9nL4bFiwcWn4R5hepSj6kWiAg1wbL66UufZq23oZASzd2pLMt4Sfz0wzairTgkTc8mBVukto4H9HR8Mv5k8WCDdQDwFGOS0ZsTH0dlFG+k="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-05T13:02:27.721Z"
+        "updatedAt": "2026-12-05T13:14:43.101Z"
       },
       {
         "id": "admin-key",
@@ -5485,6 +5487,14 @@
         "enc": {
           "iv": "xBKQbjXPcbQeUPaZ",
           "ct": "UCYklWIWy7i7v1j1dBy72p++dwha1njOGWa77Nhj6wEci9Pc69O2KH/vwDFqNtfEE0ze/3HlKeMVSYZXR0RiaXTPqawcaUgYTb06LxvNlqvJU0UySsLHRZrhy+1JL9doYJ9k4XAaqMZTy6fFXZFjv5AQswHkgr1FpxKbmj7QzasUCvNDzpYtP8buw6YQUUY/jryKD5stI3mVRJ74HJgl+U+K3G4UbCIKWDp4Qb+qxA8x8n+ydnlJSD4USU54n7tXHVIde4kiB55KHHDlr+zuLot6zh83tlROUlUwXa9zFMuErqTGm9S7IdlEfQ=="
+        }
+      },
+      {
+        "id": "member:user-aa73da63e26b40a1bb701c2b",
+        "updatedAt": "2026-12-05T13:14:43.098Z",
+        "enc": {
+          "iv": "/5luN4YIS5AGFcbQ",
+          "ct": "u9otklH1ZuG2MKtq6jxb2ms80SH3E9QMVF38MefoV1QIhmluD9GHVspov50Xv4m1bZOr3vyvWVzJhwyf0f0d2Glg5bLezcIV18otate7TThJk7sWX0I2MPbPxiU4u+ykukeIp/aXA9bXlJohyfvtNZcMdjJTn/f0/2KvxoN45gHBghqlZ+pr0iFqDuxsgB0Z7t9FbFq3iJ3W30d38YUkWkK9k7av0hnyUJXQmPQVdzwwjzy77iJkUcR1H7nUhRPRZXpeDIM6PrYHzUaXV0HC5KMpPd/WXyCrkFB3Qb0eNF7ea01C2nhNKmg="
         }
       }
     ]
