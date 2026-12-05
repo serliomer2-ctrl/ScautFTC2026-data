@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-05T11:02:14.890Z",
+  "updatedAt": "2026-12-05T11:02:17.515Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2548,6 +2548,60 @@
           }
         ],
         "scouterId": "user-ad961cfbd0817f444f14ec81",
+        "scouterRole": "member"
+      },
+      {
+        "id": "2828fbcc-fcb4-44e9-89e3-9888f80f9c79",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-05T11:02:13.331Z",
+        "updatedAt": "2026-12-05T11:02:13.331Z",
+        "scouter": "Azra Özer",
+        "match": {
+          "teamNumber": "25579",
+          "teamName": "",
+          "matchNumber": "Q5",
+          "alliance": "blue",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "partial",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "middle",
+          "routeCount": 0,
+          "pickupSource": "none",
+          "tipCount": 0,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": false,
+          "assistDescription": "",
+          "driverRating": 1,
+          "carryCapacity": 4,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "not_attempted"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "scouterId": "user-6deced8652877331e8703b15",
         "scouterRole": "member"
       }
     ],
