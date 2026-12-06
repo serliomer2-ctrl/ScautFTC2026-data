@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T07:46:55.485Z",
+  "updatedAt": "2026-12-06T07:47:39.356Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -5884,6 +5884,417 @@
         ],
         "scouterId": "user-297da4f2b72b28416452dfc1",
         "scouterRole": "member"
+      },
+      {
+        "id": "c7dcd409-11e1-419b-b458-1dc5b01d693a",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-06T07:20:41.111Z",
+        "updatedAt": "2026-12-06T07:20:41.111Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "25186",
+          "teamName": "",
+          "matchNumber": "Q1",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "hive",
+          "routeCount": 0,
+          "pickupSource": "garden",
+          "tipCount": 0,
+          "soloTip": false
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 3,
+          "tipCount": 3,
+          "accuracy": 60
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "fieldMap": null,
+        "cycles": [
+          23.6,
+          21.7,
+          57.1
+        ],
+        "timeline": [
+          {
+            "t": 53.7,
+            "a": "teleop_score"
+          },
+          {
+            "t": 75.3,
+            "a": "teleop_score"
+          },
+          {
+            "t": 132.5,
+            "a": "teleop_score"
+          },
+          {
+            "t": 141.6,
+            "a": "flower_fail"
+          },
+          {
+            "t": 156.7,
+            "a": "tag:fast"
+          },
+          {
+            "t": 157.5,
+            "a": "tag:defense"
+          }
+        ],
+        "tags": [
+          "fast",
+          "defense"
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
+        "scouterRole": "member",
+        "scoutTeam": {
+          "number": "37677",
+          "name": "Qubit Robotics"
+        },
+        "teamCode": "prv:team-d4d76c4e015a3da3"
+      },
+      {
+        "id": "act:e88b56ee-c24c-415b-8093-41a28b2c9ce6",
+        "kind": "activity",
+        "roomId": "pub:hesaplar-sistem",
+        "userId": "user-091d5caf0675e71bbf643589",
+        "by": "Doğukan Doğan",
+        "items": [
+          "#25186 Maç Q1 kaydını ekledi"
+        ],
+        "more": 0,
+        "at": "2026-12-06T07:20:42.381Z",
+        "createdAt": "2026-12-06T07:20:42.381Z",
+        "updatedAt": "2026-12-06T07:20:42.381Z"
+      },
+      {
+        "id": "1727bac8-64d6-496e-bc11-4fe3f5b3a790",
+        "roomId": "pub:hesaplar-sistem",
+        "deleted": true,
+        "updatedAt": "2026-12-06T07:31:44.365Z"
+      },
+      {
+        "id": "act:82957f6c-461f-48a7-9ab1-b8c544ed9912",
+        "kind": "activity",
+        "roomId": "pub:hesaplar-sistem",
+        "userId": "user-091d5caf0675e71bbf643589",
+        "by": "Doğukan Doğan",
+        "items": [
+          "#36577 Maç P2 kaydını ekledi"
+        ],
+        "more": 0,
+        "at": "2026-12-06T07:28:50.504Z",
+        "createdAt": "2026-12-06T07:28:50.504Z",
+        "updatedAt": "2026-12-06T07:28:50.504Z"
+      },
+      {
+        "id": "b4903587-5a0f-4f77-a984-504e99bcd3d0",
+        "roomId": "pub:hesaplar-sistem",
+        "deleted": true,
+        "updatedAt": "2026-12-06T07:33:52.862Z"
+      },
+      {
+        "id": "act:788be14e-f89c-4856-9b11-79b27fbe9f02",
+        "kind": "activity",
+        "roomId": "pub:hesaplar-sistem",
+        "userId": "user-091d5caf0675e71bbf643589",
+        "by": "Doğukan Doğan",
+        "items": [
+          "#36577 Maç P2 kaydını ekledi",
+          "#36577 Maç P2 kaydını sildi"
+        ],
+        "more": 0,
+        "at": "2026-12-06T07:31:46.454Z",
+        "createdAt": "2026-12-06T07:31:46.454Z",
+        "updatedAt": "2026-12-06T07:31:46.454Z"
+      },
+      {
+        "id": "08e4fa22-08f5-4014-a2b2-2ffb2986add5",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-06T07:33:52.862Z",
+        "updatedAt": "2026-12-06T07:33:52.862Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "36577",
+          "teamName": "Cezerı robotics ",
+          "matchNumber": "P2",
+          "alliance": "red",
+          "notes": "Yavaş ama iyi atış yapıyor"
+        },
+        "robot": {
+          "drivetrain": "mecanum",
+          "drivetrainOther": "",
+          "intake": "internal",
+          "abilities": {
+            "hive": true,
+            "flower": false,
+            "nectar": true,
+            "pollen": true,
+            "stealFlower": false
+          }
+        },
+        "auto": {
+          "hasAuto": false,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": true,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 4,
+          "carryCapacity": 3,
+          "tipCount": 2,
+          "accuracy": 100
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "fieldMap": {
+          "start": {
+            "x": 0.849,
+            "y": 0.561,
+            "z": null
+          },
+          "shots": []
+        },
+        "cycles": [
+          4.4
+        ],
+        "tags": [
+          "defense"
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
+        "scouterRole": "member",
+        "scoutTeam": {
+          "number": "37677",
+          "name": "Qubit Robotics"
+        },
+        "teamCode": "prv:team-d4d76c4e015a3da3"
+      },
+      {
+        "id": "act:0d44a5e6-4ade-4335-99bf-5c94b342d5be",
+        "kind": "activity",
+        "roomId": "pub:hesaplar-sistem",
+        "userId": "user-091d5caf0675e71bbf643589",
+        "by": "Doğukan Doğan",
+        "items": [
+          "#36577 Maç P2 kaydını ekledi",
+          "#36577 Maç P2 kaydını sildi"
+        ],
+        "more": 0,
+        "at": "2026-12-06T07:33:55.352Z",
+        "createdAt": "2026-12-06T07:33:55.352Z",
+        "updatedAt": "2026-12-06T07:33:55.352Z"
+      },
+      {
+        "id": "f54f2eab-b853-48d8-a761-22cb69801ff9",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-06T07:36:11.363Z",
+        "updatedAt": "2026-12-06T07:36:11.363Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "38795",
+          "teamName": "",
+          "matchNumber": "P2",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "",
+          "success": "success",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "flower",
+          "routeCount": 0,
+          "pickupSource": "garden",
+          "tipCount": 1,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 4,
+          "carryCapacity": 3,
+          "tipCount": 0,
+          "accuracy": 60
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 7.5,
+            "a": "auto_score"
+          },
+          {
+            "t": 91.7,
+            "a": "flower_fail"
+          },
+          {
+            "t": 94.2,
+            "a": "tag:defense"
+          }
+        ],
+        "cycles": [
+          5.6,
+          1.5,
+          0.8
+        ],
+        "tags": [
+          "defense"
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
+        "scouterRole": "member",
+        "scoutTeam": {
+          "number": "37677",
+          "name": "Qubit Robotics"
+        },
+        "teamCode": "prv:team-d4d76c4e015a3da3"
+      },
+      {
+        "id": "act:b28051df-7ee8-4ae4-b12b-274b90cc7bb7",
+        "kind": "activity",
+        "roomId": "pub:hesaplar-sistem",
+        "userId": "user-091d5caf0675e71bbf643589",
+        "by": "Doğukan Doğan",
+        "items": [
+          "#38795 Maç P2 kaydını ekledi"
+        ],
+        "more": 0,
+        "at": "2026-12-06T07:36:12.594Z",
+        "createdAt": "2026-12-06T07:36:12.594Z",
+        "updatedAt": "2026-12-06T07:36:12.594Z"
+      },
+      {
+        "id": "e1cdd509-b2da-4c0c-8e6f-99e013cf5cdc",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-06T07:39:29.245Z",
+        "updatedAt": "2026-12-06T07:39:29.245Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "38795",
+          "teamName": "Anor robotics",
+          "matchNumber": "P3",
+          "alliance": "red",
+          "notes": "Atış 4/2 sini atıyor"
+        },
+        "robot": {
+          "drivetrain": "mecanum",
+          "drivetrainOther": "",
+          "intake": "internal",
+          "abilities": {
+            "hive": true,
+            "flower": false,
+            "nectar": true,
+            "pollen": true,
+            "stealFlower": false
+          }
+        },
+        "auto": {
+          "hasAuto": true,
+          "performance": "Güzel hemen Hive yaptı",
+          "success": "partial",
+          "odometry": null,
+          "vision": null,
+          "startPosition": "flower",
+          "routeCount": 1,
+          "pickupSource": "garden",
+          "tipCount": 1,
+          "soloTip": true
+        },
+        "teleop": {
+          "autoAim": false,
+          "driverAssist": true,
+          "assistDescription": "Hizalaması iyi",
+          "driverRating": 4,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 75
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "fieldMap": null,
+        "tags": [
+          "defense",
+          "carried"
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
+        "scouterRole": "member",
+        "scoutTeam": {
+          "number": "37677",
+          "name": "Qubit Robotics"
+        },
+        "teamCode": "prv:team-d4d76c4e015a3da3"
+      },
+      {
+        "id": "act:9687b731-584b-4663-a512-33ec705faa42",
+        "kind": "activity",
+        "roomId": "pub:hesaplar-sistem",
+        "userId": "user-091d5caf0675e71bbf643589",
+        "by": "Doğukan Doğan",
+        "items": [
+          "#38795 Maç P3 kaydını ekledi"
+        ],
+        "more": 0,
+        "at": "2026-12-06T07:39:30.477Z",
+        "createdAt": "2026-12-06T07:39:30.477Z",
+        "updatedAt": "2026-12-06T07:39:30.477Z"
       }
     ],
     "prv:team-b7f68560adf0d3ae": [
