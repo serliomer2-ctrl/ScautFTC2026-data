@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T09:11:08.812Z",
+  "updatedAt": "2026-12-06T09:15:30.858Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2159,6 +2159,15 @@
           "ct": "gWMdj5lhDY6CM3zCT7edFIlxe6mcwfLjbqWG0JcJM8vXTCGutWj3PASs9zS+WgxCR1b2xb3y4HAsK9h2hZgKa6qLe6KU6I0no2Xee8z+SoHQk+EUc0pj/vJ5Ok+mm9EdBkBDpcra43vWNTobKMSixC4nP/PSiEbX8cQVzzjrFKCEquC485mw/1Rg0LGalKsKKQ/hcto9qEO4Vi0B9ji0SUqTYgZig/OCajJVQnaINFMxxz9mWS2bRTJFSq7PS7Tafegestma3sa0pLVRc5hdxVinG6HyDy9gOOnwjBzmxzpYZQ0L"
         },
         "updatedAt": "2026-12-06T08:49:09.920Z"
+      },
+      {
+        "id": "msg:WPQBZ3CRMP",
+        "kind": "msg",
+        "to": "*",
+        "text": "Bize destek olduğunuz için teşekkürler!\n-Qubit Robotics 37677\n-Ömer Serli- Kurucu-",
+        "by": "Yönetici",
+        "at": "2026-12-06T09:15:29.712Z",
+        "updatedAt": "2026-12-06T09:15:29.712Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
