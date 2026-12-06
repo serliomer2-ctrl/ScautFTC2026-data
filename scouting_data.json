@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T12:30:28.312Z",
+  "updatedAt": "2026-12-06T12:32:05.292Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -7537,10 +7537,10 @@
       },
       {
         "id": "member:user-074f76fef71fec56e46943ba",
-        "updatedAt": "2026-12-05T20:45:36.413Z",
+        "updatedAt": "2026-12-06T12:32:04.233Z",
         "enc": {
-          "iv": "eeSvXEFzdS6Vq4sX",
-          "ct": "dermcqYZ/rI+29Fj4y1Irw71nuYlicNMaIhYhnwL/VyoDWKk3OWwWc9YTuVDpuyjVTL/tc0X1iSkSbkjzeQa8WozlJmko5wipoB5rX9iHLj/Fsd+7OA4CCEd2ZmUBDwsXRl6go/gLcca+K1usJO916ghVxnJvFjD0rZAELCEIAUTfUqXFz6x69xjWPHijar3ZDVrdhGCNIVhXEtlZY9UkhPPqeh+PpkkteHTCMnIERHvP7KYVijmRnPRkjuu0byWMbDSaL1pXbyc6RpPiwljyx9k7/NOG7ARvTGKRluR5IkiWsyPG5znEa0dUX36"
+          "iv": "PUY9ADAg2HkbJh+3",
+          "ct": "NQ7jpktGRFFKyhxJCu1Mb9qzTpdjmY6VM3geuyo+Bcehe6VWBNtrPzlfLoSu+dP12pfzNjeNCeeb/wlxZrV3VLwWqxwI9bVF4GX788hMlfSB+z/jfsTGSGgWTzAXa24Xj/guyovwkcyu12+77zPoj6FaHyirirEAtNKNjNsm6cX3Iy+AnqJDM99ZEKfthyW8IYpNxJxRWCEViR1Gq5CudS3IGGtp/7lzTtmHDsShJ96veQLlw2D/J0ONnZfDg/VISF1G3Ugry9mkYWiDCoYuCEAZLnOQnPyqXd8+QwWKLO0KO+q9qppCzadOWli3GC8zJ7A596ncc7j+WGqqoZXkZTDx/6H7cEgtIkUjuvZWQvJWQKfVFckR/GC0bfEsSvv+S8Uy4/L5csJ0cCR7XDvP4YF6nzneLcQo+xsswTw+zT8+wMFaKv2bnQ7xnh0yPFvizcHoptebZVkJ5JsoSsihPK/9zC1T1kcKAjmS5BDPnVMTb8w5T7zSGfRPFNPDOcU2+qYq6EQ2d683LdH88bS0c8MjmwLJQJ9OqF9Jk8Gd05gML2C7FOXkyJggKfecQ4tIJHmcJhrYai0QpJ7sbEo1hRUtYa5P6dhkL1EcbmZacqGN+dgcL8XvYxhqKRX91te3tD0Ayknuc1ah5sJJTEFLBUP/ecv3j0cwJEzL+lY53Y6MjlRTtGwzh6xCTPx5WvIxdIo+a+5Xz3g3KUjRoep+F+vx2OU7RzcKzdMQYhqkWRQhIa168Hl5NINAU3ObkfupjtDIvGRZ+2I9c3qmxx0MdKXx3SFdw4i0TTCEgzcWObQce0Vjgju04Ofk7Q0spe37swR1WhhnlvXyJcvsoA1IidtFQ/Sxvln6xb1jE8k4uCmLFNvSQgfZNP3oBNazn5gs8nmehjZVs8soxJGwVFkrf/tZ5ya0xWi6xkQDvXDBkZRBg3XPmv3qP7KD+WaxOKrP7NQEIY1c6B7rZPESi8AWV21vRUQBZ/oATvbLlv7ncU6vruYm/e+YZ6LTcH2fJyUFK4asy4C58aoTsuw1yRwwW1ho5dDECqYC2kJ/bhafR7AFpwFDX37zqvwvBoqjCcMWKRKx+G9P+leuk1zkpsBNQGU/owAGDRRxe53tQ6GwR66nLQTmwO9XBOQpck77jhXjpENhTx+MvVHNlKN1zrlwiGHTurikukNYcPY="
         }
       },
       {
