@@ -1,24 +1,8 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T09:40:23.136Z",
+  "updatedAt": "2026-12-06T09:40:27.894Z",
   "rooms": {
-    "prv:12345": {
-      "id": "prv:12345",
-      "name": "12345",
-      "type": "private",
-      "createdAt": "2026-11-19T15:04:26.284Z",
-      "createdBy": "7439",
-      "kdf": {
-        "alg": "PBKDF2-SHA256",
-        "iterations": 210000,
-        "salt": "jE5y9VHtGmRY/h1r3SVFHQ=="
-      },
-      "verifier": {
-        "iv": "BtUiGGGMAsLVrB8m",
-        "ct": "6f8zQzbVV/KUtlBLkkcYebFQsYwE5TEuR2MuguAFqaMx"
-      }
-    },
     "prv:123456": {
       "id": "prv:123456",
       "name": "123456",
@@ -218,7 +202,6 @@
     }
   },
   "records": {
-    "prv:12345": [],
     "prv:123456": [
       {
         "id": "45a8561a-420c-4960-8416-867d82fdecb1",
@@ -1188,11 +1171,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "fA6mGDJY55pJXMKd",
-          "ct": "b16SxHtwgmGwAsPpRmLdQ+xoDNiuaaa0c286SkC8DlN2F9D4iVvdar3yDiAchyciDk/VFwKGBiw4mvOQVhX0HyIme78qcLljb42PU0H1jmh9uQbzQUpKarfhlI5iyWpY6XY6gFsuCRw4AtFESVAzwjmRSj2FrmzmXXqYCdLam1BOyPyPMnOLR5eRBXiQgtSDtHUehi2oof9G2ITZMb1UVtJds/vbZsPqN7Z/NZ82Unva+so4RcWW2ZL67Z3Xd+qEruWP/to7dfGVhqkKf71r6IExsjCwiXVOg8PbdJ7zKAOxennjYPnoHVw7ftLe3KplVAoDMkV3PD/+hZ0oPlmOztGYPYk5GoiAvQMlNMMu34I2hyEEOZFE12Ood+jBfHKxu320CgqWV1Gfre9whFvaxQkpNQ6y7m4T5oVMxEJuuM5JQe1efc1IwwgPATRca17e3dy/vApINmeUvVhKXQ0sQR4yp+cD7SUJ8IRsOanN8WwlOlLUMXJLrcAKfbl+0GsBNX3iffqKrYR2SlkPf2IsmNp464/knu62tA1MZ2CWb0dpiHNfNYaMtIHN+kp7+Z87+P+2Gijl6Cc4X+BH8+1/DxSy51MNBz3CclnPYZ/rJbH8F1iYpBUdqNwL0zq3q3iGQYVZEjtsQXOrXigbiY44LKXThsPu3TzPqsq4nj23rVJQAJDhFvar7GuUG6wWRIEzb9ybh4w0tOkRp95q9HVNZB/cXYY+54LxpsthGog78q6XAzD+WXfXVu2Y+yLkTf1w9MjWPFdb6KNfz86HWFwlgZEvKgglylwhave8Hmgk3i3F4I7w86RMsMjF9NYCMP9JVf8WIzxBH3xCGP9HCyxhCydnU9z0WFk5lbElQWZqyQR2bHKpHmdVR6AhgzCzXJ/bQDwrSG0CFUF3QlHOzS4dnHdI+qTqhJJ9v9Q2uAzL4Lha5WOXJpoHO9Dvl2tgGqFdT5CGariNCoR6b8p42V6OGzdUj3s5PcY1qb21S3+iI5J5nFsKr4yZ/Wu8ApTQ6VCSRAbAZ8lPJ1uavofxbK3UYpb6Uh4g1FVl7EITkc4l2x2XLgzVhj9wpw/ysceL/eZz9pFA4qlEfCt6Sf8lxn7SH/4CM+BlIiZ8t/ThbCTTbfqLWSbZ/QH5oO7g7WdE7fAfLIn6aVwTqupgfRWuVMLKAk0k9mq+PyWnFZ2fge/wrcIf5dL/BdMR6ShfUXVXRLbBtAyh7KnBd0jtbffz6b/sC7LGpgnVb7huULvgXQGwbqIF45gsgJIqzVOVVBUlFjD1S/NB6Eb17Qv52bp3dlivfFDaxS9laMKmImcypNlRqnMglycRWJvt4U71W2LbjiXZMdVsxVHhr9qCM8h+fBuhx9HwWdrtQUKGL/yIGFLO5FdNiTw0RNkFRUdUUu68veahN3eRngorpqDl9k7w0lg89gF2KqFB+BtNGU6pGeQwxcNTxaAg2wYNMTpOO6kXRw=="
+          "iv": "mtwK4mi7zgd16T53",
+          "ct": "bx5qy7JZXIG/uS4r7oo2Erut8+4imu+lP2udE3qRNVUHJROUH9EospPYGIZAHEfjpmBu5ItdWIeeBlT3baCh1IaeXB8auR6H0m6i9TZtWR5oLRUw2rcdF8RQRgKpSJXDkqBUZgI2SC6/ubt+NuzsRY3skurUSlrEdbNorWCwjZccw248/yX6tapQ2SnWR7HAQrv23rbSV4DiX/yHjPtEBLo8z7hXeMnxXQIa57aO9hSp/a1I7CZNEgwrMxk5mf+yMy+Vw/watVWzRd3Lj0R4yZXa0u/QMYIBCqAuWLXu5YxWQp7+6YVWroj5nBP+u+VKF/QmmzBaAnpX9L+/wehgLgwD+PwqkCCyN3psJb1r6BGSQJG9Q+7ENrLKp7BSpLyVawt6D+ngfgNZXfVQKr3KmOWJ4RiyHa8arWPI9H2+/G0nByFN0Gs8x2fM8OWaiEXidoEHFQmviAirxJ8T13M4RsPpholgShwwLRU3HkwTVrvazYSJu07ZPwWGxhJrZJ14XcpO9j0FsAhD0+fZ8f3Et2Xh0WdHDN/1LCOZWFFjZ2KmInD05NAIWAvp4DYCBvauRRq4gRRGpi5I3rfQZd68pULAYi6y0a7UfH2XdUKZ80mtFGy831567HC2PiD9WF72+wbZbbAic9c5u4HOJTCAGfVjR22z90OM0hCrt35p55j95isRJbITWMNcRnXQ0O5Xej1EExE27GbL7hT7UR7gneeMuVsrKF+7NSqGOJ1DsF7BHoUlj0PooC5JSD3zOgynfe3HrV7IRBgUdi+ERvj+cskloUaAylGlR1wVdGUdmsgSPRBndDgq4KGkiYCav6kE6L+OaxuwKKCXzH8h7QIP9zQiYf7XLryv0GG6Yb4Sz2nc9CxUtY3yQdidrexdy1iYAteCmNAu4//uI6YCIfy69C9tZfSmY6iDctQygK/y9I8iWwWeHPxxM2r1sGQ0kJ1VUKrOXfCYZqPX7P3+5ohdvTNQW8Du+gDuhHjK3d6+Wp6Z9CFBXXDYqMSpImhKkeEp9SvVwZKyZ7ccTER3tLEJwmLmr7QsJBXI2p+IL7pCf3Ke7KmOLC4BEWLGvLLu56yfzlDDZ1fWj71qAXbp6mH69WsDeqjehrApB2L0R8XL50255WPwHjQxgpDZ/ObrNJlo6j48oCDDUJTzorTp1JRoDShn1YYG613hXV4LAWfAiT+UQ4T3ILDgihNzadB+YohAV98GpRB85KMCShDttrcbuDO68vBhkvRp68IXQu+LiKEetUnfJ5yfjKHw0YOdXOTj2hGey1ka7NPDB37kr68ocRM4j0LapjloWWAd3gt/jIA3OLfzP8pDZV7A/RM/qqcVzBY/TxwNST6V4alBQtqfYU/TSGCx0PYxz6bb0NPKjNKFJZuGTWVIqdumcj1mKqjGMYaVBvPOWCePRWAhxSqqOOy6SFZTyRFJRLMTEQL/k59gEUfe34HA8qSi8mxScg=="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-06T09:40:21.847Z"
+        "updatedAt": "2026-12-06T09:40:26.194Z"
       },
       {
         "id": "admin-key",
@@ -8656,6 +8639,10 @@
     },
     "prv:team-b7f68560adf0d3ae": {
       "at": "2026-12-06T09:40:21.977Z",
+      "by": "Yönetici"
+    },
+    "prv:12345": {
+      "at": "2026-12-06T09:40:27.143Z",
       "by": "Yönetici"
     }
   }
