@@ -1,24 +1,8 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T09:40:48.214Z",
+  "updatedAt": "2026-12-06T09:40:52.936Z",
   "rooms": {
-    "prv:12356": {
-      "id": "prv:12356",
-      "name": "12356",
-      "type": "private",
-      "createdAt": "2026-11-19T16:37:13.995Z",
-      "createdBy": "789456",
-      "kdf": {
-        "alg": "PBKDF2-SHA256",
-        "iterations": 210000,
-        "salt": "iNKi0D3CivNaSqPwPPHZKw=="
-      },
-      "verifier": {
-        "iv": "4Dhkq9Qddn3LF0s8",
-        "ct": "lLp319EkTBOpubwjZHSJbMaxJo44dKgJQedLGpI3d8Dk"
-      }
-    },
     "prv:qubit-robotics-ftc": {
       "id": "prv:qubit-robotics-ftc",
       "name": "Qubit Robotics FTC",
@@ -186,24 +170,6 @@
     }
   },
   "records": {
-    "prv:12356": [
-      {
-        "id": "f1538f5d-3c14-4e91-9577-544a256bbbe4",
-        "updatedAt": "2026-11-19T16:37:50.007Z",
-        "enc": {
-          "iv": "0lur4WILz3yza6Uz",
-          "ct": "FFFfL64NW3rNbX2z/AO5n44NDMKOu3ct5cNj2Q4YPbWrSxtXNCuAlmyYiUA7jB1jY35doZpLss5ivEkh+44pgbRLJycy5DKK2KFSC/PK/58BRNiLzUKrspDkpe9gbXtPsQ1qlOumsyMwVeb7ZNy0FQWaQXnIQiMQob8b42bMNpLyOlfJYPHRKn719SioenYkK8AdyDr4Di64z+JfY0Py+0IikRCldzhuJ2ncjhjXGjj+z24gXBPpxVg2QfHZJPAx0RJsr7sZxd9lg45kQQYraX4r3xdmejeWcClBU9iBzwiw3+sAIAsQwodF3W78/cfRaRdovqsTnVFM8IDynkibsp9ffiMOn6CTa347krgQ/8UFhEgl0siT6YB1hujc7Opmk1QiCad27hEE9jkkwKWth/IqZ00XDRNTjfq9MpAnkouOFPIeZjnVLILcHUmVRkgTDhmLZ6uKUi3o/KJ1vo/m+ww9WNFCPJ2rIRcXvnDZrpdZMfjZ4tzeXily6iCQF2GXSoKBpjaNK7mevj1IVY8a/jRsCQ2csanCfNB8nl4MkTuMjccAB28lUFeIC7UMJV5nlV7r9zuTnSrzLcOSnRmJbICga2WWbGm7b79Xs1Dm94XltiUBJFjaUP4hdf8QaBpu/1vC1yianu+Jdj0svaoCisTqmHNwjSM0kjdxOCibf1NY+5PyNtH3LGpZPTxBO9WV2dMnLWhXUXPab+1z7pv7poOik2euEAPqZy0lz/OiTMbpuADwGukBbYGveUPLvhWCj5iAwwuYHd3m6p0GMbQACTDOn1XdXcV0NQjNcaPZHxWQ2f5I58jFsL5AcKGzmzvDpGDcU215coiKfpmn0PBSf444IQ2SuywV0V2ViFPO7xXx/dGaXx58Ebjj0Mqev8UYlwJL2YLYqM6HAVOlWhvVe6gtu4WxdjkdmVazm1CL/GSVfV7U8f4GlMZ8M5x/tNKW1JsoHO9tfV1mvD599sk1/89F9CTYL7MKKev5OzaBrLFsmHXun1QFVLxwAJCMSYrrJDwD8jmH3od6Ual45v8pOUNV9bHu13TuwA=="
-        }
-      },
-      {
-        "id": "bfea8044-8998-4915-ab66-67ccf8dd8c3e",
-        "updatedAt": "2026-11-19T16:38:13.944Z",
-        "enc": {
-          "iv": "CIc7XYQKRv1ufrt1",
-          "ct": "MCfyGRs06SYhFGsOVgLBw+BTQLfdk4U8waCAaUKOyhKCG5e3hmDJbocT9ZNhtR3ygjJqj5ljrr2m5rMQzfOuvrCg+cLizC3KHTFP45+Dbwxw4NeA4594fPfPq5lCbAikzT5VB3dSw+lxQsWN2JCrb4kqgnjsjwnN+VLUpdeEXbiXGu3OwUpKlqQhkpGwGJM+zjwYG41ExrdTxVEk5uMPRLQGJeCESYRac4miagB7iPaSYyGXOaN9KwxKM1AfzKgVtkKwMJBs1bHajZoPk4TeJXSbLgZNs6r+lPpv6+ZiTIU7aHWe+t7MB36tk7SAx/eSAVNp3xz0xn4hgWKsS/Gp8kJIrQ+GXz45curOxWnyXZa+qRzRXrV8CWGQ2EOR6paHq8V3YDNmNSzgQQRLwXllffdzVzxUDLUK7cO9cdzJ8KMbNo7ZB9R6O0jIqJklooYwf7a2hVm+yDFeASbPivzDqHq3DCTOG8hwkvXZcbnl7wiwEE0O1VrwiIlzUAFv87mhjItBNRSeP/RulgaOP86lLy3RZ+QQbimyC1OQUn/aTYowPAXZmADYJQ8uSTs/jyVfZeOCG7mvIVycvR8/F9cqM0Ccy1elB0W3ayU9JyZo7vwILkxfSXlM97Y4/lOaDRdBho0qAsLfqD2q+WmA5tsJQS/KkakGxz7x7cMiX3TdI4Ga7XIeVe9XJQzDO3BFZkgel4eRa17n8pA9MVA2pewvhcb5elyH9+cD//iNqXv16dN1RUKNoOfX0unIoVFt6Ya+d1BW2ZyodeLnXyjFpvCROhxjNunWYI0MqrKwCUQnVgLylIisE6JR9+lVYzpogL5ULRfoRCZU8GmhomoKoxxLzwJVw2znvg9/+AV9qn9HX1i+gGbqN0xlhtICk7YSczK80OxHv/OdgyNYb2OUOJQkTpy+2thnl1BIjxKadM7KVDmVBxpAf/XiveaKt7M2borpkQRISSQGTYWPD4ifz8N8vxINXOss3l3HwO1Dd0R47H1oW/yEMkV7JYJzdU2cFgwRr5DeJSeIuk9YhUjqgur84imNE+6iNfZyOr2rVA=="
-        }
-      }
-    ],
     "prv:qubit-robotics-ftc": [],
     "pub:team-accounts": [
       {
@@ -1097,11 +1063,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "w4JHQdZexRqGwMKR",
-          "ct": "m22KdC4ppRFFw/WPdylToPNjKn36521UdqNCjr7br6fuy7y/rU7725AcIZPZPEjr3Tg5ZBnXCdT8rZSb46SKsSCdcqpolpbLHvp68STuXqfz2YTn2xaBcyt3s1HksR0SON5BCtIbEaHYFMBI+iyxG1qJ6H8O/B/M93T+VXerOROK3u5tvzMCD/YFdZZXaYbXKMc6O7vwAGj4K55v2iXa/Utn33xg4QhJsYX8y8JUm6XqhVLtrJrogDy+WkHqiAmi4vG3ztP8ZonFy2elLHDUpzvYHRmh+Jn09RiD/IpqpaXi0Ap8oxrpVZlMubgClta0//XqUUyXUz4zOIju8xx7NhYpwcTyg5LPxfLB/Nr1a9d+HgWOsayVL3pJVcjEzR5ZtZM/sCrDiWbq1VKP08Lx6BtRCPbkvf9VK8/FEl0crqX4rCxdtUNWEgYfGxDcJaPj98OMMjpfn0UmiTBwRI+O4T8DbB6ibyBmwAKIbKuq93gaYpCmexi9CN7NHykOh2rq0BY0HJEhM/pV4OiSSFg/dPV8Mio9TQDQXa6xVvb/RuBoX91C+EEC7HxiAfW6FkpxY5ETqLdEmoaCtS2KZL5/r2fm8Z1L1pDKZvBG30FfJ1cQVaaTtaQyyv5sNQHAayzXxL70/TQeqcQnEP6F6oFjAbK1VLUjcfpcP4j4b7+HSUXN2f9yqQL7nfel2fOwQi41JlJun2ubCreIOpHoYec3/kaYsc6jPqKqBjAkwlRMd/4HMcxnnPAd54Tg64tp2scVCWJjPb1Oo+BVlmewy6r3z1q8xA0aR8gOX726rSLgiI/HQwe2Q9DyVcUjG0f+QeXv6ujCo/F6RdyaRzj1DnqCLGXalsz2PJEiLfn18sZHCeC/TScu7iRwfzsIS5hkpV6mbvXCvFoVgnqctqBIdEXUxP7+vCEG4W1z6/mRPdYc6bC9GBxxp7LvfBlQ8BT/QYyC72mwYLuhlAqmZZg1gcRXeH4OfgYow3WSBAOssfj0bE4o59ZEatT4XGvZ8RIulsBDq8V+azu5xig0OqS7iKh23PODDOVUp0EEk6dt9ipJ+QadJEVZQSq48Cr6evoH8nmLGCq/swYq2CEZleYMZCfpT9EzAAO/CTG5k+oDVMkkFpWj5hxOMdY2dj9CWkGeEQwiKNepLpoW2OBlYZE3DzxuRNd6tj1haTGRvd6R/iSVWkJ4Wi6xdDUZgMQTZ7c+KwVbeva966tjhRb58qHcXv+DIkz2y6+jrnTQIu19F3cZigkhZiM4//tOHrEywhfW3PjuFLS4HRic9QEsoD13aS2AyDQUT/SRH6MbREvmEV6PAPgyoo/ldJESLCoQDy/wOh0c0IPg2zHdp6gOJIypPHUQfyFVVEHu/GCZF6yPJr/bH7XMHoemXhEwnEszo5vv6mD2CXHAyXP7rsz0fAlhWuogAp66Wr0N2B0hFO9m4SRl+64TUjWKm4pnW5nfW6W3HQ=="
+          "iv": "7S6Yr6aVQmaATU7G",
+          "ct": "LHPu5NTez4zbbf+KQxbpg8SDbNs0zwZrS356nhFA7DYyrn5JAMiQzMxedEsTq/TQIHuNZf97wkxBQFzhnuEWg5WCMoRozW+yN3y6bduDMQ+D8iXnQPHSgEw29qwNKe1yKRSgBRlIyR8eYKPb3VB3wdhR3a8Ck2slN7D9FqPX13D7cX4eAzRXO2sARQM3B4Myz6hsd+hE4hQctC6+fw/QHdwkBFuDPZDeAVlnAvK2lTreNV+ADXTuWUEfBTrUgams2CHifbh+IlaV69p5ZalTHH2AGXIx58hmzL1zGau8XTYhDpJUP3gEGr4jtNSzdbau4NI6AmKLfCJzw4qvhXRwH8KwGGFkPFfvkJF1j5+yvmD5MDy6J92RxL7zNaB9wVxjSAfBZsSe8tx0CLNO1d7HueGHNwYuPs1juAUO1YZWxQ6WNpYSgqyUrd4rNueaOcrjhmkvF6hHCaoemZ0Ha7y/zg6mVSGSCuveb3VMDygMLePYr/1lzrz7/wXY1hYMFypTjLMMeM4zZARR2IEn9dGDb8xRCh1OabMDg1l1J7iG8wpifqQu69sgY9+Ya+v5yfwbL3r/TLDrQOv7EBSdoJVDWaVAXkQos3jNrPdqbTUPVl9JzlH37tT7jzKPJFqALJaaQNKfZh8nq7qXfKIKNnvkgh/sQLcdWPwXR7R1RbQWzsv0bKsANGjSeeHXiuWaBjYpw1GAVV5YnLCJKzJZMzP1bunOcomH4aTv0D2nRiJW/tTttYK+9OEYFoGEbDHDilCRx60Fuj4YNO7hFMQj29C3aqADEK+9e8kGixaQzV7Bmq7fVExXZh6EZ3cwskCDxIN4QVPYvBpjLxxj5fxhYZXtomi3uT5KIq9BxUBtl5H3zjJuqZnZ453fsA11wqPr1RQ0DbqzwfVECu+EHu+ze3GkgbAmWqmAAuxI/89QV8HrT6+5djb9oRKt7gbAxmZHDc2bVMEpu5szKXkqIo6S7ZGQfC5+5BtZkgasP43+BZZHM8s2qfxEuF6SgEXJf5O1bBNtJyl4FGcXU+9p4l6KMnmlgWF958pdWYvy+Zbyq5ebsuCV91yIC2nmQsZn3hgFOpvXEUziUBByVDWL+GphCf5py0K47w3+BBAa0DRfnNf9au489fW3eeDQbdRkToTEMS/RSQUd4hfrbIFDg1hoKEGG6fT9DdyVmTcTFURIHIrm5/ttxUgYGadtgmHQMfCmZcZHjU9ZhEMk+yyxq2aQu7OBVB/vjZClCJuXsZny2VFZGFqvFDgKVu68OrAgyCcXxdDZ8KvpvyQRfjTms84fPqaZAGhfnYe8rlI2L3T9gitKFO5n73t9TVs+mhcF6dNhZGsmXH32gVvmZz9s+s3G1auv5DCBajMos/GRq3B04xONCOdjwseOlR8ZuoF37Wco7wGz/GGA3osk+AAsGUr8/5TB6tLQzuRx2Ye0djQXZixM7yCKjj3XVniujOAYuiPlFw=="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-06T09:40:47.033Z"
+        "updatedAt": "2026-12-06T09:40:52.034Z"
       },
       {
         "id": "admin-key",
@@ -8573,6 +8539,10 @@
     },
     "prv:123456": {
       "at": "2026-12-06T09:40:47.160Z",
+      "by": "Yönetici"
+    },
+    "prv:12356": {
+      "at": "2026-12-06T09:40:52.144Z",
       "by": "Yönetici"
     }
   }
