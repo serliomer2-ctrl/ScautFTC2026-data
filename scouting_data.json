@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T07:30:33.464Z",
+  "updatedAt": "2026-12-06T07:30:47.967Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2079,6 +2079,27 @@
         "by": "Yönetici",
         "at": "2026-12-06T07:15:11.542Z",
         "updatedAt": "2026-12-06T07:15:11.542Z"
+      },
+      {
+        "id": "user-0826417cab464fa0475f62af",
+        "kind": "user",
+        "adSoyad": "Ediz Karaman",
+        "login": "edizk2014@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "3HBFg12Jq1XKz8ZiLgoISA=="
+        },
+        "verifier": {
+          "iv": "VaDBcOMgyfDGXwdP",
+          "ct": "8H0AsqTwYr+EGeSaz2M1b99Ds72tRxguw0U40F45Xn5o"
+        },
+        "enc": {
+          "iv": "JxwMQbfntNXGzweF",
+          "ct": "QDikWYfs+jGLw+P/pPVRTWQrDGxGG+uGw+i3LhRUmQcn0B8hDixWlP4ZI2/XTQwkZNsCh4WMvhs5a+PO3OgomUaWK1N6Y8idp9snxH4hZO4uJ/0nxhqeSvey5liLyOFP4Ti59KPEBJtQX4odAYWE5N+4EhWIcjg9RGeDcynXGB62MtzJI5lrhaitdSz8KQ=="
+        },
+        "createdAt": "2026-12-06T07:30:46.426Z",
+        "updatedAt": "2026-12-06T07:30:46.426Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
