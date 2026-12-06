@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T07:04:05.626Z",
+  "updatedAt": "2026-12-06T07:04:07.987Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2022,6 +2022,27 @@
           "ct": "Kqe37w8URyAdeTRepDwdUeJdCR3vwaSZiqVEtBM3kKoW7nHrNbbP8rZjl0nHQJf9Q4XsUDYXwfBJupK7Lr8nKrE3+FMONBvukl/MP9YJtDW+yo5RxVBy2cnr8KHxgb9EifQNRRXFXwjLapJuXYE7i45mwJ+Sq2ysYxzkJstbHb+9+PvX8FhQlXBcGxG/CYINDEs7uINy6P58cbBpIhAhXJZxmWLwdcPhQFjPdKVt0Zu9DELqq27admgwj5NnBjQrZfQLB7VsoRyO9TvahKmZyv5GCYoHxSaqPr2tjRFgQD0FoJn8Xby1BRQ="
         },
         "updatedAt": "2026-12-06T07:02:04.433Z"
+      },
+      {
+        "id": "user-7a365e4336ff922e6e7a8376",
+        "kind": "user",
+        "adSoyad": "Alperen Akbay",
+        "login": "alperenakbay23@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "oUvVmuood4ZfmiZvm/B6mw=="
+        },
+        "verifier": {
+          "iv": "PiHNGOQSCNS3M6oz",
+          "ct": "GdBUYNCh9hqZzI7UhsRVoA3EVnFWHwDIGerb+VZWSYlD"
+        },
+        "enc": {
+          "iv": "FM9/s0KG/VUKmsYe",
+          "ct": "NgsuWSGhDA6xbUPr2ehdFjH+M52qDyNadr3Lnuo4raJuMDbm4a3s/eLMQCU9+WsR1XC76oal/1xPws4hef4kAgEUw71OE/Ne3VrS+U1kiwaHojziR3Ex7SQndpmaq3gqIuy9nOb54zYNSAM6QrxoQC2ffmI41nb3E0hhXHgB346/oz8kfO7JfDpg5tN2Zri/itkLGQ=="
+        },
+        "createdAt": "2026-12-06T07:04:06.081Z",
+        "updatedAt": "2026-12-06T07:04:06.081Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
