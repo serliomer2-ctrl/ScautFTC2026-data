@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T03:23:13.460Z",
+  "updatedAt": "2026-12-06T04:29:30.499Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1901,6 +1901,27 @@
           "ct": "iOahGslw1zV8VJcwt7iKpxOxIUq2YhsVm/rYlzH+6ujVDQkEuakdojE5z9L4lDGqMGj8UPMw/gpYEyByIJE3cO+aqhA0KUYhgUuXNQFE1pAVpVbomzAzBU0I2kpx+WHWZyQ/ZXeNkh4EZU7SfoysYYHUhFyfCTzGpuJawsEemPdNKu1N9E9JlfRRxVkar8SmhRrvHI/TYeLjORmgDUTpv7ah8ZeU7pLGDl403rJVdLsGF5yO4ESJvIlPChECCkEeQy8k+7wLujd7YGp1y1inZf9ZqTFsz7mdTHFDjk4G5ft4OQ0fPJfZ"
         },
         "updatedAt": "2026-12-06T03:23:12.463Z"
+      },
+      {
+        "id": "user-1c58ce78381440ccdd9346b8",
+        "kind": "user",
+        "adSoyad": "Yiğit Kağan Sağlam",
+        "login": "banuyigitsaglam@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "n67OH67xH3zg/bUWuuYR7w=="
+        },
+        "verifier": {
+          "iv": "cf7Mg7ANIMJ7zURo",
+          "ct": "PWw8As5f4PI46HcDof+qnUlkKu6MZUwTPMcMFNRU10n6"
+        },
+        "enc": {
+          "iv": "1DvWyh12+MDERS4g",
+          "ct": "yHN8h2OtlMqr+2kd+9QHPZWsN2BGIPgZ8TLO+JtNUQUBa5ivZSM3wu9X0/y6lXMr7TU2Zd2WqCVcOoyTfJofD8bZJngf5iYh67wQWPjihq/RC0UD0PF9dt7YC23Oyf4+rGt5S0p0km5ABmWNOWPjPO9qLaOMqfpxArAbadcbSf2kq7mTzs0uqLXjeaN/MYJrjKe2Is2BBD6TAFX+SA=="
+        },
+        "createdAt": "2026-12-06T04:29:30.154Z",
+        "updatedAt": "2026-12-06T04:29:30.154Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
