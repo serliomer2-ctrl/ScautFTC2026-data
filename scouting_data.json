@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T09:40:16.946Z",
+  "updatedAt": "2026-12-06T09:40:23.136Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1188,11 +1188,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "lwoagLkG8rum7Y2b",
-          "ct": "dR3Zdx0UwTmv9h4Cka8bVukK4hsKDcbFZcTEV7Ag560a3lZUrMtV58G1ru8rFG0S+tNvP/e1ry80w8nZ2H7VqPhJlZOcI+gyRuMbAeU6oWSOTEEKV7XQIkaqAEHBsnzuQhtbnofyqiONM/zITPhXjJil4u2ZrI0VS4zGP9mwEmZXH1QHw5e/wlhGI5LO+1vkFJPIww9IEXrxfQ7VM/MfoyvdtSq8Bff2tfcRwuaqYrukjBaww10uKZMdJORM1B61o1GymNVzdabeWc5dmETHpyoDxmQmjppIADUQWKhjdivF2mvsdNQat2XY4eqqEj0eDiIXALIpSn6eCQu8hEZ0wetJKHaKYNr8FUDtd2DGNwoJfeaf4ydJ0Z2q9ykbJOjiphwsFMVifo8XPa6k4S0XvJQB6GVUmIrQdFcZaUZ1wMvsBof8s6700HvfaEBZoa44zmax9jfio/9mkN3F7hivxP8EnVlGqr2zrjzRcU9vvLUxD9MMh/K+fX4i4DZQAmBXRzP2s80NuTXIwiQEtIX+g23YY696uDfMCqCJZc28PdvBSOzzl3WtXN0qcvEfA/kVY5bgC0VkixP75foSwzmcHi9uXZ3HmNWITyUOWaYHtUgm7311hVNCGIZ3lDurz4re9WuERaL/PXTmAPsXaS2MapBKhSV6/1CVODi9eS4IwP9VLHVX0vWNZ5UV6gEuUf/8Hm9R6ahXbuaGVE5g5WW6k0mIRz+0yAeyhrVsdH+loEdHR9uyMGHPvoRjc5ZuVCiKbBwcKUpHqvAKYjsZNztwj73kQ81h++QT9YNoTkgN/yiFYYhJZVGldndf1WqNYucSxuQtj1gC8IqAbHIs4KUa19ELb4pJRvrPR+y2BB3wUoafMe/UA0o8iabmBr/ujrGQjQDY4W9Z6lyCvZ2sn3N0Xb/Mv2f2aGb+GTUToCnZmYJqUrJyRxN8eybXFeYvqKheKQ+KoKoJoFqrCUG6YXLjMzGW+LQMhUx/HOmPJxcanWaxzQFvC6yM4axqMb7D7h9d+NvWDWGrAxUZVDsidtJzrR/or+ALKwp4CXzHWsaxxtz76fSDor6Xt8O7FoUgRLsUD4XxxoqnYkRDQ2Ep/VqByn2YZaJze8Skl1tSLwC1Nza8Fgp6EBIGl9EYn1UZijo45sbPffJLKg241/GZpf9x3ijHoaCXMuHBZpPSuk71N67N6X64hGaoCszeZ5V72sxrdnq1b1WujBH73gMfiyHouidTPgE6iv3YaAeciO8AfbEGQYtxJwD2livG5aX+hOt/dAH857U9GGCRCoW3o3FR62n/aSvRhQk02VdNwgilSieM+5SXwO8l3SaCr5zIKIk34TV4YxQtDa7oKY2YD6JhpeLB0MdrUWk6t4DqiW1XNRHP7lGMc2529eIxu9DPIgWu+vPb7+OgWK5TwObM1p1U5+ES1aCOk6t7pVOaIWNM9yuByYNA+RkjsHmYNQOddg=="
+          "iv": "fA6mGDJY55pJXMKd",
+          "ct": "b16SxHtwgmGwAsPpRmLdQ+xoDNiuaaa0c286SkC8DlN2F9D4iVvdar3yDiAchyciDk/VFwKGBiw4mvOQVhX0HyIme78qcLljb42PU0H1jmh9uQbzQUpKarfhlI5iyWpY6XY6gFsuCRw4AtFESVAzwjmRSj2FrmzmXXqYCdLam1BOyPyPMnOLR5eRBXiQgtSDtHUehi2oof9G2ITZMb1UVtJds/vbZsPqN7Z/NZ82Unva+so4RcWW2ZL67Z3Xd+qEruWP/to7dfGVhqkKf71r6IExsjCwiXVOg8PbdJ7zKAOxennjYPnoHVw7ftLe3KplVAoDMkV3PD/+hZ0oPlmOztGYPYk5GoiAvQMlNMMu34I2hyEEOZFE12Ood+jBfHKxu320CgqWV1Gfre9whFvaxQkpNQ6y7m4T5oVMxEJuuM5JQe1efc1IwwgPATRca17e3dy/vApINmeUvVhKXQ0sQR4yp+cD7SUJ8IRsOanN8WwlOlLUMXJLrcAKfbl+0GsBNX3iffqKrYR2SlkPf2IsmNp464/knu62tA1MZ2CWb0dpiHNfNYaMtIHN+kp7+Z87+P+2Gijl6Cc4X+BH8+1/DxSy51MNBz3CclnPYZ/rJbH8F1iYpBUdqNwL0zq3q3iGQYVZEjtsQXOrXigbiY44LKXThsPu3TzPqsq4nj23rVJQAJDhFvar7GuUG6wWRIEzb9ybh4w0tOkRp95q9HVNZB/cXYY+54LxpsthGog78q6XAzD+WXfXVu2Y+yLkTf1w9MjWPFdb6KNfz86HWFwlgZEvKgglylwhave8Hmgk3i3F4I7w86RMsMjF9NYCMP9JVf8WIzxBH3xCGP9HCyxhCydnU9z0WFk5lbElQWZqyQR2bHKpHmdVR6AhgzCzXJ/bQDwrSG0CFUF3QlHOzS4dnHdI+qTqhJJ9v9Q2uAzL4Lha5WOXJpoHO9Dvl2tgGqFdT5CGariNCoR6b8p42V6OGzdUj3s5PcY1qb21S3+iI5J5nFsKr4yZ/Wu8ApTQ6VCSRAbAZ8lPJ1uavofxbK3UYpb6Uh4g1FVl7EITkc4l2x2XLgzVhj9wpw/ysceL/eZz9pFA4qlEfCt6Sf8lxn7SH/4CM+BlIiZ8t/ThbCTTbfqLWSbZ/QH5oO7g7WdE7fAfLIn6aVwTqupgfRWuVMLKAk0k9mq+PyWnFZ2fge/wrcIf5dL/BdMR6ShfUXVXRLbBtAyh7KnBd0jtbffz6b/sC7LGpgnVb7huULvgXQGwbqIF45gsgJIqzVOVVBUlFjD1S/NB6Eb17Qv52bp3dlivfFDaxS9laMKmImcypNlRqnMglycRWJvt4U71W2LbjiXZMdVsxVHhr9qCM8h+fBuhx9HwWdrtQUKGL/yIGFLO5FdNiTw0RNkFRUdUUu68veahN3eRngorpqDl9k7w0lg89gF2KqFB+BtNGU6pGeQwxcNTxaAg2wYNMTpOO6kXRw=="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-06T09:40:15.679Z"
+        "updatedAt": "2026-12-06T09:40:21.847Z"
       },
       {
         "id": "admin-key",
@@ -8655,7 +8655,7 @@
       "by": "elle (yönetici isteği)"
     },
     "prv:team-b7f68560adf0d3ae": {
-      "at": "2026-12-06T09:40:15.705Z",
+      "at": "2026-12-06T09:40:21.977Z",
       "by": "Yönetici"
     }
   }
