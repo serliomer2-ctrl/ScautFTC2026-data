@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T09:39:54.365Z",
+  "updatedAt": "2026-12-06T09:40:16.946Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -103,22 +103,6 @@
       "type": "public",
       "createdAt": "2026-12-02T16:42:12.511Z",
       "createdBy": "Mentör 1"
-    },
-    "prv:team-b7f68560adf0d3ae": {
-      "id": "prv:team-b7f68560adf0d3ae",
-      "name": "#999 Jjjj",
-      "type": "private",
-      "createdAt": "2026-12-02T16:45:41.827Z",
-      "createdBy": "Keke",
-      "kdf": {
-        "alg": "PBKDF2-SHA256",
-        "iterations": 210000,
-        "salt": "0q6ClnXmk9txrnBmDl5Fhw=="
-      },
-      "verifier": {
-        "iv": "1B4pIOgnLqSowVg0",
-        "ct": "IyltyItF1zAzswFWTlECVBk72WL5nhUGagKBckFAKjg+"
-      }
     },
     "prv:team-47e10eb63dd05bfb": {
       "id": "prv:team-47e10eb63dd05bfb",
@@ -1204,11 +1188,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "ZhvXwq540Dlpl3ZB",
-          "ct": "THoQtQPR8JjlfFLG2CnbfxilFfvA3F/9+ePmZ3Iv5LCU1dBnval7slafLLRsck8/mS60FLKm9XsoiFfG9LKu49Ua5jECYGoIcngNn5EjU3j06U38D+zDL1E34FazLQ/SqYiZ5urbGM5hvacGbak8CPWdByEv504vgTzilWzPokWmtZtPVtgVuYi5/wdgPRIE5HTHSFqumIq4aguo3JAO6V9xJ8dKXRTqrWib8h+nzeSd9lyagrot8c9LcdRLj5UOHQizFT0FA0CXMm1scBy8o1WYrbGRagLmJ0GM3sK3DAbKyY8Lz31K/Ao7OsIGjBc/QoFL23ewPSwYtQyHnUWjWz8nMHcXBaXeUlKsMDuYMqg1jUF9a/ObXaTrtvipjRvC1NJv68jCHRFOkTj0Z1DQspcZSkrTiT7wocPDeyjXKnSVf15lDdvUXZdHNxa6fk9eYiyCBFQuZtujz4jEcPb4UeGlIo8I1BANc84fvLqhMQ3QwSado21OZ7nSSrQCKzxU6VuvkJyf2NJq861hEyPdLTWk86VJ3hxDi7CnDZm6igBbnUHy9VZKSo7kxTcSiySPSVQI8T/Wt+v9aRsnlNi3GHHan5bo+hhiS3VkBg+AdpZoNZN8mhn3120AG3xvLBGrJFN93EZ6nBB2MHWO5xgwAhjBfoOJOgWrFcLo+jabHOcDe0+Kufeg0Evrx8hgU0HyETPUlyneGzNIixdPUUAcet0UjAs5s0yrB8Xd0ZbrUH49k/2Ca2YvhWVQLNxrFNxMbsmgPwj9b+tC0iM8cYO+hbaCt269EiRACPKYB9tsgMLW5TCfCBrVuERLFTQasIUkZq49hwGfsyn17l/+EqsG193ALWBbsp8dl5biRs4TrIsYWQnqFqTVxAbqlZMgKB9M+SBss/EZ1BtPnwIOdA6cgXe2VTAhyE0ljGBGcwtIncqOWAr4q0vyMBoxQVQUBRwI0MQLtfu6ooshec/rpOp5iPw0l+V87clv5Zw8XkIhH3YNZmIAGn4IGO6YWlSWkdp5jxRUq1PdMhwjFRvbPVzOGcPX2ntvOwYkhA3wCz3nmGkhoW9ZD7lFBJdJBFX40IACDMTk7loIilb51/tJtXgdeBWmilkYwKqq+xkCu2uc38lKEBAESCwiASiZvN7wLmtfgolYngttqAc7DVEmSFWb2dhegZ5mzvoIaQdtKilQXac4Z8xQV6zvBaFKEsEpjTG6CkrWUqgJv+IuM24DUnUtnSNQPRzIK27bBAV2Mz/VtzitbAXTHhG/HP3anBL70DWaGhzX4K9U3GztsXxPGxHBQp+Aq9GEM7I5TZH3HfwqKIu4NdU0DucLJ+appSg1Rw+2IQ8Xu6YuAcEi1IAzOUZXi+yN2U2OWDYM14+9Ds4ZRnhRHxgt33/fNR/qcx9fO2VvQ5U26BdNRt3HacAIMqaGYvdC2rtQDAQ3DP6xyHJONbiDgi+Y3MOTamtws14Wmg=="
+          "iv": "lwoagLkG8rum7Y2b",
+          "ct": "dR3Zdx0UwTmv9h4Cka8bVukK4hsKDcbFZcTEV7Ag560a3lZUrMtV58G1ru8rFG0S+tNvP/e1ry80w8nZ2H7VqPhJlZOcI+gyRuMbAeU6oWSOTEEKV7XQIkaqAEHBsnzuQhtbnofyqiONM/zITPhXjJil4u2ZrI0VS4zGP9mwEmZXH1QHw5e/wlhGI5LO+1vkFJPIww9IEXrxfQ7VM/MfoyvdtSq8Bff2tfcRwuaqYrukjBaww10uKZMdJORM1B61o1GymNVzdabeWc5dmETHpyoDxmQmjppIADUQWKhjdivF2mvsdNQat2XY4eqqEj0eDiIXALIpSn6eCQu8hEZ0wetJKHaKYNr8FUDtd2DGNwoJfeaf4ydJ0Z2q9ykbJOjiphwsFMVifo8XPa6k4S0XvJQB6GVUmIrQdFcZaUZ1wMvsBof8s6700HvfaEBZoa44zmax9jfio/9mkN3F7hivxP8EnVlGqr2zrjzRcU9vvLUxD9MMh/K+fX4i4DZQAmBXRzP2s80NuTXIwiQEtIX+g23YY696uDfMCqCJZc28PdvBSOzzl3WtXN0qcvEfA/kVY5bgC0VkixP75foSwzmcHi9uXZ3HmNWITyUOWaYHtUgm7311hVNCGIZ3lDurz4re9WuERaL/PXTmAPsXaS2MapBKhSV6/1CVODi9eS4IwP9VLHVX0vWNZ5UV6gEuUf/8Hm9R6ahXbuaGVE5g5WW6k0mIRz+0yAeyhrVsdH+loEdHR9uyMGHPvoRjc5ZuVCiKbBwcKUpHqvAKYjsZNztwj73kQ81h++QT9YNoTkgN/yiFYYhJZVGldndf1WqNYucSxuQtj1gC8IqAbHIs4KUa19ELb4pJRvrPR+y2BB3wUoafMe/UA0o8iabmBr/ujrGQjQDY4W9Z6lyCvZ2sn3N0Xb/Mv2f2aGb+GTUToCnZmYJqUrJyRxN8eybXFeYvqKheKQ+KoKoJoFqrCUG6YXLjMzGW+LQMhUx/HOmPJxcanWaxzQFvC6yM4axqMb7D7h9d+NvWDWGrAxUZVDsidtJzrR/or+ALKwp4CXzHWsaxxtz76fSDor6Xt8O7FoUgRLsUD4XxxoqnYkRDQ2Ep/VqByn2YZaJze8Skl1tSLwC1Nza8Fgp6EBIGl9EYn1UZijo45sbPffJLKg241/GZpf9x3ijHoaCXMuHBZpPSuk71N67N6X64hGaoCszeZ5V72sxrdnq1b1WujBH73gMfiyHouidTPgE6iv3YaAeciO8AfbEGQYtxJwD2livG5aX+hOt/dAH857U9GGCRCoW3o3FR62n/aSvRhQk02VdNwgilSieM+5SXwO8l3SaCr5zIKIk34TV4YxQtDa7oKY2YD6JhpeLB0MdrUWk6t4DqiW1XNRHP7lGMc2529eIxu9DPIgWu+vPb7+OgWK5TwObM1p1U5+ES1aCOk6t7pVOaIWNM9yuByYNA+RkjsHmYNQOddg=="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-06T09:39:53.508Z"
+        "updatedAt": "2026-12-06T09:40:15.679Z"
       },
       {
         "id": "admin-key",
@@ -6354,24 +6338,6 @@
         "updatedAt": "2026-12-06T07:39:30.477Z"
       }
     ],
-    "prv:team-b7f68560adf0d3ae": [
-      {
-        "id": "member:user-2e37e1ca98ba6373f93b2245",
-        "updatedAt": "2026-12-02T16:45:41.827Z",
-        "enc": {
-          "iv": "lsw2OatqxsSb/UnE",
-          "ct": "rM2rLIqd0Gz4ZQVNoXf4WGc18A/vfx7MPaAAVJgdV6nIFqxatHdbsS6cGDrbp8Js3vny6MXHILCGNjcVwDCcjFc1UVfRznFPU+NLw98+E7iNXIJhHm8u+vtfR7PgN5Jjt0vgwv7QfkHJ6xhkrR0w0Nobr6fDcipCSoOz5y6Ky6NZSknllbFem0ge6UKUE/wjpnbdHlb3BL72YSOMzi1EYUVvVQrAdbGs8hLfS3VxdLX4L8gmAUcgMjkD443sSElzQgw+ExXIh2QvIFcurEsf81AyUs3KheOio+ox+e8G0jgN7Mha"
-        }
-      },
-      {
-        "id": "pit:4c9bd298af40875e",
-        "updatedAt": "2026-12-02T19:36:09.574Z",
-        "enc": {
-          "iv": "MpV7HKDOdIqzJhUr",
-          "ct": "Z/4Pw6IBDacNrxSQP6ydCoPKEUqB9ygD3yeoLGTsNdn6ESWi+3jlcxYqjBY3HQ4u5QI6jWdtau0yLABeGndEMKclF6QVh8R3jYfsG/Eo7z7FBq+krFNAzxJQl/696IOLm+pA/z7xoH0WXdVR8B8tEppiHDitzCOCmTHj39vPvkXUdSW5iFgNa/2nmQj9SSfnncrqtqGa8/tKDBjN9hiMj639OZPZ1XIHMx9xfK7pJqtMnSW5WynivN+7YZkNFQuZaGPC20ml/7MpLKJER2sYgZ/51G5GB+K35msGL0ZAvz4T7c61DnhXZv7FBOs2k5ANsun77LZgUQCsT21U6BcuhWxpGorf/1LCnMDXuEJ0qMJsnfMlih+Vo/eo8mqA8hdXt/kwc3p+cBkIEMp2PvJh78EOAwFas2qdLrx/tmEAqoc6qXtrWRkM0Vk9vvR+2WWiLVLJhNGnhGYcKwxwpCedEr2NB9JGIFJDmhBltOkNFtxfl9ZpSxLz/yXzv0vjRt7Cyxa0QeqHuqRIWuddXQ07xznAkpsnJWVN+6+iuEquyQunYpQrBxe4VSVc64zJXLyo4V1q/skVzu9ev8TILeMrMPipaxNuVy9ZJOzXp3mZ4Q9mapyQ4SB5yZY0jWzS1VkQIqGcPNMDbhfkcl8ewAgc/zRasfiJgWw4BKQiwAx+tOgq4EIMxoJZ3Izqo3POCu1123Z/"
-        }
-      }
-    ],
     "prv:team-47e10eb63dd05bfb": [
       {
         "id": "member:user-6f0deeaddf82d741de18e280",
@@ -8687,6 +8653,10 @@
     "pub:istanbul-rwginoql": {
       "at": "2026-11-28T12:34:43.000Z",
       "by": "elle (yönetici isteği)"
+    },
+    "prv:team-b7f68560adf0d3ae": {
+      "at": "2026-12-06T09:40:15.705Z",
+      "by": "Yönetici"
     }
   }
 }
