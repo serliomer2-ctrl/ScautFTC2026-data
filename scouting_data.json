@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T08:42:48.789Z",
+  "updatedAt": "2026-12-06T08:49:05.817Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -2111,6 +2111,27 @@
           "ct": "GC5Lk6SRUR4Wo8lIrQRoPUoGuJYJ9yxhiunBvq1ODzL/W630xgCAYpHSqGT5GyAAg8xIgDpfF1QD2fv6OzH2CaNnCdyEO7nmcuCbAEvluk5ye21O6VqFME3Ldo1yyz5L+SF2qau1MBQqZvaryuktEdglimgEOO7r53hpx+0vaSXOTnBMG5X9HlwHMvBdb78/0y6DXHFq1y8tbNEyrRJgyWQNH97NwnqIXQt9Wa0o05iChafCbj+oep/H2PuPApFYlMmKx4PVcypaRCzK+5ytqHa+IsBN53Y736rafL8="
         },
         "updatedAt": "2026-12-06T07:32:24.877Z"
+      },
+      {
+        "id": "user-2f5f1d352f5b282ffd08cab6",
+        "kind": "user",
+        "adSoyad": "sarp selim",
+        "login": "sarpselim123@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "wz1YEhX3Drwblp2Dmqlk1w=="
+        },
+        "verifier": {
+          "iv": "2W25gNQLHpHYEm0q",
+          "ct": "aPS16jLyC6Tlry6mw/lcy9NMLG42GIWUL1C0WZeY455S"
+        },
+        "enc": {
+          "iv": "pj/qQUA65rO7wNLQ",
+          "ct": "MWC6tbDEo1EnQWaMqEJQh5upHGCMBz2rXlddG9SeBSfAS50k+OaUtiTWObFwXTo5GBncLhsME/f6BhrdEM7H2U3n8Z5o7GXAbG3ZCGoXCUXk9NdQ+ufpe+A4pE9UnSz+Z9iJ8LWwOkVEx85IJVpmnDzFoVDtsBNVe4GOTQn+xmMZz/VGd+uU1SFiC4FszV4="
+        },
+        "createdAt": "2026-12-06T08:49:04.488Z",
+        "updatedAt": "2026-12-06T08:49:04.488Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
