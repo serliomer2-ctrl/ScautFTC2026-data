@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T05:58:18.526Z",
+  "updatedAt": "2026-12-06T06:21:34.676Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -447,6 +447,8 @@
       {
         "id": "user-7d521e26632fa31534c2f7f3",
         "kind": "user",
+        "adSoyad": "Aras Savranoğlu",
+        "login": "aras.svrnoglu@gmail.com",
         "kdf": {
           "alg": "PBKDF2-SHA256",
           "iterations": 210000,
@@ -457,11 +459,11 @@
           "ct": "GJKWX97t6swRWEpaAHFCiDNkp2/8Wcqh0ERuQuStndrv"
         },
         "enc": {
-          "iv": "l+0CSRkXQjMJiSIX",
-          "ct": "K23uCNGDnS4gwddxRN/ay1dlEueDobUkeJKYWyfdjz9Tv2sAntcr7jSkqrPe57Regw3EhalUAvTBS2fddGf1JkYdUlnIQ4v8AVhiL9rGZ99d74UAU0GVEwJAnTvtu2XfJ+6rwMD19sNgqyDuV0uIY+zfXEQwU1vc2cX9oYQINGgZgbM="
+          "iv": "plAThVCQz8gLYwWE",
+          "ct": "NsOglvT95sMrQHpo7k6pmgI4NlQf5craiPfEfnmlxVQ5O0H9CUUVHPvBWdQdFIP8iNOLxzchAFRIbfky+j6U4gbvyK10V+2RNPx3i9OO6K5KbFFd1sG3CUTl0P1cxFpb3okADUmvtaCvroyBGBBQoFZdLYRvX4LXfng3/yhUe89ogZJWB9CUw00t0epJR85IL+cYw5+O9+feClomyen6V9p8Odv/BqpQCzhKhbAhjAP7T3Hzx17tjyJQp0q8m2I/LGi/qzXMJSZeuJnLE7I0ijpUNNZp8VHek2c32igQNInY00DXZMyYaC/VwTzwNfGoc07GcIKtRpeo/HnilalwgL1XJ1mY/lyapM9JXWQ1K7DXvmevMs7TDGf1f/uxP3io/hEF3gC9cTJUvFoqxiV5rSDxEfceQ7wY2JAqSl3/4iYOdikIeg0eUO2H64Pa/YFA8P3yWIjiU+RscSwnWkOs"
         },
         "createdAt": "2026-12-04T14:13:48.857Z",
-        "updatedAt": "2026-12-04T14:13:48.857Z"
+        "updatedAt": "2026-12-06T06:21:34.615Z"
       },
       {
         "id": "user-5ad122794805304c2dfa6190",
@@ -6625,6 +6627,14 @@
         "enc": {
           "iv": "McS9FX3j1A/PTDY5",
           "ct": "OCw/f7siUr2ZYRvYP0nVp2oyPVx2Wjb+Zdujt8uL8z/LtwOR+JI7yMc6UF99d5zOhX1GUo7OuqOKhzXbUPiLMC+jw+ryaE1p0e609LWLt5UpDbBnypY8UWFPbvKrUF9r4mRSImyuyCBLPwJ5lSbJQpgvlR10OPnaUv8cLo5TQYV0G27R48116bo9xEV8+LwgQTKsBcC4gMA="
+        }
+      },
+      {
+        "id": "member:user-7d521e26632fa31534c2f7f3",
+        "updatedAt": "2026-12-06T06:21:34.607Z",
+        "enc": {
+          "iv": "dRvKggZj3Uui7WB/",
+          "ct": "Soltl7dgNyWSL3BRkif90BUkHOt0qv4NEfSBnvl1rNXtoEjZ9LDuXpgbBj/EYjX+kkodtfYhpKnGCaf3TAHqvWVs8Dnb9rRa+IlSbhBsJEzlfIme9N2r9Wi7TYLDNZ0ePntX+o+RVW7NW814taYQlHKQ07ZXQg4v75AWrf+csmAWdNkiuvGQepKcOULC88iQ9VH6CJZamkufnYJt8NJkY+6n3qwU6o1to0dwJTc0ujygV/GjcCKPRUMxxsYya7Ee8+z7ILP3CfqJ4X63HunMHjp+uwPD4Wj0xv42snCHzE9cQs6frIgqHuO9CBC9y5nF"
         }
       }
     ],
