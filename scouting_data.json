@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T00:49:59.950Z",
+  "updatedAt": "2026-12-06T03:23:09.980Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1869,6 +1869,27 @@
           "ct": "jBHru7HUlhmVpLe2zQvAMgYl0etWoOvjoeASpqBhEbR4zjS1sTWHptpqdhv62+zM9rjTJYIdP69pDsS8QhzNMv62c/6foMkvjRY5QsJF0dIQrScJYXy6TQa47pcDOMLkSy270F4iTZzPjxkSbBERSn8l+6JlQDCDUzMS6ZWI5oKQ/MjD6rIXG3jisL5fzQvDNUJYdZ8oEay0ZtTQO5fygQIbyXF+Eue1U5TXzJqymBmDF3QR9K26yJB6JopOi8xEjRp4HHysddPjCcW5IuvJn4tSbxs="
         },
         "updatedAt": "2026-12-06T00:49:59.428Z"
+      },
+      {
+        "id": "user-f9b5d709cd9fd27f6685e3e4",
+        "kind": "user",
+        "adSoyad": "Mehmet Buğrahan Kukul",
+        "login": "bugrakazu@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "0JR4BHEBhtjiBa8nrXI2ow=="
+        },
+        "verifier": {
+          "iv": "9ngSj5qBfOCbWcWp",
+          "ct": "afe08nHPNAddJ8ogr8X1Qr6t9lg105jLLtPVFX+Hj5L4"
+        },
+        "enc": {
+          "iv": "YFO9kUZi+HH8bW7c",
+          "ct": "juUPlWYG6Ur1b38L9Y6pEhfx/scKsRKb3OthebwB2SQg3VNffunsA9YY6jYZmXdAoYe5L6izkz/QH/EGQqe1jGloQiD7tDUiFrBuejiMgEIMWl25eUGf+Nop7zNlFKGuLEpH3hnyy8IrCPgkiqsWkBuCwYW3F4Tzx7yhGt+zuAhRmKDVgYeWr4G8TRa8ugwJ40V+zBzLZ4I="
+        },
+        "createdAt": "2026-12-06T03:23:09.549Z",
+        "updatedAt": "2026-12-06T03:23:09.549Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
