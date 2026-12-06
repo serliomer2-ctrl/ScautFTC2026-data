@@ -1,24 +1,8 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T09:41:00.003Z",
+  "updatedAt": "2026-12-06T09:41:04.365Z",
   "rooms": {
-    "prv:qubit-robotics-ftc": {
-      "id": "prv:qubit-robotics-ftc",
-      "name": "Qubit Robotics FTC",
-      "type": "private",
-      "createdAt": "2026-11-21T11:45:28.224Z",
-      "createdBy": "Ömer Serli",
-      "kdf": {
-        "alg": "PBKDF2-SHA256",
-        "iterations": 210000,
-        "salt": "bhLZoJzaNhz91edH3BTAcg=="
-      },
-      "verifier": {
-        "iv": "a/b8XajQU1nnQUfS",
-        "ct": "vfxG5pvU/ofPMLcT++iUlnOhZiuwHPEoNW59IaxDhuSL"
-      }
-    },
     "pub:team-accounts": {
       "id": "pub:team-accounts",
       "name": "Takım Hesapları (sistem)",
@@ -170,7 +154,6 @@
     }
   },
   "records": {
-    "prv:qubit-robotics-ftc": [],
     "pub:team-accounts": [
       {
         "id": "acct:uye-1",
@@ -1063,11 +1046,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "NuAhgU07x39/ESFX",
-          "ct": "jOXUgWebC0avMOUJtc2PSGO5E8gkR1CnRvkpVMQXqfoS7/KpvWQbC+IRE6MR/GkK0dtYsag/M3VFRyss6uTwY9PKHH9M8uB/I9JRpkmEjOkS9bNP9XwN9kSIwI11GxL9wAEuXNZjnSay7fjPylf5B/x7UiUM9D4YDAP6G/Eglknqs/Ko3odflQtjTDjy5F4S8uQQqS1RiFyx0DQXmZa5iY+bCcQ3ulYAz46DyRLsdDRCsxbxFcsNNe2GhaCCMLKQretD+wVoLGS6spcZcp2kAbLJ2iFPlofCY0LKn81msGeOsu+A/O0N1UwYeMyORMCi4MbledkHw4CxPQIMmFDt4ZVpUTzGxDJf5Xh+ygBjA0s1DaQd6nvcj8V03yeDoscNNi3E+rfXKiFVuEB9L3kFDiqNYIws97nlZ33qlFYaQFTldTy6DCa1Rt0fZpQ8T8FkjcCKUUTlTYXx5jnCKOEe+vc0T471TWKS2KBiRdNqmOnl7T/ZRoC+i17xexotUZ/bH91W9NBS15rKMCjNwJhaz1WEis9QBtKOrzkBbapGzsDQiHUwPGFYw9G3T8lhO4C9AYja6W5mCdBSq/W4Xy/6ya4FBtuCx/wSV/rqb/+zHe4fOYXI239ovRP9aADbPN8QU2JMPc44Z0wnbvNl6x64nTcIE5Qli20MlTaw9J5CEgYD2kVVZSl+2drtvIYnmgY27rsvHb4fYlD3weWtHQC64N/aEYJ2mjbeSD6a82N9qJ5Rv/KdGaTsVsOZkYzodZulko8SZq/2iYHUVP82BjEMrPXsBKRpzXOxThbfd9b5d4ILMgwlJ0In9N4As8w0Kvipj/Mth52IDUbvc8uHLfveHt3LvSrfWFsHjZ0JIEbm9DbYau6spjg9L3cEw8GftVluCDkdI8gXoDt8mzfgQXbm/KCBUoCA2cHPiWUzLF2ccsity8/rKqLEGHmlp5ElXgL1zKF+hM8fyNeKHRB6UIY8BbNvylQflqVZWZjI+fhBe6HE6LAi2fSi/FwEPcD60GPdHGGijGUUgrCzx8LIb2G3qDD/hNNjj/6r2CcCETkQKuLyupiVZ10prVa+6ZMkMqeZUOUoO7lZuBcPGE8Y1KpcbjYtEhKxO1F/UIMVI5t7zisNMSk1gzuHywBjlKrGsrrNenBkQPSfqRhHubfrS6p6i0w1QjoIAf5Qtsm3rqk2WzbCIasNeA+Yu6vx8Bt/rYgMN4AumOQKJ0vrc5y6rZ0JmpkVAUpuEhCbmxDUMFozDKXi6kg8pKUANILfr4gID2t+ZPl+pC2VyNVe6MKtDRkEBwoCH2Dva9NzIuhARNzppF30HDfb5Dcyk0UWxVlnDfWfesoFFSRG3p99HwLYGHCFoH13SIM0b+hwShLA07uqLdMR+cA61dTMhcEFuR6sprC/OMTEp2CcRKEv89jYu1jY2GXGFAW0gt1dG6ALv1SQZQXL6G7JJ4yd1z1nJdnjoA=="
+          "iv": "btoxG5m9QlUPXonL",
+          "ct": "vOrH9JrscVk1rEADvpjN+XIN1TG9JBtIqtXO1d+RyxxJBgNbR7LE9ktxMKRhpIqVZSYpLvta/8dOy1UAmmNPgZkMMaQsOLjX2aoIeCAOxAJcUxXMX9iWwGaPh3Gk9ATsLmS1ZqsJJOPq4W1jqBPoc+b1SPaqNBjRRJjdz39eamGJffGpwraOsA4K1Vfk4Q7zOfMjGd9UktrObgcv/HDrdbMDAYFZW/Aj4NfJaGehF5h/eUdIfpr+BQ1dCW4sbkGlzT9SW+nwT5c0rvX5EbhIBTC8NniqmwfJs5Ao6krtvyw0B/AqytHwkq3TilOturpM5IbPkEcDInMhQjmZEst3Fc2C9Rj3dsh338yBhlDQrvKpn9WocF+HqAf1gc6SaDr3zwUtNEuPE3BRKdRozKQ0abJCjWicKl9CItDkapy2SYAcJzN3EGRIHOV7CxJntHXsAeU4dbnHzFBGi4+yPmuoaiMy7l2so0p5uEuz8oIzxE7pr8gqDgzNU8m//3tvz8ywrXybYbGDN2kLmZvYE00epvjL+iwhEr0Hxj3IQJpd7wMNEW4B2c5So3XvS1AOrRUp1TIaeiy4F5s9m1kueJiVSzDGJ7YnbikNfW/WFUg2wOdo573xn/l6tfHI7uGK66miD4zIXRn25Hhb6lxq2D8Viudf308P6VPWH4TcrFOP9afWbGT3lgmGFTeXcMI1FUjju+6qhiwo+oVFo3fXzp+GxoWA6p5sOc4BAYLUrDAlsHC90FvENPRnPbWJQaOKGCUNyWpa95Qji45WplJ1PYS+egxTa1CXWLFcNykT/weiX2fUzcUx3rSot6aSCu4t9LF1/+s23YIdFBFM1p++uNMd3mj9PI5UMP/EAAFuXJTmdre0nlYEUJjTXGpQ6z2AsfvgO2vGNK4PpOLlLaTt0WKV/CFupM5dzchlHTNJSLykCTtMZYe4RpOwn4eUpj6Y020E3hfmmM804MLwn5hulbXnoReEce1p7zSPVJcN1HTZH++Oxu8Ep4RT7GfFhjv2WMoImOcMz+GgpTXd5aS8nBXg38Qd/HelOr3IamQu+VZLukTZOaXLU5K+1ptx2UXob3ZJrnkLSextWOJMk1aFC3NYwoezHSbaJR+ZNTibcQevRkRZC5ZKyqSk5gf0Yr4psbDjLEDDnJCVEYtay5evRa2yPvjn8s2wRDGzD7rpVwIJJYDENZJrdSUi6xnREn7SyD08x1Xg3+QIKL0ahOa755ol/tp2DIdGs3ZxfEgIG78Qf3jwJlokLF2KNahRDiHCybesuSK5Ka0r91SsHezSi2WL2RhRnYXdlcwtOtDKpdKM+3uSESeIx6IaHa1NPUKS82IhufXYf8wba0Khnr00636bK8dXw9LlwOTHeqiIUAJjWvAjNnF+eFATflDA3Qi2RqyglJJAmNNC+ZKdpECafLWLjGAgTsJjocu4n4fS5cY21C8ZmVEo5cP8eMwNWAJr/A=="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-06T09:40:58.782Z"
+        "updatedAt": "2026-12-06T09:41:03.462Z"
       },
       {
         "id": "admin-key",
@@ -8543,6 +8526,10 @@
     },
     "prv:12356": {
       "at": "2026-12-06T09:40:58.893Z",
+      "by": "Yönetici"
+    },
+    "prv:qubit-robotics-ftc": {
+      "at": "2026-12-06T09:41:03.563Z",
       "by": "Yönetici"
     }
   }
