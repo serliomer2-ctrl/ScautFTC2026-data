@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T04:57:32.587Z",
+  "updatedAt": "2026-12-06T05:13:34.858Z",
   "rooms": {
     "prv:12345": {
       "id": "prv:12345",
@@ -1933,6 +1933,27 @@
           "ct": "1/VhmL5EgG59IdIuhr3Fn0XTQmjnYxN9cdP+ZivHINGTqYbiJvy4mOr6n1WSlGXt2VwbEhYo/Qjlu7MKw8sD7XwYjBBvMxwULmM1+iuDMAkVGSBuY+NwYHSiipOeHdMCuoKJ6yBm3Ovs6zs3pa9nhM/uvh1OyPRkHcjZKTjcLkicn9FHiuk7c2tqa7uQgpxLFbpCewjB0J16coQxPR5hFVdgDYSr0tX0PL8wn79WiGih5IeKB4+7hMh0TQph6PuJUWOTE0p7R6VdRcGvGeFsIuGJUeL8y81APgZuTUXo3V+fk5ScO/J2hfj6NsEzzrjgcfpX"
         },
         "updatedAt": "2026-12-06T04:29:33.528Z"
+      },
+      {
+        "id": "user-934cafe3707800e2ec8a4d81",
+        "kind": "user",
+        "adSoyad": "Emir Ali Osanmaz",
+        "login": "emiraliosanmaz13@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "BsoCthMiRR4iPiDxwG0GYQ=="
+        },
+        "verifier": {
+          "iv": "ng+oTo0ahEyqMZ8E",
+          "ct": "DyezxakYgLlGmTDQSi5QPV6lthG1TnWtekyLIXPiPpkc"
+        },
+        "enc": {
+          "iv": "fd5xmA/wU3z7jco2",
+          "ct": "JCPee68HhhH09asSTLUrowyVmBwf2AETAkfzOVdLOw/jnrKaWhy714WEBuWUVQzym9ADJMMbp5drdStZtw0LswcYrEA82ABZteRS654zbLDyyERhwyD+FSYwOyCXoVfgc4+H6VeSGo5SB9ZfWhkUrwMNZLVWrnqCP5BvWT9gqX7gK3/O5EPAglYeIspGenHYFmjV9TsA9crT"
+        },
+        "createdAt": "2026-12-06T05:13:33.116Z",
+        "updatedAt": "2026-12-06T05:13:33.116Z"
       }
     ],
     "prv:team-9edcfae99df4237b": [
