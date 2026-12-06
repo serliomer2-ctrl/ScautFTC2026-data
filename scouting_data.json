@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T09:41:10.182Z",
+  "updatedAt": "2026-12-06T09:41:18.307Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -16,22 +16,6 @@
       "type": "public",
       "createdAt": "2026-11-28T11:26:53.674Z",
       "createdBy": "sistem"
-    },
-    "prv:team-9edcfae99df4237b": {
-      "id": "prv:team-9edcfae99df4237b",
-      "name": "#123456 Dnm",
-      "type": "private",
-      "createdAt": "2026-11-28T11:27:29.712Z",
-      "createdBy": "DNm",
-      "kdf": {
-        "alg": "PBKDF2-SHA256",
-        "iterations": 210000,
-        "salt": "bP3NV31B11uoGQCs4IkKOw=="
-      },
-      "verifier": {
-        "iv": "GNNMrx7Wg1yB9q3/",
-        "ct": "+ajOP6+nzJFKTjdPjT0zzazFckJzaXthwSVbRU9ho3q8"
-      }
     },
     "pub:hesaplar-sistem": {
       "id": "pub:hesaplar-sistem",
@@ -1046,11 +1030,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "4HuG7HWqwrZ381Gr",
-          "ct": "ryHlnqXZz8va+1umBWWKbZn2XHoAfh7qHZsMGV0i3tKVddY/YwarlYCQRICRHYn+etPRZJ8tPtVfWK1i5hxFSLCc92X+7Mo685jj9qoHfYKcKy2zZ1Qj42EqHNrezE8fWf8ZtIj4a+iR8I1GBV8cS+hCoxW+R/W9ku/8wrz8Rhar8qwHiLn5eXNbjI0f6oTHkAF1aJiZOUVf8d1vDB6zap6w1/Kw0l8fTthC6y7ANWED9V4PWoAjfLIY9Wd/o7Vpa0c3RnYbdRiIgZdrN7nwUvoQOdAa54zvuaf/GpA6cIyAkbGtqQhE3jzHuR1czCoAmSrM6zUD1rHjnoL43O4dT9erESZe44Q2a/EYrfmxEnemIOedfIc6/kCEpwtu3Kq6L9FrI4ey8br/Jyfi4X1r8mrl45Z0O0X2VBFHGiGgGCr21OpKrRVBU68X8gD/BbVzxSqG4kQt2EguIUTo4+dYURqnCJsZxg4ZUUlF4Nrl7aA75yyuoVdOGrFdLGlW+HAnRB31jkVV+e0pXcCVMGuDLx3p3Z1yv553pu8XpnSxwf8Uwq3bcwKo/6cCW3AmKTmER3nUbII2O2DKOSn3eHJYWmVektY3yi/jarXaOwl/onGT2CyAMglrCAYDaz+ALx+AUDFh0Tu6WUqMmElIdI0INty8qnRUDKpeqT2DpUIMKo/hjzs8rDwUYrXdIzYSg2hdIzqnjGhDw11wn6/GDBeErVpnoE07eeYSz4WS7OnRm5TV1CInOza3rl+WSXuYA6EeRnN9tQXY9VQDnQsvm63Oo3xB8XO/Ij64u4B6hprVRmrX17ng6x25Sb6dFPP+no0jr7if5d/+crKsw6xLNaV49UTiZ1lGR2KEKMBmMOdDByb8yP94QNRgXxEP9t+HJpH+sqZcuaYddtaE8XzfCTnnF1tv7UxxoOId4LgjsejT1FwhhnWm71MkXnRDx9ajv/2Y2aQfuqKAlz57oGn5Rx+PUXcLipmYx2KS5yo7qfDcEnux27aOT0cUSiKDDNRurLuP7rWLlh4kT9HYfgISigioSJoQfkgmQULWfYNf+hnvCouBZ6HcoGbdyq70ji4u+KOZ9ZvcH14Fy5WYADLMwHZB+q84v2CD5AQa1CO0XIkTaHMRanbArs/Q5c2rXUqyftE3eRxupc25N6cLbtle3sTZsYla2o9zYYVZQFNCbAwIOZcQ1qd895Iru1GtYNveuvPo8/50Uj+qCQJYzG3ox7e9lLWVJsuv0uUzlrpsZWuyOIM902TQZ18rGqQOMZG7+9Uu4FweekFu3aQKovIIe69NjOfiuDWyb5tXc74n1iRGhpPtHLk9Jg4n6er2EQ1wgOmGD1X9ljpos6hEbtbX7WHQ6Yy/ax3xdpK+O6sEkkjvgFR/aM0OVL8GibvSK63nrtD7egb5nsDqqnOpuhRWu3rUckYGhkZplE4p5LjktiW2TJEhYYxDFX95ALqQyQMz/Q=="
+          "iv": "I1zjzweKFgLuUokA",
+          "ct": "nOg88SRL6z8lNpB1VOnemotZLBpMktXA2TRn75dERlUay7DUBhOJwJmMQMTNA+5fxgUsxQutP/QAIx+sanpSwhqL+h1N8u+7WhRcgc41/pGp8QPVNHDKg0w/vKK5ndh6CsSb5l7Nl61TAlQ1BoyeMifCxmXkMAOJooDQPFvHf7UNXNt6MvmBqElJYDDMW/dVsg/KQ2Tie8rRjED6NSPynPU+67Ds2r5KFY0RX5yv0XGseR1NwNG8QhKqv4U3b3Whjz/hyzgU5yyZNnLr4ZuStfeOu+/ckizHUq30jGcGMfs/hE9ou43ktlXn2g/MQQf0wJbSuk7DEwzIH0Mqova0XGfmEDuEnplW5sn/2SsVE9Gh+12NWZajmIget1xITTKWuFjzEJlCgVQwmKuB+bsyoDEaAKJXdThSGRgaVv2dwHk7QSi+4wLLlFN9kshqXUSl421KT3NIGdQaf2VQzWq2YVpZZmozjApONPccVJF+4rtq1u05g8SB5MxoEgIpR2L+Xc2DfdMWmrroic5ymCZI7ROKtxC0tAyGY+gRLRKfPku0G7LcCZlt0Ss5lG/eWH3gwu2/zytAK9etJ80FCzJNUl7QH2HaPEgHZLtXlWIdi8qN8dCnrHfrctvFUqiMwoA48milcpUQ5KQhHdcKy0qKUDsmk1hbGBIM83p9pBmAKwJaUCK5QESLQSqgjuavJRqPS1KI7yFq8T1INBdz2k7N4gEmByRcrkHwLTxbMp0MKzbZW6Sd0LZ0SwQt4acRaScC4j5IhgXpJzeAc0w35u5OzvLnAxLmP0w/FshmOAnLHC8wkmQHyCFxQzza1bRJauILQu1MM11OiuCdOs5oTHnMYkTr6HDqiYnMuWxjLLoUOw3m4kKPJ+qul0cV7Q62SahfQU2EnpXAg8rf60JjgYSRQ8maha4m3prkTX+BNArbud4h4OOiOFvz4koBkFvlGySoPKB+WXsV4U2cez2YQNPw8yFj4LEdjXltjeHf5wgzjQl9Ni/GIFSk7iPsIa42uoyZGjqxjmMZdL1IvAqdKDMPKyzfNbz0WJc5XoB9I6KnszydO/QBPM3Rt1IGs6NbNYyVZZotifx2PfBkxLu+LP/c0T6j7RHmqr+vztTrael2yvCIly8iGzED9rThWZtPRgCVS+p4lm8qSdQEyhy4WOPngqzFKOmWwN8pMAfPM5SnsJ9yTsqZStORiK0bRLSmJmEVnozm2idNhMsLYIE0d943gcKakQ0vDcmrLbiZbbOC99/5mhJzgsCBxG8o+GotjmvVXRWXt4/KMu9L8hCkSRv3ggXC8d+yBx2Shxs9hNzW4g4GlIqngKRZSHI5FQttW6rVMB1ww9wRv5wxkr+fQfSJRaQpN8Fl5AnD5vjNbtYiVeh9oT6gWZrE/sHMLxzIFANEy1rAc6NONxX/lUhSnaVMGsqtd7RB2d1hlaD5u6kfnTa9Q4k+OQJxX1QIADD9QA=="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-06T09:41:09.268Z"
+        "updatedAt": "2026-12-06T09:41:17.116Z"
       },
       {
         "id": "admin-key",
@@ -2010,32 +1994,6 @@
         "by": "Yönetici",
         "at": "2026-12-06T09:15:29.712Z",
         "updatedAt": "2026-12-06T09:15:29.712Z"
-      }
-    ],
-    "prv:team-9edcfae99df4237b": [
-      {
-        "id": "member:user-52c9ef84a33e683c654f6b84",
-        "updatedAt": "2026-11-28T11:27:29.712Z",
-        "enc": {
-          "iv": "JXdY+wx9cAs0X15U",
-          "ct": "YSjgacZx5iUekKoTajoN9IvEO+0Na1uU6+odLpTIdFK5eo4yXT/DK2/oOftFUENrbiaPbp9TmcLRi6Zc88jREcEaWqkYKNnuse1fM4LzJwFREkrgLwH9vgqB5Ucf72LXO+a+A3X68pWv37lwEpDo+4GnCPqv7z3Q/tNiIBQ1vvgvAOxGVMuJRbMn62ROy5MLVH89uLW7lxEaB0pTbAG/1fdGco2/BAHfV8L7io+Mqwq21SvLDueyBogxVkYF2JXyy3Xiq2dDV4wFlAEAzO1aVi9jGUyrBbFKIXNXXoctCBhW0YU="
-        }
-      },
-      {
-        "id": "member:user-7d6e82ce01d6e51a1ac63b19",
-        "updatedAt": "2026-11-28T11:27:52.103Z",
-        "enc": {
-          "iv": "1NAbanRIGe/FoskS",
-          "ct": "HdJ9CLvnIFp6BzqvuuX5jy9dQcNIZc+OeWPxuDbQAaZbWoFen2PkMfK+v8SVo19eDCE6t+WGmaQeaDeNfp+0kymIdN0CETMA8msRxMTBVNZpE1CfFCun5xwoYHhI5ZcFGhzKu/n0NXudHN+pIy1JMXquebbFlEgBpX3np5I0OTPrx8yz372Up3dbh1lGS0cvRXjas6zbnWSjVGAPB9LbU1WwW60VDMDpvqYLvoflkClzR3sin4yLBT+Mx7t6j69ga0M54sjJSonFu1pzb2HyjxQZzN39OqjJ84ywbbs/Thcz9ApMWQ=="
-        }
-      },
-      {
-        "id": "task:e859eac9-25af-42b2-aae2-0fe4430defa1",
-        "updatedAt": "2026-11-28T11:34:58.063Z",
-        "enc": {
-          "iv": "VWWabjfIq6oKgqa/",
-          "ct": "Isl3pu2SXiYfM70wZ3yXoz/m0w1+aTVNxC3Sk2mO/XD5kKP7dKap4cUwx44XUgvpdf8WgpTjaObk7/XqmaRnF8sLgaZFNdgVlRy4El4M+vnZZuZBKY/IFjo8EpI3R5GN6EWFDEPyqcKyZyJN/+YKoICTFl4YGtPgTPdzj52IJpqF5imkmSoyAW9U15e93ZtorNFztaK3OPiu7HP2TQ=="
-        }
       }
     ],
     "pub:hesaplar-sistem": [
@@ -8530,6 +8488,10 @@
     },
     "prv:qubit-robotics-ftc": {
       "at": "2026-12-06T09:41:09.392Z",
+      "by": "Yönetici"
+    },
+    "prv:team-9edcfae99df4237b": {
+      "at": "2026-12-06T09:41:17.131Z",
       "by": "Yönetici"
     }
   }
