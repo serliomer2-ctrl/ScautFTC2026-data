@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-06T09:41:18.307Z",
+  "updatedAt": "2026-12-06T09:41:25.380Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -23,22 +23,6 @@
       "type": "public",
       "createdAt": "2026-12-02T16:42:12.511Z",
       "createdBy": "Mentör 1"
-    },
-    "prv:team-47e10eb63dd05bfb": {
-      "id": "prv:team-47e10eb63dd05bfb",
-      "name": "#30749 Siyabot Robotics",
-      "type": "private",
-      "createdAt": "2026-12-03T19:33:33.598Z",
-      "createdBy": "Buğra Şahin",
-      "kdf": {
-        "alg": "PBKDF2-SHA256",
-        "iterations": 210000,
-        "salt": "372L5JrI0dCJekTODxheEw=="
-      },
-      "verifier": {
-        "iv": "Vjd0g87zFx0EDjgU",
-        "ct": "jdnf9Qbt3rtzSemZokTNLHMYFuVCj8Ljj1y+RtnxItgL"
-      }
     },
     "prv:team-de3d2d34a5e0e4b9": {
       "id": "prv:team-de3d2d34a5e0e4b9",
@@ -1030,11 +1014,11 @@
           "ct": "rSgqbd2Fn+Slp1GwWxl3lt+N5PaBEMxRJ6nL4NroqU2I"
         },
         "enc": {
-          "iv": "I1zjzweKFgLuUokA",
-          "ct": "nOg88SRL6z8lNpB1VOnemotZLBpMktXA2TRn75dERlUay7DUBhOJwJmMQMTNA+5fxgUsxQutP/QAIx+sanpSwhqL+h1N8u+7WhRcgc41/pGp8QPVNHDKg0w/vKK5ndh6CsSb5l7Nl61TAlQ1BoyeMifCxmXkMAOJooDQPFvHf7UNXNt6MvmBqElJYDDMW/dVsg/KQ2Tie8rRjED6NSPynPU+67Ds2r5KFY0RX5yv0XGseR1NwNG8QhKqv4U3b3Whjz/hyzgU5yyZNnLr4ZuStfeOu+/ckizHUq30jGcGMfs/hE9ou43ktlXn2g/MQQf0wJbSuk7DEwzIH0Mqova0XGfmEDuEnplW5sn/2SsVE9Gh+12NWZajmIget1xITTKWuFjzEJlCgVQwmKuB+bsyoDEaAKJXdThSGRgaVv2dwHk7QSi+4wLLlFN9kshqXUSl421KT3NIGdQaf2VQzWq2YVpZZmozjApONPccVJF+4rtq1u05g8SB5MxoEgIpR2L+Xc2DfdMWmrroic5ymCZI7ROKtxC0tAyGY+gRLRKfPku0G7LcCZlt0Ss5lG/eWH3gwu2/zytAK9etJ80FCzJNUl7QH2HaPEgHZLtXlWIdi8qN8dCnrHfrctvFUqiMwoA48milcpUQ5KQhHdcKy0qKUDsmk1hbGBIM83p9pBmAKwJaUCK5QESLQSqgjuavJRqPS1KI7yFq8T1INBdz2k7N4gEmByRcrkHwLTxbMp0MKzbZW6Sd0LZ0SwQt4acRaScC4j5IhgXpJzeAc0w35u5OzvLnAxLmP0w/FshmOAnLHC8wkmQHyCFxQzza1bRJauILQu1MM11OiuCdOs5oTHnMYkTr6HDqiYnMuWxjLLoUOw3m4kKPJ+qul0cV7Q62SahfQU2EnpXAg8rf60JjgYSRQ8maha4m3prkTX+BNArbud4h4OOiOFvz4koBkFvlGySoPKB+WXsV4U2cez2YQNPw8yFj4LEdjXltjeHf5wgzjQl9Ni/GIFSk7iPsIa42uoyZGjqxjmMZdL1IvAqdKDMPKyzfNbz0WJc5XoB9I6KnszydO/QBPM3Rt1IGs6NbNYyVZZotifx2PfBkxLu+LP/c0T6j7RHmqr+vztTrael2yvCIly8iGzED9rThWZtPRgCVS+p4lm8qSdQEyhy4WOPngqzFKOmWwN8pMAfPM5SnsJ9yTsqZStORiK0bRLSmJmEVnozm2idNhMsLYIE0d943gcKakQ0vDcmrLbiZbbOC99/5mhJzgsCBxG8o+GotjmvVXRWXt4/KMu9L8hCkSRv3ggXC8d+yBx2Shxs9hNzW4g4GlIqngKRZSHI5FQttW6rVMB1ww9wRv5wxkr+fQfSJRaQpN8Fl5AnD5vjNbtYiVeh9oT6gWZrE/sHMLxzIFANEy1rAc6NONxX/lUhSnaVMGsqtd7RB2d1hlaD5u6kfnTa9Q4k+OQJxX1QIADD9QA=="
+          "iv": "Hfmp/ShDiB6KrO3A",
+          "ct": "10PMZs3JqrZJqGHbfEbYpru8axKJbdtr5162mSiPKS0Z4NcPAPEWUgveDJP9bKRtL8bN4IBD9Nnaapq23MYADuIeDHBlAURr3UwPY14GsxDs7qSlyxIqWe18Ism13lFcdDD7EjHE+8wJHy5yIdRik9tbcWtSBSU4DF/gnpaUISjrB8uRWHkQI8CVOBJsA8fx+30tfq2z0h3X32D5Nu5fHKutNeFNa2QWNpqxPi3OMzyASnL7EbR06TJbU9O2cqPnJfonkJ78/Feu4ooCmQg1RMuPcfx0R7rzhTyWLIFALjmIIwq4eRTso1WubGVMyxXHg7Zu3IoiqhgKLAwCev4x7xoxF9qY8QXLeZ1HCwHg7j+9ML+8mct1pYHaQDixhQDsRmr0ALiwboO7UJp8Gkcjfyw7u2l/0IQVboIzlyFIi2F17wFMX0WU8ofgAFveLgLxsRvDF9/Q3btUSyv37/8sVQJgsHEpxKvqB//FVqQPz/V2Fwpmas1yeooB5JI/BrZt844HV6TH2CdAIU6rm4pri/W/5dz/Ae5eYicVfXQz81mFSKSN/FwiOBSvw86TNzP9OlLDGcBcqKgL4tOYGDqhfFEHtcfmxs/DgNyUJSyisGBBQiZviUaHaE1OZrvx14O9X6hla+wH/3InydtMiBrSeiTk8T69jwxT1MZW+u48mUPwfg0amQDqejUIPdN5Lj8qRwdNxjNxZ+SOls8MUiSquqPeUxozakX6Gbxyc/7eaf/MM9M372qowdd5TOFxOJm6/9uwzOxsKYzkbq/1LVOEWoVpgmq0O/iF4pdL1yi06jsqlJtPdPJUAB2nyp4eD8IQutAgkN7kSAEsrdE3l+HUDEDSfM/RcybWO+AJP3Tb3tiRJUpK9twt1UTRSqvOcta8c6Es97zwXy1/5Utr1mClLmQJwMXdRlyqv71aRXKImyksevnHRU7jSF8QOS8CvUq/PYZ7wrjYZLmQnaYLfLfiONwS/AMDpyaprLe/bfwQ/Mbgaho4Yvf0/do+vug0UfaBJGYgMmw5I/z5sMUSWG068Eo/V6D4/22Yd7qTWrRxg5oOx+4zfu+KAyeetlH/HUCYXVWRyZBCkjAUdxEB40/OlsARGO3tvRXU9wJMMctOmpS6bXZJotpwAk4x1jUQqk+eQoLMNj+tCAaSkSILq646NKxIVd0vRVfCyPLQ71OZfgGVTLmSrd5HD43mkq91WVP4W+JQP24lcmdy3K2CDm5HCOtk4rUvVg5qabOFbQKK0Xk4ZZx7Fc2g6ugE3zA2jO4b67oaDKNFT8p8fh9+4srzbJKMelhwU2/NHum/Sw5a8ZvKBTHGETTsL3xzmGQzExrK9RRArZO4QPQZFbNopNYURmHaHo49E4o0lr+DlURUe4H6U/l1ytgofk2NUb9Uxkr/2QW6w5FaJB4uG5re+Ewmnh9v5/5yfL2hxRUDNsbGsB+xvfQoD0JmA+RTtDS6Sw=="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-06T09:41:17.116Z"
+        "updatedAt": "2026-12-06T09:41:24.448Z"
       },
       {
         "id": "admin-key",
@@ -6154,16 +6138,6 @@
         "updatedAt": "2026-12-06T07:39:30.477Z"
       }
     ],
-    "prv:team-47e10eb63dd05bfb": [
-      {
-        "id": "member:user-6f0deeaddf82d741de18e280",
-        "updatedAt": "2026-12-03T19:33:33.598Z",
-        "enc": {
-          "iv": "C7xfJgh135eHy0ZO",
-          "ct": "gnSIl8s3rtnl0Xbx0FLyzEnA0EfSirqdn3xylu8JN+K30pJ0aD0YDi7Lw8a46ze5V31kYHuDfTg7sdrCmbcAwAhaGZ2ZHyaOr+T7IF+oJe4qRrB9sPWxAqurbPmmt2GV9XTmLAbWht+FofFUYSBIxAgaYu/wWm1m0+BoCIc6nYSIgaBk7CzyKuvW5pOtfcf3leZ4iXiSqfznSs66IM2RA/dS1sGFNULD/EAXRqqMGebbe307ZlqEdjXjqbstIiu7uazVZn6HAw0HXfMMjFahGXsYrwbFaEeoGQwBJoSc4OAJ4+0VvpwDTXz7k0oT"
-        }
-      }
-    ],
     "prv:team-de3d2d34a5e0e4b9": [
       {
         "id": "member:user-23c42bf60061a3ced878a51a",
@@ -8492,6 +8466,10 @@
     },
     "prv:team-9edcfae99df4237b": {
       "at": "2026-12-06T09:41:17.131Z",
+      "by": "Yönetici"
+    },
+    "prv:team-47e10eb63dd05bfb": {
+      "at": "2026-12-06T09:41:24.561Z",
       "by": "Yönetici"
     }
   }
