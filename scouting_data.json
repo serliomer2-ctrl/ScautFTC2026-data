@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-07T16:38:11.658Z",
+  "updatedAt": "2026-12-08T05:08:10.038Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -1982,6 +1982,27 @@
         "by": "Yönetici",
         "at": "2026-12-07T15:12:02.387Z",
         "updatedAt": "2026-12-07T15:12:02.387Z"
+      },
+      {
+        "id": "user-ee2a557faeb54f43322eb778",
+        "kind": "user",
+        "adSoyad": "Yiğit Gürsoy",
+        "login": "yiğit",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "8Q6vEIRQ8tg0TS1SXHsvVA=="
+        },
+        "verifier": {
+          "iv": "ExBntOQCYEs8O5lk",
+          "ct": "F2INOlZ7JNV98gWJmjGgzAmyEEJW05ygTpuhGoQtxTcw"
+        },
+        "enc": {
+          "iv": "CzcFqWfGnu+/Z8ts",
+          "ct": "FXfxnVaD3mU7jLs7fv6kFC18eWzCks3wIkqHHWaufe4jAJHsaTmGwG90YqHs3+eT41AGYVcQMmhMGECJj0BD3BKuGLMf9RFMZGB0lxrc6D7+lvMlakuCP2fbnvLz3IGqnRwMg4u589H4r5Qo3mBI3LD7tOBlsCaqH2K9c2s6J9N/jwE="
+        },
+        "createdAt": "2026-12-08T05:08:08.696Z",
+        "updatedAt": "2026-12-08T05:08:08.696Z"
       }
     ],
     "pub:hesaplar-sistem": [
