@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-09T12:32:36.137Z",
+  "updatedAt": "2026-12-09T12:33:52.009Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -2046,6 +2046,27 @@
           "ct": "tSBwwJmUUr+j/OSteGEIEe2chwEbHBnQZp5dq4zpi1+4qLLcr3HlyA7rBTsRgjpQCqpkkkfBRGMXfam2OiCKL1RoxtMUQwEDrTrC5A5eKKSYtYWLfDTSr3Wh5Ak1v1PBkv/ac7U16b039VSwcwuLzBCtkJLUNezN9h9ZLD/g7NRw56/Ls16J3o6FTpN1/m0EpLniQ5koP6Cemn0XW30hywAWja4hUbj+933t1n7DN98nBbGukLST0tB8nnwty4VSorKcMcWLRpSnuMzTijX0O3y7qkBC1/ufb8mAODh196F6Owef0mqDdoJLExFrqnho6zM3gcj5"
         },
         "updatedAt": "2026-12-09T12:28:54.884Z"
+      },
+      {
+        "id": "user-a73ccc4c63a7cc3c7993532e",
+        "kind": "user",
+        "adSoyad": "kerem özkan",
+        "login": "kerem özkan",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "GEiJGoCWGsNZWvYOiSxefw=="
+        },
+        "verifier": {
+          "iv": "uW18DrQl1OV9d6Ef",
+          "ct": "escNM+BjfFib91lbQRYNcWllAcwWZKkkqtj94BJiTpjO"
+        },
+        "enc": {
+          "iv": "ua8aof3QGYzKRzAA",
+          "ct": "cHwrLcsGf2FNvdZLCkJYc1tQ5yztFcz4E9slMfRjuPKfHWsx8xGdcK4aV8egURtaPZiwKQAcM27Q8ASt8jY+iHIB9O/3IxFcf7+a0SqSCtdsWBzm6xF1wAP6duCL2RVWVFo/1G51EdnJ7zJRda4XeX/YS4jvVVgPivNuRd68JnKuAgH5Dh44"
+        },
+        "createdAt": "2026-12-09T12:34:00.333Z",
+        "updatedAt": "2026-12-09T12:34:00.333Z"
       }
     ],
     "pub:hesaplar-sistem": [
