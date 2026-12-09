@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-09T12:56:18.382Z",
+  "updatedAt": "2026-12-09T12:56:23.032Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -7839,6 +7839,14 @@
         "enc": {
           "iv": "HCyVWbT4v9VI6KgF",
           "ct": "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"
+        }
+      },
+      {
+        "id": "act:faa05f9c-2ec9-418f-b287-00afe03437db",
+        "updatedAt": "2026-12-09T12:56:18.432Z",
+        "enc": {
+          "iv": "Y+PSZTUWQ8up9fWL",
+          "ct": "xe6B1tD9rqh0RG0orL6hosOJAWT3nKYm4dVfPAJONdz2KJoGKsPHEV1QjaFxeMotnzsUKaUBAvykMsSdwUtVw7mVKXCENhL5UhYL6Jq9urrvTvEo4Zcbdp8PsAAOINKCY0J8ysx31G3uI1+rpBuLosLED984pBXwCElbGfGKFeBfIrmgjb6nRCby/tA0TTFH5lT8u5YKTGh3+GG3d7yo8TeAZN9tghtj0vrgbn6DPd2bS8j9k7arcf0lWekxmKAhgolg7AKdAmBS9izqQmTBwPN075h4a8z99Yo5JoHuOrCo2qwnl3ULFO2v+KTklLCtbFGXypioicrjO/3/dbzTO7xSB9p1CeJS3o+e/coUy3XrHctYqeLS4im8SG85VFqXptSMPBYymziy3ujFJhVCkxlOeUc7o+9BpgwpTsn96QKTVq6w2YSvy6DbIfT6Cmwl07WaTv5Psg5zDA=="
         }
       }
     ],
