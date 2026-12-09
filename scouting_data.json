@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-09T12:36:24.830Z",
+  "updatedAt": "2026-12-09T12:36:30.117Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -2110,6 +2110,27 @@
           "ct": "tvwu+MG6pgKDL7MDY5xvjGP2qJfYEgFVM6GvenwNU9gkNhw6N761PIPUSJEh4uvBKrE9KUf/Y2vJcKrKN76UOdjbj6lTioTnXX6HzQtrZ7uNT4HE/kKO+P0RaYW6vgmOF7BlhDSy99BlFTj+h8hn37E4WrVDCax6xMmK8jBiuBVQGyGfXvgHiSNnUx6NAVuwr+FJl7NG481zHvu43sinf5blwv5wx5Hd2GhLp08GcUBUkxHJhorzSNoXDZMiJwdUMi68a+vMlh++aHO9N6f/VlsJKKwYAxPnspFAg94KB4MdMIs="
         },
         "updatedAt": "2026-12-09T12:36:07.493Z"
+      },
+      {
+        "id": "user-64cde74a5cfd16f003399f21",
+        "kind": "user",
+        "adSoyad": "kuzi",
+        "login": "kuzi",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "HmxGILpCErkSxKUFzt6Muw=="
+        },
+        "verifier": {
+          "iv": "aIG+/TOD2QBdiJ6w",
+          "ct": "1o4JLz5ZK2bqRrvO+KR8eRWCw2Ucwhj1XZ/NcxNryg39"
+        },
+        "enc": {
+          "iv": "28dD153nAAe0BYXM",
+          "ct": "XinkpAQo9HyR+qXoO1cgsHqnnWYn4ou+DVIA/u/vludwGviKQ+6pIq8enDg+8MXk3XSAVCU7LoOQn3i3i0PD22fsV0UAqEwVhwB3IWog6uUi1v4S/C11dzg0TvoPpvBpQMIajGOngEsJcY5r+aaAI0pCLzevvAo="
+        },
+        "createdAt": "2026-12-09T12:36:28.595Z",
+        "updatedAt": "2026-12-09T12:36:28.595Z"
       }
     ],
     "pub:hesaplar-sistem": [
