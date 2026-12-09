@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-09T12:48:47.554Z",
+  "updatedAt": "2026-12-09T12:50:52.331Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -2158,6 +2158,27 @@
           "ct": "fHcd9XAfgoUJ9ptBwC0fzFM+sqvc5jOaftokNb5zEnN9n9G0Gb9rodpZge8/g4lLQXexCwNTU3p5n4MyBdApnTUCAP6dfxjZUNX+L4kH5Rr1sFZfZVJodTCDt4p9IA22HPW4uI4qFEOtmGEi8QT9Jh5edB+GIW5VjWNJyhuLTH1l+6/tH/ONaZTMHOWCSRZMJV1xAcFAABLS5/gYeVhV46UMAZrVWN0o+7iU7ufM+NtMTpZpGtkTRtvV23blXBEhvshTi+0="
         },
         "updatedAt": "2026-12-09T12:39:55.770Z"
+      },
+      {
+        "id": "user-043a3a7e50ec8d4c44cde7f4",
+        "kind": "user",
+        "adSoyad": "kerem",
+        "login": "kerem",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "rJZ5JHgHLoMI4y9fRNe9ag=="
+        },
+        "verifier": {
+          "iv": "ucQYnzuZ9+V+Y9mT",
+          "ct": "nGz3VTq5x+3uoSbfCNCAsPjuxRQOGgrMRpn0XGt/orKn"
+        },
+        "enc": {
+          "iv": "Kayrl/PZJzZMgSeh",
+          "ct": "X+Y4KjDT8Xv0Qi+0ehaa78l2JTwHnFODNBO2NjihSljO08vZgiwevdYDWP1llqtxN1rMLaJxFnRQUW5IVE+mm0qmVJFWkZs4g5TYC6dKndFK7hKtNfN2Osh1138K2s0l+0Wb5JZFoTEWvzbyhaIEIsFMTI2g5S3WdA=="
+        },
+        "createdAt": "2026-12-09T12:51:00.322Z",
+        "updatedAt": "2026-12-09T12:51:00.322Z"
       }
     ],
     "pub:hesaplar-sistem": [
