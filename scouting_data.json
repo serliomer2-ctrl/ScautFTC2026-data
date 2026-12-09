@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-09T12:39:57.096Z",
+  "updatedAt": "2026-12-09T12:41:29.753Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -2142,11 +2142,11 @@
           "ct": "1o4JLz5ZK2bqRrvO+KR8eRWCw2Ucwhj1XZ/NcxNryg39"
         },
         "enc": {
-          "iv": "28dD153nAAe0BYXM",
-          "ct": "XinkpAQo9HyR+qXoO1cgsHqnnWYn4ou+DVIA/u/vludwGviKQ+6pIq8enDg+8MXk3XSAVCU7LoOQn3i3i0PD22fsV0UAqEwVhwB3IWog6uUi1v4S/C11dzg0TvoPpvBpQMIajGOngEsJcY5r+aaAI0pCLzevvAo="
+          "iv": "WfuPVC3N3LbtVcJd",
+          "ct": "ZNXVeGAv9x1mSlS28+rHr/aQJR6urE2W7UtpYDjlT7/srjYrovFfqgSEzn+i6+MmmK8IxMbaVOBdnJdfeycOqCC95EcZO+dDUOqA9qJts5y0eqy5wD20HNLe4fLks1gGK/WskY8nm/Um2rSRDi8EOpHYeaWCyRg6fyiGbrUYMxXKXkRBaDT0d+KxQMOdB0iklYfX//iqmiZCh14wxDtDtCvpugfAOiaecJWVku9p23IBpNG0+V1+aqTVR4psa/7cENCnEHCBghGn+4RcRl3InctLcrktyUdB9Gy6p6VnTxhiRleCF5cyqIrWFOWTynP3J86J4JzcgcWVHrXYjAIyzlLuyaHFcyxy1z78dXEW6pmVskiyjpUrwch4Yv/5oet8Z9LpQ4yGtHeavZDyr6pA7QL80zsHDm9mySYfAT51Lnqlkw=="
         },
         "createdAt": "2026-12-09T12:36:28.595Z",
-        "updatedAt": "2026-12-09T12:36:28.595Z"
+        "updatedAt": "2026-12-09T12:41:28.449Z"
       },
       {
         "id": "esc:user-64cde74a5cfd16f003399f21",
@@ -7767,6 +7767,14 @@
         "enc": {
           "iv": "gv3qFClMEIj7voRz",
           "ct": "7ow0r0smlH5gcNhGIe8epvOdXDVCxSlhL/Hp2V10tJHWMbcDK8hRKFlwI/FEEOceq+gJ+X8l7B3prPJ7tkTuN3+CdrmvGDKu3jrlbTeAxoTqwKNIuKyKHuCoF5BlB/QV4Y2PoU+qqGrpTTgUcKucR8F2vMK909F0yz9uZWffHf2sEeidx3+z5UVj/TvFmARC15HK2FQO+svbo4UYsrftbIw/GDM7wJZzbfyhFgCbo7oghdglijULUVrxYMNuitCCldyHeo1r3qBW1vWQ+xMdxbCPUlsRtfa0xb6AruBBoG/Pf1S9upS1+F8P+fHmrMsX1ARgVxKSGY8T+aaAeii0Pz05dlzF601lWe9hAPj8mX/A9Y15TbQysDuEVDoV7kR8woBmzp324xPeSuHcShyOzRjesicuzqTz02zoFjX0c60gsWbozsEWRArtjsm/CdB7i5C3EEEClg=="
+        }
+      },
+      {
+        "id": "member:user-64cde74a5cfd16f003399f21",
+        "updatedAt": "2026-12-09T12:41:28.441Z",
+        "enc": {
+          "iv": "UnUgYYHNCwnK3otB",
+          "ct": "dOjQnosCVwflE2aJwOJML5qhj7oyv33UBC5cu7e4Jvn2SIm3zYFJNYbS637sZyEmYVJUKw7BexCbbklsPLAv7+CjPWmA+7f7+VXpaSGHVwoxFAe4WdEXGl1Zd7N7zI+jAE1IiSok/W3CGE/ZEkUPdUg6kusTC2L70nE/YbTqLjZpjk6lwAQq/o3AV+EH44+dyNk8YOtJQF2LUGCrmWp6v2C+7nPTPch/DCh+pmm8zTOlsP0edFQrhBW5yz3Io/FnA1h0jk6dE0CblTV8LLbGxvFHcFbCsJr24mKdWhuBS/qtIoPx"
         }
       }
     ],
