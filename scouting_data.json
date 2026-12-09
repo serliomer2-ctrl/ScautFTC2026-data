@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-09T12:33:57.543Z",
+  "updatedAt": "2026-12-09T12:34:04.077Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -2078,6 +2078,27 @@
           "ct": "VzHH75UhvKfrq2rPlxSmb7vLJaxjfC4RWuVbNnU4+eWakJgIJ0RVjMF6hvDbb0TleCTEs60qy8c81E+r1o8sW66PiJ/vPv564kXKTXovZVbV0cQXNVRkHbJkhqFtqKKggY9QppMukGm4RCfu4EkwNQ+cT2OD4j/kbJv51WUH1Iq/eyeUjKGEnh4AeJE1Psv6XTBYLYPIaZ3ot8YaKesqbpb7SaAwjDHGGqHZNVJQdzoZ6ODe2BcGb0GXJnkAL5ghi1+p+ufmHLhTSdGvjG+3W2C+VYWD"
         },
         "updatedAt": "2026-12-09T12:34:05.693Z"
+      },
+      {
+        "id": "user-67c3270caa488b9ab4fc1c1b",
+        "kind": "user",
+        "adSoyad": "Mert Ege Ersoy",
+        "login": "mertegeersoy@gmail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "Aaxv0H1A5wrsl0ukUfOy8w=="
+        },
+        "verifier": {
+          "iv": "Fo+mzSHSJ6LN5IO2",
+          "ct": "FJApmEhoZ8x3Q+skycEbMB6wEdJ9inakM/UWRcfgTTC1"
+        },
+        "enc": {
+          "iv": "GC8DHy2Jb8nlgX0c",
+          "ct": "gWcXr1Tik6dUrRPXzacS2fnizWO7z6G/YnE9p7hXz3i16o38ha5zhc8silVuYetbahY/py3DzqWercszRSQ/C2qtd7E0tWwKl/Ev5ig3ECNTbfpH00EDVVsgGwjq0WX/OlzXFrFay3mwvFzAMGOfKxp/vhhdQNU13NSXCUJ32pKZNYwjUDhKxvNHPXQCUYBSjj07"
+        },
+        "createdAt": "2026-12-09T12:33:53.676Z",
+        "updatedAt": "2026-12-09T12:33:53.676Z"
       }
     ],
     "pub:hesaplar-sistem": [
