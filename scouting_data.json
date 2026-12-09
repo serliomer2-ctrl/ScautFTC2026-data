@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-09T12:28:44.099Z",
+  "updatedAt": "2026-12-09T12:28:50.697Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -2014,6 +2014,27 @@
           "ct": "lBVxgEcixElYt3oFOlM2jRRXCNYafs4H/HBBgPoEMy6wxUhvQ3QNdqHua7LQoZOT8OpXPAv3FaOk1NE+bqQ/RrDFB6SDoxqVu2IWHjj3sDKbmPHG6tWCuAej+IQ3y+cZmCYqapuqQFKsDe2FIjPL2NN6Ob6HXE/q2M/uiKqQbCoDdOQU+f69mSaPPAg/UMrKp+ku/mUnTtNFQT3alsy7gLuHWllsirIZmTFqZFT/3hJQeGIzb5W1ZSUEc0ja8Tv6BV6dMum6OoUqtBljzMYMz+ZE+L3Y+hpji5I6X0o="
         },
         "updatedAt": "2026-12-08T05:08:14.632Z"
+      },
+      {
+        "id": "user-df5c90c6cb99290794927578",
+        "kind": "user",
+        "adSoyad": "Oğuz Sarıkaya",
+        "login": "oguz.sarikaya@kemerburgazbilimokulu.k12.tr",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "fIDC8xO/uclb57qjJC1Yfw=="
+        },
+        "verifier": {
+          "iv": "NuRp7xN7BHuqKfjX",
+          "ct": "fuGRGh4jdyanELALBeAbaWAJHCCg6tA70TK6Po37eHlR"
+        },
+        "enc": {
+          "iv": "wxqnoE0X1vUXGOYX",
+          "ct": "cQaebZxQPW+1RMhDMI3u4AcvTm9TU2S3VBlwTMuHUj59uwusNxnJYgi/sze8Vtx5me+pIJptoEjtuWsLTSpDIFqdbHYQ9hhlyFMeAJAhA53ncnLqcQ7qiNJOVcIXCIDMhTBmYAfA9UzzFz3dY40UsoRsWz3PnJs/OTnZcTCgPK6c1v02R731m1zY5SBpLmmHO9VpkKiCmIFABStLeWZuqA1wbCMiE0Nn"
+        },
+        "createdAt": "2026-12-09T12:28:49.938Z",
+        "updatedAt": "2026-12-09T12:28:49.938Z"
       }
     ],
     "pub:hesaplar-sistem": [
