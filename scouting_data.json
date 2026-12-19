@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-19T13:35:29.841Z",
+  "updatedAt": "2026-12-19T13:40:49.766Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -9962,6 +9962,14 @@
         "enc": {
           "iv": "9Vz49xHI4N6w9RuK",
           "ct": "/L9UQhUkYgqjcl1k14ipNgVuNNnDC5gWbIyfZi7nZegXdHJYHjKUMfxm7PSqwaDIuiCcEwj7MKcjYaWpZUNe8DVAeKIeP9xWPX1u3X2d6DwO9xOYqna3Lx9p8gL6g9Rx8ZsfAWLSIAVvntb6ADyVydMOrYQoSGP9M6lXd+ojtcC31JmfcbL1Z/LAMpxzRF2eCHdXZn11TNlk6yG+fPR1dLdPTqBtSYW8xZy/gtth00UUEADJafbYFxakVUNe7eBgqaGIFtpK3MHBA7LCPtH3daKhSzEcVvz+qNHmgMl9zHTqXDp6RXJex7xER7MSDBSJNvaaVB0kRQXoamXoVKFkYaUALKm3NU7f6nY9QjZi+E4J05/odsvARvqS0zkwmUSezwz3MMKQwB/tlX1siYxMDNAR+nDD4U3ry9eCqbp3sAsfnNrMXaf2Kv/gtjSZA5BIRVH6VYi0bLrTu44HVcVVAOc="
+        }
+      },
+      {
+        "id": "st-TRTUQ1-Q30",
+        "updatedAt": "2026-12-19T13:40:49.032Z",
+        "enc": {
+          "iv": "iYlqfSu0CjuchGaJ",
+          "ct": "ZOK45qWNhrinKotlZHq8J88uC0dPmarvqqWfynjrw3AUHH7QB2o9HkfLQAXia8UqUL+Hh+eNnj25bBDk3EAWh1NEDBbIoomenQWf9O045L8+EpFzcaDiO61r9mdM+MaBaKuA16PNkbwww2hfTL4PGmkDrzqMkb0h0IgXGQ0Meh3lbnb/7gfSCqqEoGuAXYpoeDGGiJ9xo9D+rfnnUP+fy50fTqzlMIpl0wBFxZd+ool/ZvKtcUs3VxpJtpFr0CXdMiczBJWxKgmklf6zhJ0u5dEj5Yc5c0ElhfwThQEzZAPiTPD3kRgBbEHIDuvMWHb4GUEk7fP5dahJ0O8dsCWo36HLQjy7WectRfa2LHe2n6jGzwNkvbEI2IN4Oh7UNwRbyB4Q8TUg5jAP9sUPxoxF2uWzewHFro3XuOnhsIBkf1Eqe6hsUu6cICdZKtU4G3QEVYUIPBjUntQfdv1oXg+2O3I="
         }
       }
     ],
