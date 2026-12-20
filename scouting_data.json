@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-20T10:59:51.691Z",
+  "updatedAt": "2026-12-20T10:59:56.464Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -8005,6 +8005,20 @@
           "name": "Qubit Robotics"
         },
         "teamCode": "prv:team-d4d76c4e015a3da3"
+      },
+      {
+        "id": "act:6986e56c-22b2-4184-a662-ea717d9cde95",
+        "kind": "activity",
+        "roomId": "pub:hesaplar-sistem",
+        "userId": "user-091d5caf0675e71bbf643589",
+        "by": "Doğukan Doğan",
+        "items": [
+          "#32012 Maç Q4 kaydını ekledi"
+        ],
+        "more": 0,
+        "at": "2026-12-20T10:59:50.930Z",
+        "createdAt": "2026-12-20T10:59:50.930Z",
+        "updatedAt": "2026-12-20T10:59:50.930Z"
       }
     ],
     "prv:team-de3d2d34a5e0e4b9": [
