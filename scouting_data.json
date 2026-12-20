@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-20T10:40:49.030Z",
+  "updatedAt": "2026-12-20T10:41:07.174Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -1002,11 +1002,23 @@
       {
         "id": "user-aa73da63e26b40a1bb701c2b",
         "kind": "user",
-        "login": "admin",
         "adSoyad": "Yönetici",
-        "deleted": true,
+        "login": "admin",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "qAUmU8jUfYmiGzYXNy+SWw=="
+        },
+        "verifier": {
+          "iv": "I/bN1OCTWiqasCl4",
+          "ct": "UoyGkRo/TQFeK5YfybAtEudkM7vkMjF7fe8nZceP4+BQ"
+        },
+        "enc": {
+          "iv": "XNicjAadqt7dHoj9",
+          "ct": "GB0C+rs3OnGqWBsrgKG10o7zUa95YB5XUXmQFp6zLE68GoPdHYdckfyE6XYQZdgqdMhS7QzilgFPEe4XlnoLn6i5khkLzYfwZ6FSKIde+cOgbMKDmZ2gZZDdPu0AhHr/gkS8phVh0iBf5hJVH5zV9081AuXnpfnrgnvf5Q=="
+        },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-20T10:38:25.000Z"
+        "updatedAt": "2026-12-20T10:40:18.349Z"
       },
       {
         "id": "admin-key",
