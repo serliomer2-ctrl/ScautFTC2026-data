@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-20T07:25:20.272Z",
+  "updatedAt": "2026-12-20T07:27:13.853Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -7732,6 +7732,79 @@
         "at": "2026-12-20T07:19:05.752Z",
         "createdAt": "2026-12-20T07:19:05.752Z",
         "updatedAt": "2026-12-20T07:19:05.752Z"
+      },
+      {
+        "id": "0a4487af-ae4a-40fe-94e6-8f3965146a11",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-20T07:27:11.515Z",
+        "updatedAt": "2026-12-20T07:27:11.515Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "37395",
+          "teamName": "",
+          "matchNumber": "P3",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": null,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": null,
+          "driverAssist": null,
+          "assistDescription": "",
+          "driverRating": 0,
+          "carryCapacity": 0,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": null,
+          "flowerResult": null
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "tags": [
+          "brownout",
+          "noShow"
+        ],
+        "timeline": [
+          {
+            "t": 40.3,
+            "a": "tag:brownout"
+          },
+          {
+            "t": 41.7,
+            "a": "tag:noShow"
+          }
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
+        "scouterRole": "member",
+        "scoutTeam": {
+          "number": "37677",
+          "name": "Qubit Robotics"
+        },
+        "teamCode": "prv:team-d4d76c4e015a3da3"
       }
     ],
     "prv:team-de3d2d34a5e0e4b9": [
