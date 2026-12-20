@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-20T10:41:07.174Z",
+  "updatedAt": "2026-12-20T10:41:15.549Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -1007,25 +1007,29 @@
         "kdf": {
           "alg": "PBKDF2-SHA256",
           "iterations": 210000,
-          "salt": "qAUmU8jUfYmiGzYXNy+SWw=="
+          "salt": "SmAVNApM6h/M/ehRhz4OJw=="
         },
         "verifier": {
-          "iv": "I/bN1OCTWiqasCl4",
-          "ct": "UoyGkRo/TQFeK5YfybAtEudkM7vkMjF7fe8nZceP4+BQ"
+          "iv": "JUOw6BG0sCIv8OGU",
+          "ct": "AtUFbuv6nk7CJvneyp9h1AVK0WNPIVZQb1dgjSTAHNbp"
         },
         "enc": {
-          "iv": "XNicjAadqt7dHoj9",
-          "ct": "GB0C+rs3OnGqWBsrgKG10o7zUa95YB5XUXmQFp6zLE68GoPdHYdckfyE6XYQZdgqdMhS7QzilgFPEe4XlnoLn6i5khkLzYfwZ6FSKIde+cOgbMKDmZ2gZZDdPu0AhHr/gkS8phVh0iBf5hJVH5zV9081AuXnpfnrgnvf5Q=="
+          "iv": "TqqkqmjLcobTAiNw",
+          "ct": "5BbHrrpKwp64c+oXZ3t9xCXjq9cy5Pn92QRTRkoL4CfmCaZO2o9UHlvhvE9qSM/yN33/UedlSwvsVzZYHzj1osSYkoXYGGGhFlGsvUia3qCAif/gbozr8h/rgjUpP+R9XHruw9/+lPzhY/DAIu5rtn8StmLJs6DJbeOQv1s="
         },
         "createdAt": "2026-12-05T13:01:04.447Z",
-        "updatedAt": "2026-12-20T10:40:18.349Z"
+        "updatedAt": "2026-12-20T10:41:13.031Z"
       },
       {
         "id": "admin-key",
         "kind": "adminKey",
-        "deleted": true,
+        "pub": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnqIahLPR23OPpx+mxhF4TRaTEx9gDu9oSZ6y6GGh+xlCSbRqtA659QmqsqPhiGk7Shf8fTT7ykuaRIaM95quRFXyRioUQKJenGnQ5aycb36Ty0AiahhcLkuhb/aTukUGBPR5jJmwK4GRdhHaadprB68R0OAGHka09xAX5QRCmopY066xWQfLlE/XSLSrnXMqizDwiYvNr+pHKirPCrbh4NYBNsXztGaG6XE21RvqJ00bk3SMQzed2kbe+26Ix6OKkZYfpAHOxolEwYXqFB5hvGuj+34x3pdjuJoJQbIyoMHYQhQmUv0aOZOCiu+7D2DUXXeOtBWbRitA9kL/cDzNvQIDAQAB",
+        "encPriv": {
+          "iv": "ElNPAoEAi9s0MEYT",
+          "ct": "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"
+        },
         "createdAt": "2026-12-05T13:02:27.717Z",
-        "updatedAt": "2026-12-20T10:38:25.000Z"
+        "updatedAt": "2026-12-20T10:41:12.936Z"
       },
       {
         "id": "esc:user-860a3d83cb44450ac2f0f1e0",
