@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-20T10:52:48.949Z",
+  "updatedAt": "2026-12-20T10:59:51.691Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -7933,6 +7933,78 @@
         "at": "2026-12-20T10:41:33.260Z",
         "createdAt": "2026-12-20T10:41:33.260Z",
         "updatedAt": "2026-12-20T10:41:33.260Z"
+      },
+      {
+        "id": "ddc705a6-5376-41e0-8ce3-e09de6e5de63",
+        "schemaVersion": 1,
+        "createdAt": "2026-12-20T10:59:49.622Z",
+        "updatedAt": "2026-12-20T10:59:49.622Z",
+        "scouter": "Doğukan Doğan",
+        "match": {
+          "teamNumber": "32012",
+          "teamName": "Cartesian Robotics",
+          "matchNumber": "Q4",
+          "alliance": "red",
+          "notes": ""
+        },
+        "robot": {
+          "drivetrain": null,
+          "drivetrainOther": "",
+          "intake": null,
+          "abilities": {
+            "hive": null,
+            "flower": null,
+            "nectar": null,
+            "pollen": null,
+            "stealFlower": null
+          }
+        },
+        "auto": {
+          "hasAuto": false,
+          "performance": "",
+          "success": null,
+          "odometry": null,
+          "vision": null,
+          "startPosition": null,
+          "routeCount": 0,
+          "pickupSource": null,
+          "tipCount": 0,
+          "soloTip": null
+        },
+        "teleop": {
+          "autoAim": true,
+          "driverAssist": true,
+          "assistDescription": "",
+          "driverRating": 4,
+          "carryCapacity": 2,
+          "tipCount": 0,
+          "accuracy": 50
+        },
+        "endgame": {
+          "flowerPlanned": false,
+          "flowerResult": "failed"
+        },
+        "roomId": "pub:hesaplar-sistem",
+        "timeline": [
+          {
+            "t": 48,
+            "a": "flower_fail"
+          },
+          {
+            "t": 49.2,
+            "a": "tag:defense"
+          }
+        ],
+        "tags": [
+          "defense"
+        ],
+        "scouterId": "user-091d5caf0675e71bbf643589",
+        "scouterRole": "member",
+        "scoutTeam": {
+          "number": "37677",
+          "name": "Qubit Robotics"
+        },
+        "teamCode": "prv:team-d4d76c4e015a3da3"
       }
     ],
     "prv:team-de3d2d34a5e0e4b9": [
