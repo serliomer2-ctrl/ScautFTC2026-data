@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-20T08:38:43.553Z",
+  "updatedAt": "2026-12-20T09:03:58.445Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -2199,6 +2199,27 @@
         "by": "Yönetici",
         "at": "2026-12-11T13:54:53.104Z",
         "updatedAt": "2026-12-11T13:54:53.104Z"
+      },
+      {
+        "id": "user-d5f0a7f381bfa472f23446f3",
+        "kind": "user",
+        "adSoyad": "Ali Ergün",
+        "login": "egeoyun1.9@gnail.com",
+        "kdf": {
+          "alg": "PBKDF2-SHA256",
+          "iterations": 210000,
+          "salt": "m4bPEIeZj1YPVHYWquIZAA=="
+        },
+        "verifier": {
+          "iv": "On+sf0ZUgeSKWWmq",
+          "ct": "kcoZ1hQLtS+bVojtQQ024dGLp0FRbYQKYRHRPYFs3FLR"
+        },
+        "enc": {
+          "iv": "S52U5nPt951kM+rl",
+          "ct": "8X23ypJD1ODAQbidDDQ/LIqwimBrACLuo5k+2gWaEPfiyCCxo7eC81UT7+94BrWb9Up/5PxbO1Q+/OWPpD6WTuPf+yCcBSGe7XEMntnpoPBXV7QpUywS0X+Z0W6+sTu/2S2oOAhCtC7jYt1wwsYW6P5d42YfBi5PPtytgwZ7m/QLrR6Hd37so6zSWnGN"
+        },
+        "createdAt": "2026-12-20T09:03:57.297Z",
+        "updatedAt": "2026-12-20T09:03:57.297Z"
       }
     ],
     "pub:hesaplar-sistem": [
