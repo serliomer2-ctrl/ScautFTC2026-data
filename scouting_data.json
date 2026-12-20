@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "app": "ftc-biobuzz-2026",
-  "updatedAt": "2026-12-20T11:26:01.111Z",
+  "updatedAt": "2026-12-20T11:30:09.973Z",
   "rooms": {
     "pub:team-accounts": {
       "id": "pub:team-accounts",
@@ -1293,13 +1293,13 @@
       {
         "id": "esc:user-9c5a08e47a4be427ccf89bf9",
         "kind": "escrow",
-        "pubId": "tBWbRitA9kL/cDzNvQIDAQAB",
-        "wk": "fnAsAXiFE14DOd0ct97Wg68v+WgW9iq3cHv3Hm4H/DAxGmYpd/7705xJpV+04fwNY89FJZmgd5AVYu2uXUuuZKY7cOR1eH6r9INbp+MSJHCGLGVUMnpaERqPV365oG3NIEc8liE2irOedTiTTMVz5rMVd4Y2zitJmWzZBK/MFHKy2XhF8Nh4vQ8mEyAg4dbs8Rw813nlgR2bXmzcaKQJ6+5P2C4jgcGr9ywrgrEcGqozxsKzxH3UMMFCTxPuzK6DsQW11MUQhszYaSoxKB3wlCBj+o1A+cp4CdyjQJsvWlyJGygBI2gHg5xRZatJII2qI7fjxSY7yRHcQN7I+dM/LA==",
+        "pubId": "LnQspH9CvDWFArnpDQIDAQAB",
+        "wk": "Z4LWBTNJEaKal3iDNn6ItlAQGPQfnH0iHwViGsc7EfFET4RZUUIZ4nraVBwoa0hI96fTTQjTtMLZBgYLGA9twRJaLsEZUrOUuYc+EOMXzD2Td0aFmcH1OOTVCEqfoosg0xhNcaeUt0hrY7ZCQvw8uMRpc+5wSFXqYvjJqIjJgZ5yZslBiH4kWZLqCZokN06az5mKbjq5B6KeAnbZkp6BLyMsiN1SXOugXjCisLAQxJ06QoQiEqyppf7n2mExbbk65h24Fpcfq+sEdUj79unsThh6SXjUDGBRt92cUz1EjhNbAHH05fCh1njm2Bt6h80QsOTSLln1PzAoa61KLyrJsQ==",
         "box": {
-          "iv": "++WUZyldhIt8aRP2",
-          "ct": "/zVgwijy5PqyxTTn2+pxNX1kZm14jcLquvIJqSB1VYfG5eJlBM7nxj+XGDGZZT/IHTr4daFISc3GH1CfrcJCNI+nNBY/TYm7A2bZpDAHw7v3FJkAj2GYduBocumonOw+jP6Z+KLpnMWOne5W6zAKmocFd8KXgNUGMfvJIXxe3DytHL2K3I3WDbgS8uU/csJgC3eEg8AB3f4n5fSJYC/GoTIp1i8uEVkTVPYkAcclr1ILW7bIA0ujwA4y6M7IzzkWJac1lIP0S4ZSF56XPvnL0U3kkBvZIMlMvgpW9F6bCw=="
+          "iv": "YJG1+EJONbb4R5lL",
+          "ct": "xpUDVsqHiEJ1rwmYtPaIq/WcthhVt9kxMQVv5nEAfVxE9j6xMeSDrEhZn7UPEPL36ormRZHUI2UxIp+EayWbAAgbvu1eM6R8kbXOtS0hhu90x0RabypueGXZ+vmIrQrBayCvgOxHIJajCvOi1dNUZAKd1bMmjR0dfV1+K5WiSmr07nZwgrasAGvdDAgyERspCTszQ0YTuAHrfbaAI8eGcxZ73sJQsy7bkHKkjPEo57Mwgs5AAREdwv8uhQn50mM3LNCBk8/1N607pwPg51r2F3pSCPqgUfgFPAffBXttnw=="
         },
-        "updatedAt": "2026-12-20T10:48:44.596Z"
+        "updatedAt": "2026-12-20T11:30:06.975Z"
       },
       {
         "id": "user-d395a9f4209aaf1d58f0c483",
